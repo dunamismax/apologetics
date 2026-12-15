@@ -229,6 +229,7 @@ try {
     check(migrated.code === 0, `migrate (attempt ${attempt}): ${migrated.output}`);
     const publishedRun = await run('build/cli/bin/publish.js', releaseDir, migration);
     check(publishedRun.code === 0 && publishedRun.output.includes(`"created":${attempt === 1}`), `publish (attempt ${attempt}): ${publishedRun.output}`);
+    check(!/Warning/.test(migrated.output + publishedRun.output), `migrate or publish (attempt ${attempt}) printed a warning: ${migrated.output}${publishedRun.output}`);
   }
   const changed = release(revision, JSON.stringify({ ...library, essays: library.essays.map((e) => ({ ...e, title: `${e.title}!` })) }));
   temporary.push(changed);

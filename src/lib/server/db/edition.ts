@@ -8,11 +8,11 @@ import { answers, editions, essays, sections } from './schema.js';
 export async function readEdition(db: NodePgDatabase, revision: string): Promise<Library | null> {
   const [edition] = await db.select({ revision: editions.revision }).from(editions).where(eq(editions.revision, revision));
   if (!edition) return null;
-  const [essayRows, sectionRows, answerRows] = await Promise.all([
-    db.select().from(essays).where(eq(essays.revision, revision)),
-    db.select().from(sections).where(eq(sections.revision, revision)).orderBy(asc(sections.essay), asc(sections.position)),
-    db.select().from(answers).where(eq(answers.revision, revision))
-  ]);
+  // One query at a time: bin/publish.ts reads through a single client, which
+  // node-postgres does not allow to run queries concurrently.
+  const essayRows = await db.select().from(essays).where(eq(essays.revision, revision));
+  const sectionRows = await db.select().from(sections).where(eq(sections.revision, revision)).orderBy(asc(sections.essay), asc(sections.position));
+  const answerRows = await db.select().from(answers).where(eq(answers.revision, revision));
   return sortLibrary({
     essays: essayRows.map((row) => ({
       id: row.id,
