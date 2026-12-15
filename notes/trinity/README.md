@@ -22,8 +22,13 @@
 - [ ] Study agency on its own terms using Exodus 23:20–21 and 1 Chronicles 29:20. Test the argument from Revelation 5 against royal homage.
 - [ ] Work through John 5:26 and eternal generation before expanding the paragraph on John 14:28.
 - [ ] Give the personhood and deity of the Spirit a full study. The first essay only sketches the case.
+- [ ] When any quotation is added or revised, check it against the current ESV text and keep the site under Crossway’s 500-verse limit (see the ESV conversion in the evidence file). Whether to seek written permission from Crossway, given its AI clause, is the owner’s decision.
 - [ ] Ask a reader who disagrees to summarize the essay and identify any caricature. Save feedback with permission.
 
 ## First release
 
 The owner approved the first essay, artwork and 13 answers on December 15, 2026. The ministry name remains open. Both repositories were public at release. Keep sensitive notes separate.
+
+## ESV
+
+On December 15, 2026 the owner moved the site to the ESV alone and approved the change to the published essay and About page. The evidence file lists each changed quotation.

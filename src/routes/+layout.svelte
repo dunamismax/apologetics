@@ -68,4 +68,5 @@
   <a href="/" class="brand"><img src="/cross.svg" alt="" width="34" height="34" />Apologetics</a>
   {#if data.review}<span>Local review · Includes drafts</span>{/if}
   <a href="/about/">About this project</a>
+  <p class="notice">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. ESV Text Edition: 2025. The ESV text may not be quoted in any publication made available to the public by a Creative Commons license. The ESV may not be translated in whole or in part into any other language. Used by permission. All rights reserved.</p>
 </footer>

@@ -8,7 +8,7 @@
   <div class="intro">
     <div class="label kicker">About</div>
     <h1>Why Apologetics?</h1>
-    <p>“Be ready always to give an answer” is only part of the instruction. Peter also tells us how to give it, “with meekness and fear” (1 Peter 3:15, KJV).</p>
+    <p>“Always being prepared to make a defense” is only part of the instruction. Peter also tells us how to make it, “with gentleness and respect” (1 Peter 3:15, ESV).</p>
   </div>
   <div class="prose">
     <p>Apologetics is a personal Christian study and writing project. It began with a question about Jesus. What happens to the case for his deity when we give the hardest passages as much attention as the familiar ones?</p>

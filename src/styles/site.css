@@ -67,7 +67,8 @@ h2 { font-size:39px; line-height:1.14; letter-spacing:-.024em }
 .card .more { margin-top:auto }
 .card svg,.primary svg { transition:transform .18s }
 .card:hover .more svg,.primary:hover svg { transform:translateX(4px) }
-footer.wrap { margin-top:80px; border-top:1px solid var(--line); padding:34px 0 42px; color:var(--muted); gap:30px; font-size:15px }
+footer.wrap { margin-top:80px; border-top:1px solid var(--line); padding:34px 0 42px; color:var(--muted); gap:30px; font-size:15px; flex-wrap:wrap }
+footer .notice { order:4; width:100%; margin:0; font-size:13px; line-height:1.5 }
 footer .brand { font-size:25px; letter-spacing:-.8px; color:var(--ink) }
 .intro { padding:68px 0 48px }
 .intro h1 { max-width:24ch }
