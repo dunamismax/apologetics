@@ -1,0 +1,137 @@
+// Unit tests: `pnpm test` compiles them to build/cli/tests and runs them with node --test.
+import assert from 'node:assert/strict';
+import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { test } from 'node:test';
+import { answerHref, publishedOnly, sortLibrary, type Answer, type Essay } from '../src/lib/library.js';
+import { categories, countLabel, matches, normalize, searchText } from '../src/lib/search.js';
+import { compileLibrary, minutes, renderMarkdown } from '../src/lib/server/content.js';
+
+const answer = (fields: Partial<Answer>): Answer => ({
+  id: 'unknown-hour', status: 'published', essay: 'trinity/deity-of-christ', section: 'the-hour-the-son-does-not-know',
+  order: 1, category: 'Knowledge', passage: 'Mark 13:32', question: 'Why didn’t Jesus know the day or the hour?',
+  answer: 'Jesus includes himself among those who do not know.', keywords: ['omniscience', 'Luke 2:52'], ...fields
+});
+const essay = (fields: Partial<Essay>): Essay => ({
+  id: 'trinity/deity-of-christ', status: 'published', title: 'T', description: 'D', featured: false, minutes: 1,
+  html: '<p>x</p>', sections: [], ...fields
+});
+
+test('normalize splits references and drops apostrophes', () => {
+  assert.equal(normalize('Didn’t Jesus know? Mark 13:32, 1John'), 'didnt jesus know mark 13 32 1 john');
+});
+
+test('a reference matches whole words only', () => {
+  const text = searchText(answer({}));
+  assert.ok(matches(text, 'Mark 13:32'));
+  assert.ok(matches(text, 'mark 13'));
+  assert.ok(!matches(text, 'Mark 13:3'));
+  assert.ok(matches(text, 'Luke 2:52'));
+});
+
+test('words must all appear, ignoring common question words', () => {
+  const text = searchText(answer({}));
+  assert.ok(matches(text, 'Why did Jesus know'));
+  assert.ok(matches(text, 'omniscience'));
+  assert.ok(matches(text, 'the Trinity'), 'the topic title is searchable');
+  assert.ok(!matches(text, 'omniscience prayer'));
+  assert.ok(matches(text, ''), 'an empty query matches everything');
+});
+
+test('categories and the count label', () => {
+  assert.deepEqual(categories([answer({ category: 'Prayer' }), answer({ category: 'Identity' }), answer({ category: 'Prayer' })]), ['Identity', 'Prayer']);
+  assert.equal(countLabel(1), '1 answer');
+  assert.equal(countLabel(13), '13 answers');
+  assert.match(countLabel(0), /^No matches/);
+});
+
+test('sorting puts the featured essay first and answers in order', () => {
+  const sorted = sortLibrary({
+    essays: [essay({ id: 'trinity/a' }), essay({ id: 'trinity/b', featured: true })],
+    answers: [answer({ id: 'b', order: 2 }), answer({ id: 'c', order: 1 }), answer({ id: 'a', order: 2 })]
+  });
+  assert.deepEqual(sorted.essays.map((e) => e.id), ['trinity/b', 'trinity/a']);
+  assert.deepEqual(sorted.answers.map((a) => a.id), ['c', 'a', 'b']);
+});
+
+test('publishedOnly keeps no drafts and no answer of a draft essay', () => {
+  const library = publishedOnly({
+    essays: [essay({ id: 'trinity/a' }), essay({ id: 'trinity/b', status: 'draft' })],
+    answers: [answer({ id: 'x', essay: 'trinity/a' }), answer({ id: 'y', essay: 'trinity/a', status: 'draft' }), answer({ id: 'z', essay: 'trinity/b' })]
+  });
+  assert.deepEqual(library.essays.map((e) => e.id), ['trinity/a']);
+  assert.deepEqual(library.answers.map((a) => a.id), ['x']);
+  assert.equal(answerHref(answer({})), '/trinity/deity-of-christ/#the-hour-the-son-does-not-know');
+});
+
+test('Markdown renders with the section IDs the published answers rely on', async () => {
+  const { html, sections } = await renderMarkdown('Intro & more\n\n## Could Jesus be God’s representative?\n\n> A quote  \n> — [John 20:28](https://example.org/?a=1&b=2)\n\n## A greater Father\n', 'test');
+  assert.deepEqual(sections, [
+    { anchor: 'could-jesus-be-gods-representative', heading: 'Could Jesus be God’s representative?' },
+    { anchor: 'a-greater-father', heading: 'A greater Father' }
+  ]);
+  assert.match(html, /<p>Intro &amp; more<\/p>/);
+  assert.match(html, /href="https:\/\/example.org\/\?a=1&amp;b=2"/);
+  assert.match(html, /<br>/);
+  await assert.rejects(renderMarkdown('Hello <span>x</span>', 'test'), /raw HTML/);
+});
+
+test('reading time follows the Markdown word count', () => {
+  assert.equal(minutes('word '.repeat(210).trim()), 1);
+  assert.equal(minutes('word '.repeat(211).trim()), 2);
+});
+
+async function fixture(files: Record<string, string>): Promise<string> {
+  const root = await mkdtemp(join(tmpdir(), 'apologetics-content-'));
+  for (const [path, body] of Object.entries(files)) {
+    await mkdir(join(root, path, '..'), { recursive: true });
+    await writeFile(join(root, path), body);
+  }
+  return root;
+}
+
+const essayFile = (status: string) => `---\ntitle: A title\ndescription: A description.\nstatus: ${status}\n---\n\nText.\n\n## The argument\n\nMore.\n`;
+const answerFile = (fields: string) => `- id: a-question\n  status: published\n  essay: trinity/example\n  section: the-argument\n  order: 1\n  category: Identity\n  passage: John 1:3\n  question: Q?\n  answer: A.\n${fields}`;
+
+test('compileLibrary accepts valid content and enforces every link rule', async (t) => {
+  const cases: [string, Record<string, string>, RegExp | null][] = [
+    ['valid', { 'essays/trinity/example.md': essayFile('published'), 'answers.yaml': answerFile('') }, null],
+    ['unregistered topic', { 'essays/other/example.md': essayFile('published'), 'answers.yaml': '[]' }, /registered topic/],
+    ['nested path', { 'essays/trinity/x/example.md': essayFile('published'), 'answers.yaml': '[]' }, /registered topic/],
+    ['unknown frontmatter key', { 'essays/trinity/example.md': essayFile('published').replace('status', 'author: me\nstatus'), 'answers.yaml': '[]' }, /author/],
+    ['draft parent', { 'essays/trinity/example.md': essayFile('draft'), 'answers.yaml': answerFile('') }, /is a draft/],
+    ['missing section', { 'essays/trinity/example.md': essayFile('published'), 'answers.yaml': answerFile('').replace('the-argument', 'elsewhere') }, /not a section/],
+    ['missing essay', { 'essays/trinity/example.md': essayFile('published'), 'answers.yaml': answerFile('').replace('trinity/example', 'trinity/other') }, /missing essay/],
+    ['duplicate id', { 'essays/trinity/example.md': essayFile('published'), 'answers.yaml': answerFile('') + answerFile('').replace('order: 1', 'order: 2') }, /duplicate id/],
+    ['bad order', { 'essays/trinity/example.md': essayFile('published'), 'answers.yaml': answerFile('').replace('order: 1', 'order: 0') }, /order/]
+  ];
+  for (const [name, files, problem] of cases) {
+    await t.test(name, async () => {
+      const root = await fixture(files);
+      try {
+        if (problem) await assert.rejects(compileLibrary(root), problem);
+        else {
+          const library = await compileLibrary(root);
+          assert.equal(library.essays[0]?.status, 'published');
+          assert.equal(library.answers[0]?.status, 'published');
+          assert.deepEqual(library.answers[0]?.keywords, []);
+        }
+      } finally {
+        await rm(root, { recursive: true, force: true });
+      }
+    });
+  }
+});
+
+test('the repository content compiles, and every answer points at a real section', async () => {
+  const library = await compileLibrary();
+  assert.ok(library.essays.length > 0);
+  for (const a of library.answers) {
+    const parent = library.essays.find((e) => e.id === a.essay);
+    assert.ok(parent?.sections.some((s) => s.anchor === a.section), a.id);
+  }
+  // The Markdown source and the compiled library agree on what is published.
+  const yaml = await readFile('content/answers.yaml', 'utf8');
+  assert.equal((yaml.match(/^\s*status: published$/gm) ?? []).length, library.answers.filter((a) => a.status === 'published').length);
+});

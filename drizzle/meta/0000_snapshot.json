@@ -1,0 +1,346 @@
+{
+  "id": "96cb2117-87b7-42a8-8f56-d876c8d38c4d",
+  "prevId": "00000000-0000-0000-0000-000000000000",
+  "version": "7",
+  "dialect": "postgresql",
+  "tables": {
+    "app.answers": {
+      "name": "answers",
+      "schema": "app",
+      "columns": {
+        "revision": {
+          "name": "revision",
+          "type": "char(40)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "essay": {
+          "name": "essay",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "section": {
+          "name": "section",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "position": {
+          "name": "position",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "category": {
+          "name": "category",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "passage": {
+          "name": "passage",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "question": {
+          "name": "question",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "answer": {
+          "name": "answer",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "keywords": {
+          "name": "keywords",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "answers_section_fkey": {
+          "name": "answers_section_fkey",
+          "tableFrom": "answers",
+          "tableTo": "sections",
+          "schemaTo": "app",
+          "columnsFrom": [
+            "revision",
+            "essay",
+            "section"
+          ],
+          "columnsTo": [
+            "revision",
+            "essay",
+            "anchor"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "answers_pkey": {
+          "name": "answers_pkey",
+          "columns": [
+            "revision",
+            "id"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "answers_id_check": {
+          "name": "answers_id_check",
+          "value": "\"app\".\"answers\".\"id\" ~ '^[a-z0-9]+(-[a-z0-9]+)*$'"
+        },
+        "answers_position_check": {
+          "name": "answers_position_check",
+          "value": "\"app\".\"answers\".\"position\" > 0"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "app.editions": {
+      "name": "editions",
+      "schema": "app",
+      "columns": {
+        "revision": {
+          "name": "revision",
+          "type": "char(40)",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "digest": {
+          "name": "digest",
+          "type": "char(64)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "published_at": {
+          "name": "published_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "editions_revision_check": {
+          "name": "editions_revision_check",
+          "value": "\"app\".\"editions\".\"revision\" ~ '^[0-9a-f]{40}$'"
+        },
+        "editions_digest_check": {
+          "name": "editions_digest_check",
+          "value": "\"app\".\"editions\".\"digest\" ~ '^[0-9a-f]{64}$'"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "app.essays": {
+      "name": "essays",
+      "schema": "app",
+      "columns": {
+        "revision": {
+          "name": "revision",
+          "type": "char(40)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "id": {
+          "name": "id",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "title": {
+          "name": "title",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "description": {
+          "name": "description",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "featured": {
+          "name": "featured",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "minutes": {
+          "name": "minutes",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "html": {
+          "name": "html",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "essays_revision_fkey": {
+          "name": "essays_revision_fkey",
+          "tableFrom": "essays",
+          "tableTo": "editions",
+          "schemaTo": "app",
+          "columnsFrom": [
+            "revision"
+          ],
+          "columnsTo": [
+            "revision"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "essays_pkey": {
+          "name": "essays_pkey",
+          "columns": [
+            "revision",
+            "id"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "essays_id_check": {
+          "name": "essays_id_check",
+          "value": "\"app\".\"essays\".\"id\" ~ '^[a-z0-9]+(-[a-z0-9]+)*/[a-z0-9]+(-[a-z0-9]+)*$'"
+        },
+        "essays_minutes_check": {
+          "name": "essays_minutes_check",
+          "value": "\"app\".\"essays\".\"minutes\" > 0"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "app.sections": {
+      "name": "sections",
+      "schema": "app",
+      "columns": {
+        "revision": {
+          "name": "revision",
+          "type": "char(40)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "essay": {
+          "name": "essay",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "position": {
+          "name": "position",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "anchor": {
+          "name": "anchor",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "heading": {
+          "name": "heading",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "sections_essay_fkey": {
+          "name": "sections_essay_fkey",
+          "tableFrom": "sections",
+          "tableTo": "essays",
+          "schemaTo": "app",
+          "columnsFrom": [
+            "revision",
+            "essay"
+          ],
+          "columnsTo": [
+            "revision",
+            "id"
+          ],
+          "onDelete": "no action",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "sections_pkey": {
+          "name": "sections_pkey",
+          "columns": [
+            "revision",
+            "essay",
+            "position"
+          ]
+        }
+      },
+      "uniqueConstraints": {
+        "sections_anchor_key": {
+          "name": "sections_anchor_key",
+          "nullsNotDistinct": false,
+          "columns": [
+            "revision",
+            "essay",
+            "anchor"
+          ]
+        }
+      },
+      "policies": {},
+      "checkConstraints": {
+        "sections_anchor_check": {
+          "name": "sections_anchor_check",
+          "value": "\"app\".\"sections\".\"anchor\" ~ '^[a-z0-9]+(-[a-z0-9]+)*$'"
+        },
+        "sections_position_check": {
+          "name": "sections_position_check",
+          "value": "\"app\".\"sections\".\"position\" >= 0"
+        }
+      },
+      "isRLSEnabled": false
+    }
+  },
+  "enums": {},
+  "schemas": {
+    "app": "app"
+  },
+  "sequences": {},
+  "roles": {},
+  "policies": {},
+  "views": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}

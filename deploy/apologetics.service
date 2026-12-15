@@ -1,0 +1,41 @@
+# apologetics.page: installed as /etc/systemd/system/apologetics.service by
+# deploy/deploy.sh. The host contract's unit (ubuntu-vm-backup/docs/web-platform.md,
+# section 5), with stricter additions after CapabilityBoundingSet. The site keeps
+# no state of its own, so it has no StateDirectory.
+[Unit]
+Description=apologetics.page SvelteKit website
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+Type=simple
+User=apologetics-web
+Group=apologetics-web
+WorkingDirectory=/srv/www/apologetics.page/current
+Environment=NODE_ENV=production APP_ENV=production ORIGIN=https://apologetics.page HOST=127.0.0.1 PORT=4332
+EnvironmentFile=/etc/web-apps/apologetics/web.env
+ExecStart=/opt/node-26/bin/node /srv/www/apologetics.page/current/build/index.js
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=30
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictRealtime=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+ProtectKernelLogs=true
+ProtectClock=true
+ProtectHostname=true
+RestrictNamespaces=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

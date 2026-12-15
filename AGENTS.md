@@ -8,7 +8,9 @@ Contents: [What this is](#what-this-is) · [Sessions](#start-and-finish-a-sessio
 
 ## What this is
 
-A Christian study and writing desk with a static reading site for [apologetics.page](https://apologetics.page). The owner is learning and writing as a Christian. The work begins with the Trinity and the identity of Jesus. The site is Astro, fully static: its own small scripts for the outline and answer search, no analytics, no forms, no cookies and no third-party assets. It is served by Caddy from the owner's Ubuntu server. The name is provisional.
+A Christian study and writing desk with a reading site for [apologetics.page](https://apologetics.page). The owner is learning and writing as a Christian. The work begins with the Trinity and the identity of Jesus. The site is SvelteKit 3 (Svelte 5, strict TypeScript, Tailwind CSS 4) run by Node 26 behind Caddy on the owner's Ubuntu server, with the published essays and answers in PostgreSQL 18 through Drizzle. No analytics, no cookies, no accounts and no third-party assets; the only form is the Quick Answers search, a GET request. The name is provisional.
+
+Owner decision, 2026-12-15: the site moved from static Astro to the owner's shared web stack (SvelteKit 3, Svelte 5, TypeScript, Tailwind CSS 4, PostgreSQL 18 with Drizzle, Node 26, pnpm, Caddy). SQLx is that stack's Rust driver and has no place in this TypeScript project.
 
 Priorities, in order. Use them to settle any question:
 
@@ -23,7 +25,7 @@ The owner is learning as well as writing. Explain consequential decisions in pla
 ## Start and finish a session
 
 1. **Orient.** Run `git status --short --branch` and `git log -5 --oneline`. Other sessions may be working in this checkout. Keep their changes, never revert or reformat work you did not make, and commit only your own paths. If the tree is clean, `git pull --ff-only origin main`.
-2. **Read.** This file, README.md, the topic's study notebook (`notes/<topic>/README.md`), its evidence file (`research/<topic>/evidence.md`) and the draft. Before changing site code, also read `src/library.ts`, `src/content.config.ts` and `scripts/verify.mjs`.
+2. **Read.** This file, README.md, the topic's study notebook (`notes/<topic>/README.md`), its evidence file (`research/<topic>/evidence.md`) and the draft. Before changing site code, also read `src/lib/library.ts`, `src/lib/server/content.ts`, `src/lib/server/source.ts` and `scripts/verify.ts`.
 3. **Choose.** The owner's request comes first. Otherwise the open items under "Next investigations" in the topic notebook, in order. Keep to the scope asked for: a research-only assignment changes no public copy or site code, and an editorial review leaves files unchanged unless the owner asks for edits.
 4. **Work and verify** ([Commands and verification](#commands-and-verification)). For site or content changes, run `pnpm test` before you finish. If it fails on a clean tree, fixing that comes first.
 5. **Before you finish:** update the evidence file and notebook with what you checked, what changed and what remains open. Fix this file if something in it became wrong. Then report: what changed, what you checked and how, sources you could not verify, the publication state of each affected piece, and exactly what waits on the owner.
@@ -76,11 +78,11 @@ The current Trinity essay is a Nicene and Chalcedonian argument. Keep four kinds
 
 ## Content model and publication
 
-- **Essays** are `content/essays/<topic>/<slug>.md`, copied from `templates/essay.md`. The path is the public URL (`/<topic>/<slug>/`). Frontmatter is strict: `title`, `description`, `status`, `featured`. Level-two headings form the outline, and Astro derives each section ID from its heading text.
-- **Answers** are items in `content/answers.yaml`, copied from `templates/answer.yaml`. `id` is a unique, permanent slug. `essay` names the parent essay's ID. `section` is the exact heading ID without `#`. The three lowest `order` values appear on the home page.
-- **Topics** must be registered in `topics` in `src/library.ts`. Each gets a page and a navigation link. Adding one is an owner decision.
+- **Essays** are `content/essays/<topic>/<slug>.md`, copied from `templates/essay.md`. The path is the public URL (`/<topic>/<slug>/`). Frontmatter is strict: `title`, `description`, `status`, `featured`. Level-two headings form the outline, and each section ID is derived from its heading text (github-slugger, as before).
+- **Answers** are items in `content/answers.yaml`, copied from `templates/answer.yaml`. `id` is a unique, permanent slug. `essay` names the parent essay's ID. `section` is the exact ID of a level-two heading in that essay, without `#`. The three lowest `order` values appear on the home page.
+- **Topics** must be registered in `topics` in `src/lib/topics.ts`. Each gets a page and a navigation link. Adding one is an owner decision.
 - **Study notes** start from `templates/study.md` in `notes/<topic>/`, linked from the topic's README.
-- **Everything starts as `draft`.** Drafts appear in `pnpm run dev` and `pnpm run review` (noindex), never in `dist/`. Only the owner chooses what becomes `published`, piece by piece. A published answer needs a published parent essay. To withdraw an essay, return it and its answers to draft together.
+- **Everything starts as `draft`.** Drafts appear in `pnpm run dev` and `pnpm run review` (noindex), never in `build/library.json`, the database or a release. Only the owner chooses what becomes `published`, piece by piece. A published answer needs a published parent essay. To withdraw an essay, return it and its answers to draft together.
 - **Stable links.** Never rename a published essay path or answer ID. When a heading changes, its section ID changes: update every answer `section` and every link that pointed to it in the same change, and say so in your report.
 
 ## Repository map
@@ -91,12 +93,19 @@ content/answers.yaml      the short answers, each linked to an essay section
 notes/<topic>/README.md   study notebook: guiding question, reading plan, next investigations
 research/<topic>/         evidence.md (sources, locators, decisions) and sources/ (preserved originals)
 templates/                essay.md, answer.yaml, study.md
-src/library.ts            topics, visibility rules, parent and status checks
-src/content.config.ts     strict schemas for essays and answers
-src/pages/, layouts/, components/, styles/site.css   the site (Astro, no client framework)
-src/assets/, public/      the Gethsemane illustration (generated for this project); cross.svg, copied as is
-scripts/verify.mjs        output checks: links, anchors, IDs, visibility, leaks, inline content
-deploy/                   Caddy fragment, prepare.sh (build a candidate), cutover.sh (switch release)
+src/lib/topics.ts         registered topics
+src/lib/library.ts        library types, sorting, visibility (shared by browser and server)
+src/lib/search.ts         Quick Answers matching (the same code filters in the browser and on the server)
+src/lib/server/content.ts compiles content/: strict schemas, Markdown, section IDs, link rules
+src/lib/server/source.ts  the four modes (development, review, preview, production) and where each reads
+src/lib/server/db/        Drizzle schema, the read-only web connection, editions
+src/routes/, lib/components/, styles/site.css, app.css   the site (SvelteKit 3, Svelte 5, Tailwind CSS 4)
+src/lib/assets/, static/  the Gethsemane illustration (generated for this project; PNG original, WebP served); cross.svg
+drizzle/                  reviewed SQL migrations
+bin/                      library.ts (build), migrate.ts and publish.ts (release)
+scripts/                  verify.ts (the full check) and database.ts (its disposable PostgreSQL cluster)
+tests/                    unit.test.ts, and http.ts, the smoke check the deploy also runs
+deploy/                   unit, limits, Caddy fragment, build.sh (outside the lock), deploy.sh (inside it)
 .private/                 ignored; confidential material that must never travel with the repo
 ```
 
@@ -107,23 +116,26 @@ Use Node 26.13.1 (`.node-version`, `engines`, `engineStrict`) and pnpm 12.18.0 (
 | Command | Use |
 | --- | --- |
 | `pnpm install --frozen-lockfile` | Install dependencies exactly as locked |
-| `pnpm run dev` | Local working site with drafts, at localhost:4321. Keep it on localhost |
-| `pnpm run review` | Static copy with drafts in `.review/`, noindex. Keep it local |
-| `pnpm run check` | Astro content and type checks |
-| `pnpm run build` | Production output in `dist/`: published content only |
-| `pnpm run preview` | Serve the production build locally |
-| `pnpm test` | `check`, both builds, then `scripts/verify.mjs`. Required for any site or content change |
+| `pnpm run dev` | Local working site with drafts, at localhost:4321. Keep it on localhost. No database needed |
+| `pnpm run build` | The server in `build/` and `build/library.json` (published content only) |
+| `pnpm run review` | After a build: the built server with drafts, noindex, at localhost:4322. Keep it local |
+| `pnpm run preview` | After a build: the built server with published content only, at localhost:4322 |
+| `pnpm run check` | svelte-check (warnings fail) and the release programs' TypeScript |
+| `pnpm run db:check` | The Drizzle schema and `drizzle/` agree |
+| `pnpm test` | `check`, `db:check`, the build, unit tests, then `scripts/verify.ts`. Required for any site or content change |
+
+`pnpm test` needs PostgreSQL 18's `initdb` and `pg_ctl` (Homebrew `postgresql@18`, Ubuntu `/usr/lib/postgresql/18/bin`, or `PGBIN`). It runs its own disposable cluster and never touches another database.
 
 A change is done when:
 
-1. `pnpm test` passes (not needed for a change confined to `notes/`, `research/` or Markdown docs outside `content/`).
+1. `pnpm test` passes (not needed for a change confined to `notes/`, `research/` or Markdown docs outside `content/`). For deploy scripts, also `shellcheck -x deploy/*.sh`.
 2. You have read the rendered result where a reader meets it: the essay and its outline, the affected answers on Quick Answers, the home page if featured content or order changed, at desktop width and at 375 px with no horizontal scroll. Try the search terms a reader would use for a new or changed answer.
 3. Each changed answer still links to the right section and keeps its qualification.
 4. The evidence file and notebook record what you checked and what remains open.
 
-`pnpm test` checks structure: links, anchors, IDs, visibility, leaks and inline content. It does not check that a source says what we claim. External links and quotations need a reading check by hand. Never weaken a check in `scripts/verify.mjs`, the schemas or `src/library.ts` to make a change pass.
+`pnpm test` checks structure: links, anchors, IDs, visibility, draft and source-note leaks, inline content against each page's policy, the database's roles, migrations and editions, that every page from PostgreSQL is byte-identical to the same page compiled from `content/`, and the outage response. It does not check that a source says what we claim. External links and quotations need a reading check by hand. Never weaken a check in `scripts/verify.ts`, `tests/`, the schemas, `src/lib/server/content.ts` or `src/lib/library.ts` to make a change pass.
 
-Library docs: before writing Astro, Vite or TypeScript configuration code, look up the current documentation with Context7 (`resolve-library-id`, then `query-docs` once per concept). The project is on Astro 7. Skip it for content work and general programming.
+Library docs: before writing SvelteKit, Svelte, Vite, Tailwind CSS, Drizzle or TypeScript code or configuration, look up the current documentation with Context7 (`resolve-library-id`, then `query-docs` once per concept). The project is on SvelteKit 3 and Svelte 5, which differ from older tutorials: configuration lives in `vite.config.ts` (no `svelte.config.js`), `$lib` is the `#lib/*` package import, `$app/stores` is `$app/state`, and `$app/environment` is `$app/env`. Skip it for content work and general programming.
 
 ## Git
 
@@ -138,27 +150,33 @@ Library docs: before writing Astro, Vite or TypeScript configuration code, look 
 **Website visibility and repository visibility are independent.** Both GitHub and Codeberg repositories are public, so every push publishes research, notes, templates and draft text, regardless of `status`. Write accordingly.
 
 - Keep confidential material outside the checkout or in the ignored `.private/` folder, which has no Git backup.
-- Never put private details in site source, frontmatter, keywords, `public/` or a commit message: no addresses, phone numbers, private email, correspondence, or another person's words without their permission.
+- Never put private details in site source, frontmatter, keywords, `static/` or a commit message: no addresses, phone numbers, private email, correspondence, or another person's words without their permission.
 - Feedback from readers is saved only with permission, and anonymized unless they agree otherwise.
 - The site sets no cookies, keeps nothing about visitors and loads nothing from another origin. Keep it that way unless the owner decides otherwise and the About page says so.
 
 ## Releases
 
-There is no automatic deployment. A release happens only at the owner's explicit word for that release, after an approved push. The full procedure is in README.md "Ubuntu releases": `deploy/prepare.sh` builds a candidate from a clean archive of the pushed commit, and `deploy/cutover.sh` runs as root under the shared deploy lock.
+There is no automatic deployment. A release happens only at the owner's explicit word for that release, after an approved push. The procedure is in README.md "Ubuntu releases" and follows the host contract, `/home/sawyer/github/ubuntu-vm-backup/docs/web-platform.md` on the server (read it before a release): `deploy/build.sh` builds and runs `pnpm test` from a clean archive of the pushed commit as `sawyer`, and `deploy/deploy.sh` runs as root under the shared deploy lock: dump, migrate and publish the edition, candidate check, switch, verify, Caddy, public check.
 
-- The server is shared with the owner's other sites. Touch only this site's release directory and Caddy fragment. Never edit the main Caddyfile or another site's files, and never restart shared services.
-- Releases move forward only. If a release breaks, fix it in a new commit and release that. Never point `current` at an older release.
+- The server is shared with the owner's other sites. Touch only this site's release directory, unit, Caddy fragment, database (`apologetics`) and `/etc/web-apps/apologetics/`. Never edit the main Caddyfile or another site's files, and never restart shared services (Caddy, PostgreSQL, other units).
+- Releases move forward only. If a release breaks, fix it in a new commit and release that. Never point `current` at an older release, and never delete or change a published edition.
+- Never run `drizzle-kit push`, `pull` or `migrate` against a real database; `bin/migrate.ts` inside the deploy is the only applier. Migrations stay additive.
 - Never change DNS, Cloudflare settings, TLS or the firewall.
-- After a release, verify `/version.txt`, the home page, the essay, answer search, the `www` redirect and the absence of draft and research files. A local check never proves a deployment.
+- A change to the release layout, entry point, unit or database name also changes `config/applications.json` and `config/paths.txt` in `ubuntu-vm-backup`; the daily backup's recovery drill refuses to publish when they disagree.
+- After a release, verify `/healthz`, `/version.txt`, the home page, the essay, answer search (with and without JavaScript), the `www` redirect, `web-live`, and the absence of draft and research files. A local check never proves a deployment.
 
 ## Pitfalls
 
-- **The Content-Security-Policy is strict** (`deploy/apologetics.page.caddy`): `script-src 'self'; style-src 'self'`, nothing from another origin. An inline `<script>` or `<style>` works in `pnpm run dev` and breaks in production. Astro's processed `<script>` tags are bundled to files and are fine; `is:inline` scripts, inline styles and `<style>` blocks are not. `verify.mjs` fails the build on them, so keep styles in `site.css`.
-- **A heading edit is a link change.** Renaming a level-two heading silently changes its section ID. `pnpm test` catches a broken answer link, but not a link from outside the site.
-- **Draft text leaks through shared strings.** `verify.mjs` checks that draft titles, questions and answers appear nowhere in `dist/`. Do not copy draft wording into published pieces, the About page or descriptions.
-- **The build host has a dependency release-age policy.** The Ubuntu build refuses package versions newer than it allows (commit `67f9559`). When updating a dependency, pin a version old enough to pass there.
-- **The SVGO override.** `pnpm-workspace.yaml` overrides `css-what` to 8.1.0 for a patched version. Recheck it when updating Astro or SVGO, and remove it when the dependency chain resolves a patched version unaided.
-- **The AI source note names the owner.** `research/trinity/sources/` holds the original AI responses, preserved unchanged and public in the repository. `verify.mjs` guards against its opening line reaching the site. Never copy from it into public copy without checking each claim.
+- **The Content-Security-Policy is strict.** SvelteKit sends it on every page it renders (`csp` in `vite.config.ts`), with the hash of its one inline start-up script; Caddy sends the same policy without a hash on everything else (`?Content-Security-Policy` in `deploy/apologetics.page.caddy`). Any other inline `<script>`, `<style>` block or `style=` attribute is blocked in production. Keep styles in `src/styles/site.css`; no Svelte `<style>` blocks, `style:` directives or transitions. `scripts/verify.ts` fails on them. Do not prerender pages: a prerendered page's start-up script would meet Caddy's hashless policy.
+- **SvelteKit's route announcer** carries an inline style that the policy refuses; a plugin in `vite.config.ts` removes it and fails loudly if a SvelteKit upgrade changes it.
+- **A heading edit is a link change.** Renaming a level-two heading silently changes its section ID. `pnpm test` catches a broken answer link (the content compiler and the database's foreign keys refuse it), but not a link from outside the site.
+- **Markdown is rendered as written.** No smart-quote conversion and no raw HTML (the compiler refuses it). Type curly quotation marks, as the house style requires.
+- **Draft text leaks through shared strings.** `scripts/verify.ts` checks that draft titles, questions and answers appear nowhere a reader can reach, page data included. Do not copy draft wording into published pieces, the About page or descriptions.
+- **Production reads only its own edition.** The server serves the edition whose revision equals its release's `REVISION`. A page that is right in `pnpm run preview` but missing in production means the deploy's publish step did not run for that commit.
+- **The build host has a dependency release-age policy.** The Ubuntu build refuses package versions newer than it allows (commit `67f9559`). Every dependency is pinned to the host baseline (`ubuntu-vm-backup/config/web-platform.json`); change versions there and in every repository together, never here alone.
+- **The drizzle-kit override.** `pnpm-workspace.yaml` pins drizzle-kit's legacy `@esbuild-kit` loader to a patched esbuild. Drop it once drizzle-kit no longer depends on it.
+- **PostgreSQL on macOS** refuses to start "multithreaded" unless `LC_ALL` is set; `scripts/database.ts` sets it.
+- **The AI source note names the owner.** `research/trinity/sources/` holds the original AI responses, preserved unchanged and public in the repository. `scripts/verify.ts` guards against its opening line reaching the site. Never copy from it into public copy without checking each claim.
 
 ## Example assignments
 

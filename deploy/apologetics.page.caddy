@@ -1,11 +1,23 @@
+# apologetics.page: installed as /etc/caddy/sites/apologetics.page.caddy by
+# deploy/deploy.sh through caddy-apply, and loaded by the host's main Caddyfile
+# (`import /etc/caddy/sites/*.caddy`), which this file never replaces.
+#
+# The site is a SvelteKit 3 app (apologetics.service on 127.0.0.1:4332). DNS for
+# both names points straight at the host (Cloudflare "DNS only"), so Caddy gets
+# its own certificates. No access log: the site keeps nothing about readers.
+
 (apologetics-headers) {
 	header {
-		Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'; frame-ancestors 'none'"
+		# The app sends its own policy on every page it renders, with the hash
+		# of its start-up script (vite.config.ts). This default, the same policy
+		# without a hash, covers everything else: scripts, styles, fonts, images.
+		?Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
 		Referrer-Policy "no-referrer"
 		X-Content-Type-Options "nosniff"
 		Permissions-Policy "camera=(), geolocation=(), microphone=(), payment=()"
 		Strict-Transport-Security "max-age=31536000"
 		-Server
+		-X-Sveltekit-Page
 	}
 }
 
@@ -17,16 +29,20 @@ www.apologetics.page {
 apologetics.page {
 	import apologetics-headers
 	encode zstd gzip
-	@assets path /_astro/*
-	header @assets Cache-Control "public, max-age=31536000, immutable"
-	@pages not path /_astro/*
-	header @pages Cache-Control "no-cache"
-	root * /srv/www/apologetics.page/current/build
-	file_server
-	handle_errors {
+
+	# SvelteKit fingerprints everything under /_app/immutable/. Everything else
+	# revalidates; the app sets its own Cache-Control on pages and /healthz.
+	@immutable path /_app/immutable/*
+	header @immutable >Cache-Control "public, max-age=31536000, immutable"
+	header ?Cache-Control "no-cache"
+
+	reverse_proxy 127.0.0.1:4332
+
+	handle_errors 502 503 504 {
 		import apologetics-headers
 		header Content-Type "text/plain; charset=utf-8"
 		header Cache-Control "no-store"
-		respond "{err.status_text}"
+		header Retry-After "10"
+		respond "Apologetics is restarting. Please try again in a few seconds." 503
 	}
 }

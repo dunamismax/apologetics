@@ -1,0 +1,29 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "bin/**/*.ts",
+    "scripts/**/*.ts",
+    "tests/**/*.ts",
+    "src/lib/*.ts",
+    "src/lib/server/content.ts",
+    "src/lib/server/revision.ts",
+    "src/lib/server/db/*.ts"
+  ],
+  "exclude": [
+    "build",
+    "node_modules"
+  ],
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": "build/cli",
+    "rootDir": ".",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "target": "ES2023",
+    "types": [
+      "node"
+    ],
+    "allowImportingTsExtensions": false,
+    "verbatimModuleSyntax": true
+  }
+}

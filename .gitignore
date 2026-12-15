@@ -1,12 +1,17 @@
 node_modules/
-.astro/
-dist/
-.review/
+build/
+.svelte-kit/
 .private/
 .env
 .env.*
+!.env.example
 .DS_Store
 *.log
+
+# Retired Astro output, kept ignored so an old local build never dirties a checkout.
+.astro/
+dist/
+.review/
 
 output/playwright/
 .playwright-cli/

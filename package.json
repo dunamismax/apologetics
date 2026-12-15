@@ -1,27 +1,53 @@
 {
   "name": "apologetics",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
-  "scripts": {
-    "dev": "astro dev",
-    "check": "astro check",
-    "build": "astro build",
-    "preview": "astro preview",
-    "test": "pnpm run check && pnpm run review && pnpm run build && node scripts/verify.mjs",
-    "review": "LOCAL_REVIEW=1 astro build"
-  },
-  "dependencies": {
-    "@fontsource-variable/newsreader": "5.3.1",
-    "@fontsource-variable/source-sans-3": "5.3.2",
-    "astro": "7.5.1"
-  },
-  "devDependencies": {
-    "@astrojs/check": "0.9.12",
-    "typescript": "6.0.3",
-    "yaml": "2.9.1"
+  "imports": {
+    "#lib/*": "./src/lib/*"
   },
   "engines": {
     "node": "26.13.1"
   },
-  "packageManager": "pnpm@12.18.0"
+  "packageManager": "pnpm@12.18.0",
+  "scripts": {
+    "dev": "vite dev",
+    "prepare": "svelte-kit sync || true",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --fail-on-warnings && tsc -p tsconfig.cli.json --noEmit",
+    "db:check": "drizzle-kit check && drizzle-kit generate --name=unreviewed 2>&1 | grep -q 'No schema changes'",
+    "build": "vite build && tsc -p tsconfig.cli.json && node build/cli/bin/library.js",
+    "review": "APP_ENV=review HOST=127.0.0.1 PORT=4322 node build/index.js",
+    "preview": "APP_ENV=preview HOST=127.0.0.1 PORT=4322 node build/index.js",
+    "test": "pnpm run check && pnpm run db:check && pnpm run build && node --test 'build/cli/tests/*.test.js' && node build/cli/scripts/verify.js"
+  },
+  "dependencies": {
+    "drizzle-orm": "0.45.4",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/newsreader": "5.3.1",
+    "@fontsource-variable/source-sans-3": "5.3.2",
+    "@sveltejs/adapter-node": "6.0.5",
+    "@sveltejs/kit": "3.4.0",
+    "@sveltejs/vite-plugin-svelte": "7.3.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/hast": "3.0.5",
+    "@types/node": "26.6.6",
+    "@types/pg": "8.23.1",
+    "drizzle-kit": "0.31.11",
+    "hast-util-to-string": "3.0.1",
+    "rehype-slug": "6.0.0",
+    "rehype-stringify": "10.0.1",
+    "remark-gfm": "4.0.1",
+    "remark-parse": "11.0.0",
+    "remark-rehype": "11.1.2",
+    "svelte": "5.58.1",
+    "svelte-check": "4.7.8",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "unified": "11.0.5",
+    "vite": "8.3.8",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  }
 }

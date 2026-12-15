@@ -25,6 +25,8 @@ svg { flex-shrink:0 }
 .wrap { width:min(86%, 1150px); margin-inline:auto }
 .skip { position:absolute; top:-100px; background:white; padding:12px; z-index:3 }
 .skip:focus { top:0 }
+/* SvelteKit's route announcer, hidden without the inline style the policy refuses (vite.config.ts). */
+#svelte-announcer { position:absolute; left:0; top:0; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
 .mast { border-bottom:1px solid var(--line); position:relative; z-index:2 }
 .head,.brand,nav,.search-link,.actions,.more,.row,.duration,.primary,.label,footer,.end { display:flex; align-items:center }
 .head { height:94px; gap:clamp(25px,4vw,65px) }
@@ -78,8 +80,8 @@ footer .brand { font-size:25px; letter-spacing:-.8px; color:var(--ink) }
 .filters label:focus-within { border-color:var(--wine); box-shadow:0 0 0 1px var(--wine) }
 #search { width:100%; outline:none; color:var(--ink); font-size:19px; scroll-margin:200px }
 .categories { display:flex; flex-wrap:wrap; gap:9px; margin:20px 0 32px }
-.categories button { padding:6px 17px; border:1px solid var(--line); border-radius:22px; font-size:16px }
-.categories button[aria-pressed=true] { background:var(--wine); color:white; border-color:var(--wine) }
+.categories a { padding:6px 17px; border:1px solid var(--line); border-radius:22px; font-size:16px }
+.categories a[aria-current] { background:var(--wine); color:white; border-color:var(--wine) }
 .count { color:var(--muted); margin-bottom:10px; font-size:16px }
 #reset { color:var(--wine); font-weight:600 }
 summary { list-style:none }
@@ -168,7 +170,7 @@ aside { position:sticky; top:28px; max-height:calc(100vh - 56px); overflow:auto;
   .prose { font-size:19px; line-height:1.59 }
   .prose h2 { font-size:31px }
   .categories { gap:6px }
-  .categories button { font-size:15px; padding:6px 12px }
+  .categories a { font-size:15px; padding:6px 12px }
   .filters label { padding:12px }
   #search { font-size:16px }
   .question { font-size:23px }

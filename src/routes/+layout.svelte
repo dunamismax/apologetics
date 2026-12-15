@@ -1,0 +1,71 @@
+<script lang="ts">
+  import '@fontsource-variable/newsreader/standard.css';
+  import '@fontsource-variable/newsreader/standard-italic.css';
+  import '@fontsource-variable/source-sans-3';
+  import '../app.css';
+  import { afterNavigate, goto } from '$app/navigation';
+  import { page } from '$app/state';
+  import Icon from '#lib/components/Icon.svelte';
+  import { topics } from '#lib/topics.js';
+
+  let { data, children } = $props();
+
+  const nav: [string, string][] = [
+    ['Home', '/'],
+    ...Object.entries(topics).map(([id, topic]): [string, string] => [topic.title, `/${id}/`]),
+    ['Quick Answers', '/answers/'],
+    ['About', '/about/']
+  ];
+  const current = (path: string) => (path === '/' ? page.url.pathname === '/' : page.url.pathname.startsWith(path));
+
+  let open = $state(false);
+  let menu: HTMLButtonElement | undefined = $state();
+  afterNavigate(() => (open = false));
+
+  function onkeydown(event: KeyboardEvent) {
+    if (event.key === 'Escape' && open) {
+      open = false;
+      menu?.focus();
+    }
+    if (event.key !== '/' || event.metaKey || event.ctrlKey || event.altKey) return;
+    if (event.target instanceof HTMLElement && event.target.matches('input, textarea, select, [contenteditable]')) return;
+    event.preventDefault();
+    const field = document.querySelector<HTMLInputElement>('#search');
+    if (field) field.focus();
+    else if (data.searchable) void goto('/answers/#search');
+  }
+</script>
+
+<svelte:document {onkeydown} />
+
+<svelte:head>
+  {#if data.review}<meta name="robots" content="noindex,nofollow" />{/if}
+  <link rel="canonical" href={new URL(page.url.pathname, 'https://apologetics.page').href} />
+  <link rel="icon" href="/cross.svg" type="image/svg+xml" />
+</svelte:head>
+
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast">
+  <div class="wrap head">
+    <a class="brand" href="/"><img src="/cross.svg" alt="" width="50" height="50" />Apologetics</a>
+    <nav aria-label="Main" id="nav" class:open>
+      {#each nav as [label, path] (path)}
+        <a href={path} aria-current={current(path) ? 'page' : undefined}>{label}</a>
+      {/each}
+    </nav>
+    {#if data.searchable}
+      <a class="search-link" href="/answers/#search" aria-label="Search answers">
+        <Icon name="search" size={19} /><span>Search</span><kbd>/</kbd>
+      </a>
+    {/if}
+    <button id="menu" bind:this={menu} aria-label="Toggle navigation" aria-controls="nav" aria-expanded={open} onclick={() => (open = !open)}>
+      <Icon name="menu" size={25} /><Icon name="close" size={25} />
+    </button>
+  </div>
+</header>
+<main id="main">{@render children()}</main>
+<footer class="wrap">
+  <a href="/" class="brand"><img src="/cross.svg" alt="" width="34" height="34" />Apologetics</a>
+  {#if data.review}<span>Local review · Includes drafts</span>{/if}
+  <a href="/about/">About this project</a>
+</footer>
