@@ -93,6 +93,17 @@ export async function smoke({ base, library, revision, public: viaCaddy = false 
   for (const answer of library.answers) {
     check(answers.body.includes(`href="/${answer.essay}/#${answer.section}"`), `/answers/: no context link for ${answer.id}`);
   }
+  // A browser applies a 304's headers to its cached page, so a revalidated page
+  // must keep its own policy, with the start-up script's hash.
+  const etag = answers.headers.get('etag');
+  check(etag, '/answers/: no ETag');
+  const revalidated = await get(base, '/answers/', { headers: { 'if-none-match': etag } });
+  requests++;
+  check(revalidated.status === 304, `/answers/ revalidated: HTTP ${revalidated.status}, expected 304`);
+  check(
+    revalidated.headers.get('content-security-policy') === answers.headers.get('content-security-policy'),
+    "/answers/ revalidated: the 304 lacks the page's own Content-Security-Policy"
+  );
   const first = library.answers[0];
   if (first) {
     const found = shownAnswers((await page(`/answers/?q=${encodeURIComponent(first.passage)}`)).body);

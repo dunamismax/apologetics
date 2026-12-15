@@ -18,6 +18,18 @@ export const handle: Handle = async ({ event, resolve }) => {
   if (!headers.has('Cache-Control')) headers.set('Cache-Control', response.status >= 400 ? 'no-store' : 'no-cache');
   if (response.status === 503) headers.set('Retry-After', '60');
   if (drafts || response.status >= 400) headers.set('X-Robots-Tag', 'noindex');
+  // SvelteKit answers a matching If-None-Match after this hook, with a 304 that
+  // drops the page's Content-Security-Policy. Caddy then adds its policy without
+  // the start-up script's hash, the browser applies it to the cached page, and
+  // the page never starts. Answer the revalidation here, with the page's headers.
+  const etag = headers.get('etag');
+  const tags = event.request.headers.get('if-none-match')?.split(',').map((tag) => tag.trim().replace(/^W\//, ''));
+  if (response.status === 200 && etag && tags?.includes(etag)) {
+    await response.body?.cancel();
+    headers.delete('content-length');
+    headers.delete('content-type');
+    return new Response(null, { status: 304, headers });
+  }
   return new Response(method === 'HEAD' ? null : response.body, { status: response.status, statusText: response.statusText, headers });
 };
 
