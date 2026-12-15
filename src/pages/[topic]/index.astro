@@ -1,0 +1,27 @@
+---
+import Page from '../../layouts/Page.astro';
+import Highlights from '../../components/Highlights.astro';
+import Icon from '../../components/Icon.astro';
+import {library, topics, minutes, type Topic} from '../../library';
+export function getStaticPaths(){
+  return Object.keys(topics).map(topic => ({params: {topic}}));
+}
+const topic = Astro.params.topic as Topic;
+const {title, description} = topics[topic];
+const {essays, answers} = await library();
+const selected = essays.filter(e => e.id.startsWith(topic + '/'));
+---
+<Page {title} {description}>
+  <div class="wrap intro">
+    <div class="label kicker">Study topic</div>
+    <h1>{title}</h1>
+    <p>{description}</p>
+    {selected.map(essay => <a class="entry" href={'/' + essay.id + '/'}>
+      <span class="label">Essay · {minutes(essay)} min read</span>
+      <h2>{essay.data.title} <Icon name="arrow" size={26}/></h2>
+      <span>{essay.data.description}</span>
+    </a>)}
+    {!selected.length && <p>Studies on this topic are in preparation.</p>}
+  </div>
+  <Highlights answers={answers.filter(a => a.essay.startsWith(topic + '/'))}/>
+</Page>

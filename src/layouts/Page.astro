@@ -1,0 +1,69 @@
+---
+import '@fontsource-variable/newsreader/standard.css';
+import '@fontsource-variable/newsreader/standard-italic.css';
+import '@fontsource-variable/source-sans-3';
+import '../styles/site.css';
+import Icon from '../components/Icon.astro';
+import {library, reviewing, topics} from '../library';
+
+interface Props { title?: string; description?: string }
+const {title, description = 'Christian essays and short answers to questions about Jesus, the Trinity and the Bible.'} = Astro.props;
+const searchable = (await library()).answers.length > 0;
+const nav = [['Home','/'], ...Object.entries(topics).map(([id, topic]) => [topic.title, '/' + id + '/']), ['Quick Answers','/answers/'], ['About','/about/']];
+const current = (path: string) => path === '/' ? Astro.url.pathname === '/' : Astro.url.pathname.startsWith(path);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title ? title + ' · Apologetics' : 'Apologetics · Essays and Quick Answers'}</title>
+    <meta name="description" content={description} />
+    {reviewing && <meta name="robots" content="noindex,nofollow" />}
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <link rel="icon" href="/cross.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <header class="mast">
+      <div class="wrap head">
+        <a class="brand" href="/"><img src="/cross.svg" alt="" width="50" height="50"/>Apologetics</a>
+        <nav aria-label="Main" id="nav">
+          {nav.map(([label, path]) => <a href={path} aria-current={current(path) ? 'page' : undefined}>{label}</a>)}
+        </nav>
+        {searchable && <a class="search-link" href="/answers/#search" aria-label="Search answers">
+          <Icon name="search" size={19}/><span>Search</span><kbd>/</kbd>
+        </a>}
+        <button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">
+          <Icon name="menu" size={25}/><Icon name="close" size={25}/>
+        </button>
+      </div>
+    </header>
+    <main id="main"><slot /></main>
+    <footer class="wrap">
+      <a href="/" class="brand"><img src="/cross.svg" alt="" width="34" height="34"/>Apologetics</a>
+      {reviewing && <span>Local review · Includes drafts</span>}
+      <a href="/about/">About this project</a>
+    </footer>
+    <script>
+      const menu = document.querySelector('#menu')!;
+      const nav = document.querySelector('#nav')!;
+      menu.addEventListener('click', () => {
+        menu.setAttribute('aria-expanded', String(nav.classList.toggle('open')));
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          nav.classList.remove('open');
+          menu.setAttribute('aria-expanded', 'false');
+          (menu as HTMLButtonElement).focus();
+        }
+        if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey ||
+            (e.target instanceof HTMLElement && e.target.matches('input, textarea, select, [contenteditable]'))) return;
+        e.preventDefault();
+        const field = document.querySelector<HTMLInputElement>('#search');
+        if (field) field.focus();
+        else if (document.querySelector('.search-link')) location.href = '/answers/#search';
+      });
+    </script>
+  </body>
+</html>

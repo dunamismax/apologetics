@@ -1,0 +1,26 @@
+---
+import Icon from './Icon.astro';
+import {minutes, topics, type Essay, type Topic} from '../library';
+import {Image} from 'astro:assets';
+import garden from '../assets/gethsemane.png';
+
+interface Props { essay?: Essay }
+const {essay} = Astro.props;
+const key = essay?.id.split('/')[0] as Topic;
+---
+<section class="feature wrap">
+  <div class="lead">
+    <div class="label kicker">
+      {essay ? <>Featured essay <i></i> <a href={'/' + key + '/'}>{topics[key].title}</a></> : 'Christian apologetics'}
+    </div>
+    <h1>{essay?.data.title ?? 'Apologetics'}</h1>
+    <p>{essay?.data.description ?? 'A place for careful study of Scripture and honest answers to questions about the Christian faith.'}</p>
+    <div class="actions">
+      {essay ? <>
+        <a class="primary" href={'/' + essay.id + '/'}>Read the essay<Icon name="arrow"/></a>
+        <span class="duration"><Icon name="time" size={17}/>{minutes(essay)} min read</span>
+      </> : <a class="primary" href="/about/">About the project <Icon name="arrow"/></a>}
+    </div>
+  </div>
+  <Image class="garden" src={garden} alt="An engraving-style illustration of Jesus praying among olive trees above Jerusalem." loading="eager" fetchpriority="high" format="webp" quality={88} />
+</section>

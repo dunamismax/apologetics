@@ -1,0 +1,12 @@
+node_modules/
+.astro/
+dist/
+.review/
+.private/
+.env
+.env.*
+.DS_Store
+*.log
+
+output/playwright/
+.playwright-cli/

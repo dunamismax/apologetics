@@ -1,0 +1,10 @@
+- id: stable-question-slug
+  status: draft
+  essay: trinity/essay-slug
+  section: the-argument
+  order: 100
+  category: Identity
+  passage: John 1:3
+  question: What is the reader asking?
+  answer: Give the answer in a few sentences. Include its strongest reason and one necessary qualification.
+  keywords: [related terms, alternate wording]

@@ -1,0 +1,7 @@
+saveExact: true
+engineStrict: true
+allowBuilds:
+  sharp: true
+  fsevents: false
+overrides:
+  css-what: 8.1.0

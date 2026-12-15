@@ -1,0 +1,27 @@
+{
+  "name": "apologetics",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "check": "astro check",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "pnpm run check && pnpm run review && pnpm run build && node scripts/verify.mjs",
+    "review": "LOCAL_REVIEW=1 astro build"
+  },
+  "dependencies": {
+    "@fontsource-variable/newsreader": "5.3.1",
+    "@fontsource-variable/source-sans-3": "5.3.2",
+    "astro": "7.5.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "typescript": "6.0.3",
+    "yaml": "2.9.1"
+  },
+  "engines": {
+    "node": "26.13.1"
+  },
+  "packageManager": "pnpm@12.18.0"
+}

@@ -1,0 +1,49 @@
+# Evidence for the first Trinity study
+
+Reviewed on December 15, 2026. This is a working record for [the manuscript](../../content/essays/trinity/deity-of-christ.md). The links below lead to passages and source sections checked for this draft. The owner approved the essay and 13 answers for publication on that date.
+
+## Provenance
+
+[Original AI responses](sources/Addressing%20Objections%20to%20Jesus%20Christ.md) · SHA-256 `2bc017df7ef8dd13296bb4bf43a1c51ac414ca3a79b6ee8f583ecbe00f092dfb`
+
+The original lacks the full questions and the image mentioned in its opening. No reconstruction of the missing conversation is needed. Preserve the file unchanged. It supplies questions and leads, including claims that need qualification.
+
+| Source material | Where it went | Editorial decision |
+| --- | --- | --- |
+| Five objections and the philosophical problem | Opening, three sections on the sayings of Jesus, final submission and the return to John 20 | Begin with a tension inside one resurrection narrative. Identify the point at which an argument moves from observation to theological synthesis. |
+| Case without John and Paul | Mark’s portrait, the mountains in Matthew, baptism, Stephen and study notes | First use Mark and Israel’s Scriptures, then Matthew. Reintroduce other witnesses explicitly. Textual comparison alone cannot settle historical independence. |
+| Exaltation and authority | Matthew 28, Philippians 2 and the last Adam | Distinguish authority, exaltation and final submission. Give the Adam reading a fair hearing and specify what changes at Easter. |
+
+## Seven objections
+
+| Read in context | What requires an answer | Where the argument is vulnerable |
+| --- | --- | --- |
+| [John 17](https://www.biblegateway.com/passage/?search=John+17&version=KJV), especially 3, 5, 22 and 24 | Jesus distinguishes himself from the only true God to whom he prays. | A plan can precede creation. The case for personal preexistence depends on how the prayer fits John 1. |
+| [John 14:25–31](https://www.biblegateway.com/passage/?search=John+14%3A25-31&version=KJV) | Greater is comparative. What comparison would console the disciples? | The return to glory is one reading. Gregory’s reasoning about origin is a distinct proposal. |
+| [Mark 13:24–37](https://www.biblegateway.com/passage/?search=Mark+13%3A24-37&version=KJV) | The denial names the Son. It is stronger than a mere prohibition of date setting. | Distinguishing kinds of knowledge requires an account of the incarnation from elsewhere. The Spirit question warrants further study. |
+| [Matthew 28:16–20](https://www.biblegateway.com/passage/?search=Matthew+28%3A16-20&version=KJV%3BNET) | The king receives authority. Compare Daniel 7 and Matthew 11:27. | The KJV has “power.” The manuscript paraphrases the grant as authority. Worship can express royal homage. |
+| [Philippians 2:5–11](https://www.biblegateway.com/passage/?search=Philippians+2%3A5-11&version=KJV%3BNIV) | Exaltation follows obedience. Compare the confession in Isaiah 45:21–25. | The reading about advantage in verse 6 follows the NIV interpretation. Compare the [Biblical Unitarian argument](https://www.biblicalunitarian.com/verses/philippians-2-6-8), especially points 2 and 3. It represents one reading. |
+| [1 Corinthians 15:20–28](https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A20-28&version=KJV) | The Son himself submits even when death is defeated. | Reading this as the final exercise of human dominion depends on verses 21–22, 45 and the psalm echoes. |
+| [Revelation 3:7–13](https://www.biblegateway.com/passage/?search=Revelation+3%3A7-13&version=KJV) and [John 20](https://www.biblegateway.com/passage/?search=John+20&version=KJV) | The risen Jesus calls the Father his God. Thomas calls Jesus his God. | Examine the best case for representative address. Compare Hebrews 1 and Revelation 5 with 1 Chronicles 29:20. |
+
+## Historical witnesses and interpretations
+
+The links to New Advent give English translations. These are witnesses to earlier interpretations. They do not by themselves settle the biblical argument.
+
+- [First Council of Nicaea, Creed](https://www.newadvent.org/fathers/3801.htm), opening confession and appended exclusions. Distinguish generation from creation. Avoid attributing the expanded wording about the Spirit to this version.
+- [Gregory of Nazianzus, Oration 30](https://www.newadvent.org/fathers/310230.htm), §§5, 7, 8, 13 and 15. Read §8 as a discussion of the language in John 20:17. The original material could give the impression he was expounding Revelation 3:12. Use §15 for the distinction in knowledge.
+- [Augustine, On the Trinity I.12](https://www.newadvent.org/fathers/130101.htm). The argument concerns what the Son makes known. Do not derive a new dictionary definition of knowing from this interpretation.
+- [Athanasius, Discourse I against the Arians](https://www.newadvent.org/fathers/28161.htm), chapter 11, §§37–45. His treatment of Philippians 2 relates the Son’s exaltation to the humanity he assumed and to our salvation.
+- [Chalcedon, Definition of Faith](https://www.newadvent.org/fathers/3811.htm) and [Constantinople III, Definition of Faith](https://www.newadvent.org/fathers/3813.htm). Use the first for the preservation of the two natures in one person and the second for divine and human willing. Neither supplies a full psychology of Jesus.
+- R. B. Jamieson, [“1 Corinthians 15.28 and the Grammar of Paul’s Christology”](https://doi.org/10.1017/S0028688519000341), *New Testament Studies* 66.2 (2020), 187–207, especially [section 3](https://www.cambridge.org/core/journals/new-testament-studies/article/1-corinthians-1528-and-the-grammar-of-pauls-christology/F2325EB9B127128A2C6E562342FBE0CF). This is a developed defense of one reading of the Son’s submission.
+
+## Translation checks
+
+- [Hebrews 1:8, NET translator’s note](https://www.biblegateway.com/passage/?search=Hebrews+1&version=NET) weighs the alternative throne rendering. Check the transition into Psalm 102 as a further step.
+- [1 Peter 3:15 in KJV and NET](https://www.biblegateway.com/passage/?search=1+Peter+3&version=KJV%3BNET) differs at the word central to the Isaiah comparison. Specify the reading.
+- [2 Peter 1:1, NET translator’s note](https://www.biblegateway.com/passage/?search=2+Peter+1&version=NET) explains the shared article. Compare 1:11. This answers a grammatical question and leaves authorship open.
+- [Jude 5, NET textual note 24](https://www.biblegateway.com/passage/?search=Jude+1&version=NET) reports several readings for the subject of the deliverance. This is a check against the edition’s notes, not independent manuscript collation.
+
+## Questions for the next revision
+
+Check the remaining secondary allusions in context, confirm any quoted wording against the chosen editions, and decide whether to expand the discussion of the Spirit. Ask whether the strongest competing accounts of John 20:28 and Mark 13:32 would be recognizable to their advocates. The [study notebook](../../notes/trinity/README.md) tracks those questions.

@@ -1,0 +1,142 @@
+- id: unknown-hour
+  status: published
+  essay: trinity/deity-of-christ
+  section: the-hour-the-son-does-not-know
+  order: 1
+  category: Knowledge
+  passage: Mark 13:32
+  question: Why didn’t Jesus know the day or the hour?
+  answer: Jesus includes himself among those who do not know. If the Son took a genuinely human mind, he could learn and have limits in his human knowledge while knowing all things as God. Mark gives the warning to stay awake. How these two ways of knowing meet in one person remains a difficult question.
+  keywords: [omniscience, ignorance, second coming, return, end times, Luke 2:52, Augustine, Gregory]
+
+- id: only-true-god
+  status: published
+  essay: trinity/deity-of-christ
+  section: the-only-true-god
+  order: 2
+  category: Identity
+  passage: John 17:3
+  question: Why does Jesus call the Father the only true God?
+  answer: Jesus distinguishes himself from the Father who sent him. Two verses later he speaks of the glory he shared with the Father before the world existed. Read alongside John 1, this suggests a distinction within the life of the one God. There is no second deity alongside the Father.
+  keywords: [monotheism, preexistence, glory, John 1:1, John 17:5, eternal generation]
+
+- id: greater-father
+  status: published
+  essay: trinity/deity-of-christ
+  section: a-greater-father
+  order: 3
+  category: Authority
+  passage: John 14:28
+  question: What does “the Father is greater than I” mean?
+  answer: Jesus gives his friends a reason to rejoice about his departure. He is going from suffering and death to the glory he shared with his Father. That comparison makes sense of his present condition while leaving room for the equal honor he claims in John 5:23.
+  keywords: [equality, inferior, submission, John 17:5, John 5:19, John 5:23]
+
+- id: my-god
+  status: published
+  essay: trinity/deity-of-christ
+  section: my-god-after-easter
+  order: 4
+  category: Identity
+  passage: Revelation 3:12
+  question: Why does the risen Jesus still say “my God”?
+  answer: The resurrection glorifies Jesus’ humanity. He remains our brother and intercedes for us. That is why the same risen Jesus can call the Father his God in John 20:17 and receive Thomas’s confession in John 20:28. In Revelation 5 the Lamb receives praise from every creature.
+  keywords: [Thomas, Mary, priesthood, Easter, Hebrews 1:8, worship, John 20:17, John 20:28, Revelation 5:13]
+
+- id: given-authority
+  status: published
+  essay: trinity/deity-of-christ
+  section: the-authority-jesus-receives
+  order: 5
+  category: Authority
+  passage: Matthew 28:18
+  question: How can Jesus be given all authority?
+  answer: Daniel 7 pictures a human figure receiving a kingdom. At Easter Jesus stands as the victorious human king who can send his disciples to every nation. That gift is something new even for the eternal Son. He now reigns as the man who has defeated death.
+  keywords: [dominion, Son of Man, Daniel 7:13, Matthew 11:27, Great Commission]
+
+- id: exaltation
+  status: published
+  essay: trinity/deity-of-christ
+  section: why-god-exalts-him
+  order: 6
+  category: Authority
+  passage: Philippians 2:9
+  question: How can God exalt someone who is already divine?
+  answer: What changes is the standing of the crucified Messiah. The one who took a servant’s place is now publicly acclaimed as Lord. Paul describes that honor with language from Isaiah 45:23, where every knee bows to the one God.
+  keywords: [kenosis, servant, equality, exalted, name above every name, Isaiah 45:23, Philippians 2:6]
+
+- id: final-submission
+  status: published
+  essay: trinity/deity-of-christ
+  section: when-the-son-submits
+  order: 7
+  category: Authority
+  passage: 1 Corinthians 15:28
+  question: Why will the Son submit after defeating death?
+  answer: Paul begins with resurrection through a man. As the last Adam, Jesus completes humanity’s calling by bringing creation under God’s rule and offering the kingdom to the Father. The Son himself submits in this role. His victory ends the war against death.
+  keywords: [subject, subjection, authority, eternal submission, Adam, Psalm 8, Psalm 110, 1 Corinthians 15:24]
+
+- id: agency
+  status: published
+  essay: trinity/deity-of-christ
+  section: could-jesus-be-gods-representative
+  order: 8
+  category: Identity
+  passage: John 1:3
+  question: Could Jesus simply be God’s appointed agent?
+  answer: An agent can speak and act for God. But John says that everything that came into being came through the Word. Counting the Word among created agents requires an exception to that sweeping claim. John goes on to identify this Word as the one who became flesh.
+  keywords: [representative, unitarian, creation, created, Logos, John 1:14, Thomas]
+
+- id: without-john-or-paul
+  status: published
+  essay: trinity/deity-of-christ
+  section: what-remains-without-john-or-paul
+  order: 9
+  category: Identity
+  passage: Mark 4:41
+  question: Is there a case for Christ’s deity without John or Paul?
+  answer: Read Psalm 107 beside the stilling of the storm. The sailors cry to the Lord and he quiets the sea. In Mark the disciples cry to Jesus and he commands the waves. The scene adds to a pattern that begins with the Lord’s arrival in Isaiah 40 and the coming of Jesus in Mark 1.
+  keywords: [Synoptic Gospels, Mark 1:3, Mark 2:10, Mark 6:48, Mark 14:62, Job 9, Psalm 107, Isaiah 40:3, walking on water, miracles, forgiveness]
+
+- id: baptism
+  status: published
+  essay: trinity/deity-of-christ
+  section: the-spirit-and-the-name
+  order: 10
+  category: Holy Spirit
+  passage: Matthew 28:19
+  question: Does baptism in one name prove the Trinity?
+  answer: The singular word “name” cannot establish a doctrine on its own. At the Jordan the Father, Son and Spirit are distinguishable. At the end of Matthew, Jesus joins those same three in the act by which disciples of every nation declare their allegiance.
+  keywords: [baptismal formula, Matthew 3:16, Matthew 3:17, Jordan, persons, modalism]
+
+- id: holy-spirit
+  status: published
+  essay: trinity/deity-of-christ
+  section: the-spirit-and-the-name
+  order: 11
+  category: Holy Spirit
+  passage: Acts 5:3–4
+  question: Why believe the Holy Spirit is a divine person?
+  answer: Peter describes lying to the Spirit as lying to God. Elsewhere the Spirit speaks, sends and calls people to his work. Jesus describes the Spirit as the teacher the Father sends at the Son’s request. Together these scenes show divine action and personal relationships.
+  keywords: [personhood, Comforter, Acts 10:19, Acts 13:2, John 14:26, 1 Corinthians 2:10, Trinity]
+
+- id: gethsemane
+  status: published
+  essay: trinity/deity-of-christ
+  section: the-spirit-and-the-name
+  order: 12
+  category: Prayer
+  passage: Mark 14:36
+  question: If Jesus is God, who was he praying to?
+  answer: The Son prays to his Father. They are distinct persons. In Gethsemane the Son also shows what it means to have a human will. He genuinely desires to be spared suffering and freely obeys his Father in the face of it.
+  keywords: [prayed, pray, two wills, incarnation, humanity, submission, cup, garden]
+
+- id: stephen
+  status: published
+  essay: trinity/deity-of-christ
+  section: the-prayer-of-a-dying-man
+  order: 13
+  category: Prayer
+  passage: Acts 7:59
+  question: Did anyone pray to Jesus before Paul’s conversion?
+  answer: In Acts, Stephen sees Jesus at God’s right hand and asks Jesus to receive his spirit. Saul is still on the persecutors’ side. Luke places this prayer before Saul’s conversion and echoes the words Jesus prayed to the Father at his own death.
+  keywords: [Stephen, Saul, Luke 23:46, worship, first Christians]
