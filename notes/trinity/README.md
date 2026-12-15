@@ -32,3 +32,7 @@ The owner approved the first essay, artwork and 13 answers on December 15, 2026.
 ## ESV
 
 On December 15, 2026 the owner moved the site to the ESV alone and approved the change to the published essay and About page. The evidence file lists each changed quotation.
+
+## Reading themes
+
+On December 15, 2026 the owner chose dark mode as the default. The local preview includes the night illustration and a switch back to the light theme. Both themes were checked on the essay, its outline and Quick Answers at desktop width and 375 px. The essay and 13 answers remain published without editorial changes. The owner still decides whether to commit, push and release the design.

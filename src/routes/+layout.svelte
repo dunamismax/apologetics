@@ -6,6 +6,7 @@
   import { afterNavigate, goto } from '$app/navigation';
   import { page } from '$app/state';
   import Icon from '#lib/components/Icon.svelte';
+  import ThemeToggle from '#lib/components/ThemeToggle.svelte';
   import { topics } from '#lib/topics.js';
 
   let { data, children } = $props();
@@ -47,25 +48,28 @@
 <a href="#main" class="skip">Skip to content</a>
 <header class="mast">
   <div class="wrap head">
-    <a class="brand" href="/"><img src="/cross.svg" alt="" width="50" height="50" />Apologetics</a>
+    <a class="brand" href="/">Apologetics</a>
     <nav aria-label="Main" id="nav" class:open>
       {#each nav as [label, path] (path)}
         <a href={path} aria-current={current(path) ? 'page' : undefined}>{label}</a>
       {/each}
     </nav>
-    {#if data.searchable}
-      <a class="search-link" href="/answers/#search" aria-label="Search answers">
-        <Icon name="search" size={19} /><span>Search</span><kbd>/</kbd>
-      </a>
-    {/if}
-    <button id="menu" bind:this={menu} aria-label="Toggle navigation" aria-controls="nav" aria-expanded={open} onclick={() => (open = !open)}>
-      <Icon name="menu" size={25} /><Icon name="close" size={25} />
-    </button>
+    <div class="tools">
+      {#if data.searchable}
+        <a class="search-link" href="/answers/#search" aria-label="Search answers">
+          <Icon name="search" size={19} /><span>Search</span><kbd>/</kbd>
+        </a>
+      {/if}
+      <button id="menu" bind:this={menu} aria-label="Toggle navigation" aria-controls="nav" aria-expanded={open} onclick={() => (open = !open)}>
+        <Icon name="menu" size={25} /><Icon name="close" size={25} />
+      </button>
+      <ThemeToggle />
+    </div>
   </div>
 </header>
 <main id="main">{@render children()}</main>
 <footer class="wrap">
-  <a href="/" class="brand"><img src="/cross.svg" alt="" width="34" height="34" />Apologetics</a>
+  <a href="/" class="brand">Apologetics</a>
   {#if data.review}<span>Local review · Includes drafts</span>{/if}
   <a href="/about/">About this project</a>
   <p class="notice">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. ESV Text Edition: 2025. The ESV text may not be quoted in any publication made available to the public by a Creative Commons license. The ESV may not be translated in whole or in part into any other language. Used by permission. All rights reserved.</p>

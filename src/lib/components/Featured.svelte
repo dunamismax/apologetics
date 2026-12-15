@@ -1,5 +1,6 @@
 <script lang="ts">
   import garden from '#lib/assets/gethsemane.webp';
+  import night from '#lib/assets/gethsemane-night.webp';
   import { essayHref, topicOf, topicTitle } from '#lib/library.js';
   import Icon from './Icon.svelte';
 
@@ -26,14 +27,18 @@
       {/if}
     </div>
   </div>
-  <img
-    class="garden"
-    src={garden}
-    alt="An engraving-style illustration of Jesus praying among olive trees above Jerusalem."
-    loading="eager"
-    fetchpriority="high"
-    decoding="async"
-    width="1536"
-    height="1024"
-  />
+  <!-- Defer the second illustration until the reader approaches the toggle. -->
+  {#each [['dark', night], ['light', garden]] as [theme, image]}
+    <img
+      class="garden"
+      data-theme-image={theme}
+      src={image}
+      alt="An engraving-style illustration of Jesus praying among olive trees above Jerusalem."
+      loading="lazy"
+      fetchpriority="high"
+      decoding="async"
+      width="1536"
+      height="1024"
+    />
+  {/each}
 </section>

@@ -14,6 +14,8 @@ The original lacks the full questions and the image mentioned in its opening. No
 | Case without John and Paul | Mark’s portrait, the mountains in Matthew, baptism, Stephen and study notes | First use Mark and Israel’s Scriptures, then Matthew. Reintroduce other witnesses explicitly. Textual comparison alone cannot settle historical independence. |
 | Exaltation and authority | Matthew 28, Philippians 2 and the last Adam | Distinguish authority, exaltation and final submission. Give the Adam reading a fair hearing and specify what changes at Easter. |
 
+The December 15, 2026 design change pairs the [original Gethsemane illustration](../../src/lib/assets/gethsemane.png) with a [night version](../../src/lib/assets/gethsemane-night.png) based on the same composition. Both are artistic interpretations. The local reading check followed the Mark 13:32 answer to the essay in both themes. No quotations, sources or claims changed or received fresh editorial review.
+
 ## Seven objections
 
 | Read in context | What requires an answer | Where the argument is vulnerable |

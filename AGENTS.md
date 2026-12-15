@@ -12,6 +12,8 @@ A Christian study and writing desk with a reading site for [apologetics.page](ht
 
 Owner decision, 2026-12-15: the site moved from static Astro to the owner's shared web stack (SvelteKit 3, Svelte 5, TypeScript, Tailwind CSS 4, PostgreSQL 18 with Drizzle, Node 26, pnpm, Caddy). SQLx is that stack's Rust driver and has no place in this TypeScript project.
 
+Owner decision, 2026-12-15: dark is the default reading theme. Keep the top-right theme switch available on mobile and desktop. Check both themes when changing the design.
+
 Priorities, in order. Use them to settle any question:
 
 1. **Faithful to the sources.** Every quotation, locator and historical claim can be checked by a reader who follows the link. Never invent a source, quotation, statistic, consensus or result.
@@ -101,7 +103,7 @@ src/lib/server/content.ts compiles content/: strict schemas, Markdown, section I
 src/lib/server/source.ts  the four modes (development, review, preview, production) and where each reads
 src/lib/server/db/        Drizzle schema, the read-only web connection, editions
 src/routes/, lib/components/, styles/site.css, app.css   the site (SvelteKit 3, Svelte 5, Tailwind CSS 4)
-src/lib/assets/, static/  the Gethsemane illustration (generated for this project; PNG original, WebP served); cross.svg
+src/lib/assets/, static/  day and night Gethsemane illustrations (PNG originals, WebP served), cross.svg and theme.js
 drizzle/                  reviewed SQL migrations
 bin/                      library.ts (build), migrate.ts and publish.ts (release)
 scripts/                  verify.ts (the full check) and database.ts (its disposable PostgreSQL cluster)

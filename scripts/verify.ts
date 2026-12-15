@@ -154,6 +154,14 @@ async function crawl(base: string, mode: Mode): Promise<Map<string, Fetched>> {
     check(page.headers.get('content-type')?.startsWith('text/html'), `${mode} ${path}: not HTML`);
     pages.set(path, page);
     const html = page.body;
+    const bootstrap = html.indexOf('<script src="/theme.js"></script>');
+    check(bootstrap >= 0 && bootstrap < html.indexOf('</head>'), `${mode} ${path}: missing early theme selection`);
+    check(html.includes('class="theme-toggle"'), `${mode} ${path}: missing theme control`);
+    if (path === '/') {
+      for (const theme of ['dark', 'light']) {
+        check(html.includes(`data-theme-image="${theme}"`), `${mode} /: missing ${theme} illustration`);
+      }
+    }
     check(/<meta name="robots" content="noindex,nofollow"\/?>/.test(html) === drafts, `${mode} ${path}: wrong indexing directive`);
     check(/noindex/.test(page.headers.get('x-robots-tag') ?? '') === drafts, `${mode} ${path}: wrong X-Robots-Tag`);
     check(html.includes('Local review · Includes drafts') === drafts, `${mode} ${path}: wrong review marker`);
