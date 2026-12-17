@@ -1,6 +1,6 @@
 # Evidence for the first Trinity study
 
-Reviewed on December 15, 2026. This is a working record for [the manuscript](../../content/essays/trinity/deity-of-christ.md). The links below lead to passages and source sections checked for this draft. The owner approved the essay and 13 answers for publication on that date.
+Reviewed on December 15–17, 2026. This is a working record for [the manuscript](../../content/essays/trinity/deity-of-christ.md). The links below lead to passages and source sections checked for this draft. The owner approved the essay and first 13 answers for publication on December 15, 2026, and authorized publishing the remaining seven answers on December 17, 2026.
 
 ## Provenance
 
@@ -96,6 +96,10 @@ All sources in this section were accessed on December 16, 2026. Biblical referen
 ### Quotation scope
 
 Crossway, [Permissions](https://www.crossway.org/permissions/), English web terms, ESV standard use, notice and processing restrictions, checked December 16, 2026. No additional verses quoted in the essay, guide or answers. Existing quotation wording and notices retained. The numerical limits do not resolve the separate exclusion for commentary and biblical reference works or the restriction on automated processing recorded above. No publisher determination of the site’s classification or grant of permission was verified.
+
+## Editorial and publication update, December 17, 2026
+
+Following an audit of the repository and live site, Gethsemane was given its own section (`#prayer-in-gethsemane`) so the `gethsemane` and `praying-again` answers jump directly to the Gethsemane discussion while `#the-spirit-and-the-name` and `#when-we-do-not-know-what-to-pray` keep their existing anchors. The essay’s title, frontmatter description and three contractions in the December 16 prose were brought into line with house style (`## Why aren’t there three gods?` retains its published heading to preserve `#why-arent-there-three-gods`), the unused `Acts 10:19` keyword was removed from `holy-spirit` and the seven December 16 answers were published. No Scripture quotations or source claims changed. The original source file still matches the SHA-256 above.
 
 ## Questions for the next revision
 

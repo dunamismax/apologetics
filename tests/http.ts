@@ -77,6 +77,7 @@ export async function smoke({ base, library, revision, public: viaCaddy = false 
   check(home.headers.get('content-type')?.startsWith('text/html'), '/: not HTML');
   check(!/noindex/.test(home.body + (home.headers.get('x-robots-tag') ?? '')), '/: marked noindex');
   check(!home.body.includes('Local review'), '/: shows the local review marker');
+  check(home.body.includes('property="og:image" content="https://apologetics.page/_app/immutable/assets/'), '/: missing canonical og:image');
   const featured = library.essays[0];
   if (featured) check(home.body.includes(htmlText(featured.title)), '/: the featured essay is missing');
   for (const answer of library.answers.slice(0, 3)) check(home.body.includes(`href="/answers/#${answer.id}"`), `/: missing the highlight ${answer.id}`);
@@ -97,13 +98,15 @@ export async function smoke({ base, library, revision, public: viaCaddy = false 
   // must keep its own policy, with the start-up script's hash.
   const etag = answers.headers.get('etag');
   check(etag, '/answers/: no ETag');
-  const revalidated = await get(base, '/answers/', { headers: { 'if-none-match': etag } });
-  requests++;
-  check(revalidated.status === 304, `/answers/ revalidated: HTTP ${revalidated.status}, expected 304`);
-  check(
-    revalidated.headers.get('content-security-policy') === answers.headers.get('content-security-policy'),
-    "/answers/ revalidated: the 304 lacks the page's own Content-Security-Policy"
-  );
+  for (const tag of [etag, `W/${etag}`]) {
+    const revalidated = await get(base, '/answers/', { headers: { 'if-none-match': tag } });
+    requests++;
+    check(revalidated.status === 304, `/answers/ revalidated (${tag}): HTTP ${revalidated.status}, expected 304`);
+    check(
+      revalidated.headers.get('content-security-policy') === answers.headers.get('content-security-policy'),
+      `/answers/ revalidated (${tag}): the 304 lacks the page's own Content-Security-Policy`
+    );
+  }
   const first = library.answers[0];
   if (first) {
     const found = shownAnswers((await page(`/answers/?q=${encodeURIComponent(first.passage)}`)).body);
@@ -115,8 +118,19 @@ export async function smoke({ base, library, revision, public: viaCaddy = false 
   check(data.headers.get('content-type')?.includes('json'), '/answers/__data.json: not JSON');
   await page('/about/');
 
+  const robots = await page('/robots.txt');
+  check(robots.body.includes('Sitemap: https://apologetics.page/sitemap.xml'), '/robots.txt: missing Sitemap directive');
+  const sitemap = await page('/sitemap.xml');
+  check(sitemap.headers.get('content-type')?.includes('xml'), '/sitemap.xml: not XML');
+  check(sitemap.body.includes('<loc>https://apologetics.page/</loc>'), '/sitemap.xml: missing home URL');
+  for (const essay of library.essays) {
+    check(sitemap.body.includes(`<loc>https://apologetics.page/${essay.id}/</loc>`), `/sitemap.xml: missing ${essay.id}`);
+  }
+  await page('/favicon.ico');
+
   const missing = await page('/no-such-page/', 404);
   check(/noindex/.test(missing.headers.get('x-robots-tag') ?? ''), '404: not marked noindex');
+  check(!missing.body.includes('rel="canonical"'), '404: must not emit a canonical link');
   await page('/trinity/no-such-essay/', 404);
   // Writes are refused: by SvelteKit's cross-site check (403) when the origin
   // differs, otherwise by the read-only hook (405).

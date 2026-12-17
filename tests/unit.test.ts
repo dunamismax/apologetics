@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { answerHref, publishedOnly, sortLibrary, type Answer, type Essay } from '../src/lib/library.js';
-import { categories, countLabel, matches, normalize, searchText } from '../src/lib/search.js';
+import { categories, categoryAnchor, countLabel, matches, normalize, searchText } from '../src/lib/search.js';
 import { compileLibrary, minutes, renderMarkdown } from '../src/lib/server/content.js';
 
 const answer = (fields: Partial<Answer>): Answer => ({
@@ -37,14 +37,45 @@ test('words must all appear, ignoring common question words', () => {
   assert.ok(matches(text, 'the Trinity'), 'the topic title is searchable');
   assert.ok(!matches(text, 'omniscience prayer'));
   assert.ok(matches(text, ''), 'an empty query matches everything');
+  assert.ok(matches(text, '   '), 'a whitespace query matches everything');
+  assert.ok(!matches(text, 'why is it'), 'an all-stopword query matches nothing');
+  assert.ok(!matches(text, "why didn't"), 'a contraction-only stopword query matches nothing');
+});
+
+test('non-numeric terms match word prefixes without substring false positives', () => {
+  const text = searchText(answer({ question: 'Why does a person pray?', answer: 'There is another reason for praying.', keywords: ['prayer'] }));
+  assert.ok(matches(text, 'pray'));
+  assert.ok(matches(text, 'praying'));
+  assert.ok(matches(text, 'prayer'));
+  assert.ok(!matches(text, 'son'), 'son must not match person or reason');
+  assert.ok(!matches(text, 'on'), 'on must not match person or reason');
+});
+
+test('spelled-out and numeric cardinals work without breaking verse references', () => {
+  const threeGods = searchText(answer({ passage: 'Romans 8:11', question: 'Why don’t three persons make three gods?', answer: 'One God in three persons.', keywords: ['three in one', 'one God'] }));
+  const john17 = searchText(answer({ passage: 'John 17:3', question: 'Why does Jesus call the Father the only true God?', answer: 'Jesus prays to the Father.', keywords: ['John 17:3'] }));
+  assert.ok(matches(threeGods, '3 gods'));
+  assert.ok(matches(threeGods, '3 in 1'));
+  assert.ok(matches(threeGods, '1 god'));
+  assert.ok(!matches(john17, '3 gods'), '3 gods must not match verse 3');
+  assert.ok(matches(john17, 'John 17:3 Father'), 'verse followed by a word stays a verse reference');
 });
 
 test('references stay intact alongside keywords and abbreviated book names', () => {
-  const text = searchText(answer({ keywords: ['1 Corinthians 15:28', 'John 16:13–15', 'Luke 2:52'] }));
+  const text = searchText(answer({
+    keywords: ['1 Corinthians 15:28', 'John 16:13–15', 'Luke 2:52', 'Deuteronomy 6:4', 'Proverbs 1:20', 'Genesis 1:26', 'Exodus 23:20', '1 Peter 3:15', 'Psalm 107']
+  }));
   assert.ok(matches(text, 'hour Mk.13:32'));
   assert.ok(matches(text, '1Cor 15:28 Jesus'));
+  assert.ok(matches(text, '1 Cor'));
   assert.ok(matches(text, 'Jn 16:13-15'));
   assert.ok(matches(text, 'Mk 13:32 Lk 2:52'));
+  assert.ok(matches(text, 'Deut 6:4'));
+  assert.ok(matches(text, 'Prov 1:20'));
+  assert.ok(matches(text, 'Gen 1:26'));
+  assert.ok(matches(text, 'Ex 23:20'));
+  assert.ok(matches(text, '1 Pet 3:15'));
+  assert.ok(matches(text, 'Psa 107'));
   assert.ok(!matches(text, 'hour Mk 13:3'));
   assert.ok(!matches(text, 'Mark 2:52'));
   assert.ok(!matches(text, '2 Cor 15:28'));
@@ -52,8 +83,10 @@ test('references stay intact alongside keywords and abbreviated book names', () 
   assert.equal(normalize('Phil spoke'), 'phil spoke');
 });
 
-test('categories and the count label', () => {
+test('categories, anchors and the count label', () => {
   assert.deepEqual(categories([answer({ category: 'Prayer' }), answer({ category: 'Identity' }), answer({ category: 'Prayer' })]), ['Identity', 'Prayer']);
+  assert.equal(categoryAnchor('Holy Spirit'), 'holy-spirit');
+  assert.equal(categoryAnchor('Knowledge'), 'knowledge');
   assert.equal(countLabel(1), '1 answer');
   assert.equal(countLabel(13), '13 answers');
   assert.match(countLabel(0), /^No matches/);

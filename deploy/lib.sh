@@ -14,7 +14,8 @@ set -Eeuo pipefail
     fragment=apologetics.page
     base=/srv/www/$site
     node=/opt/node-26/bin/node
-    node_dir=/opt/node-v26.13.1-linux-x64
+    node_version=$(tr -d '[:space:]' < "$(dirname "${BASH_SOURCE[0]}")/../.node-version")
+    node_dir=/opt/node-v$node_version-linux-x64
     work_root=/home/sawyer/web-work
     dumps=/var/backups/$site
 }

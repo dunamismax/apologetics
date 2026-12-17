@@ -117,12 +117,12 @@
   passage: Acts 5:3–4
   question: Why believe the Holy Spirit is a divine person?
   answer: Peter says that Ananias lied to God when he lied to the Spirit. That leaves open whether the Spirit is distinct from the Father. Jesus describes the Father sending another Helper to teach in his place. Paul says the Spirit knows God’s thoughts as intimately as our own spirit knows ours. The case for a divine person depends on reading those passages together.
-  keywords: [personhood, Helper, Comforter, Acts 10:19, Acts 13:2, John 14:26, 1 Corinthians 2:10, Trinity, Acts 5:4, person, force, power, Ananias, John 14:16, John 16:13, 1 Corinthians 2:11]
+  keywords: [personhood, Helper, Comforter, Acts 13:2, John 14:26, 1 Corinthians 2:10, Trinity, Acts 5:4, person, force, power, Ananias, John 14:16, John 16:13, 1 Corinthians 2:11]
 
 - id: gethsemane
   status: published
   essay: trinity/deity-of-christ
-  section: the-spirit-and-the-name
+  section: prayer-in-gethsemane
   order: 12
   category: Prayer
   passage: Mark 14:36
@@ -142,7 +142,7 @@
   keywords: [Stephen, Saul, Luke 23:46, worship, first Christians]
 
 - id: thomas
-  status: draft
+  status: published
   essay: trinity/deity-of-christ
   section: could-jesus-be-gods-representative
   order: 14
@@ -153,7 +153,7 @@
   keywords: [doubting Thomas, my Lord and my God, John 20:17, John 20:29, John 20:31, John 14:9, Philip, two titles, John 1:3]
 
 - id: royal-homage
-  status: draft
+  status: published
   essay: trinity/deity-of-christ
   section: my-god-after-easter
   order: 15
@@ -164,7 +164,7 @@
   keywords: [worship, royal homage, bow down, David, 1 Chronicles 29:20, Revelation 22:9, angels, Lamb]
 
 - id: spirit-and-power
-  status: draft
+  status: published
   essay: trinity/deity-of-christ
   section: the-spirit-and-the-name
   order: 16
@@ -175,7 +175,7 @@
   keywords: [active force, personification, wisdom, impersonal, finger of God, Matthew 12:28, Luke 11:20, John 14:26, John 16:14, John 16:15, Proverbs 1:20]
 
 - id: spirit-and-hour
-  status: draft
+  status: published
   essay: trinity/deity-of-christ
   section: the-hour-the-son-does-not-know
   order: 17
@@ -186,9 +186,9 @@
   keywords: [omniscience, does the Spirit know, end times, return, 1 Corinthians 2:10, 1 Corinthians 2:11]
 
 - id: praying-again
-  status: draft
+  status: published
   essay: trinity/deity-of-christ
-  section: when-we-do-not-know-what-to-pray
+  section: prayer-in-gethsemane
   order: 18
   category: Prayer
   passage: Mark 14:39
@@ -197,7 +197,7 @@
   keywords: [repeat prayer, praying twice, keep asking, fear, suffering, cup, unanswered prayer, Mark 14:36, trust God]
 
 - id: help-in-prayer
-  status: draft
+  status: published
   essay: trinity/deity-of-christ
   section: when-we-do-not-know-what-to-pray
   order: 19
@@ -208,7 +208,7 @@
   keywords: [weakness, groaning, intercession, no words, cannot pray, can’t pray, how to pray, suffering, Romans 8:27, Romans 8:34]
 
 - id: three-gods
-  status: draft
+  status: published
   essay: trinity/deity-of-christ
   section: why-arent-there-three-gods
   order: 20

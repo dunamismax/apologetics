@@ -17,7 +17,7 @@
 // External links and quotations still need a reading check by hand.
 import { spawn, type ChildProcess } from 'node:child_process';
 import { randomBytes } from 'node:crypto';
-import { cpSync, mkdtempSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { parse } from 'yaml';
@@ -71,6 +71,29 @@ const essays: SourceEssay[] = readdirSync(join(contentRoot, 'content/essays'), {
   });
 check(new Set(answers.map((a) => a.id)).size === answers.length, 'Duplicate answer id');
 const library = JSON.parse(readFileSync('build/library.json', 'utf8')) as Library;
+
+// Distinctive phrases from every preserved source file under research/*/sources/,
+// so no raw source material can leak into a rendered page or data payload.
+const sourceLeaks: { file: string; phrase: string }[] = [];
+for (const topic of readdirSync('research', { withFileTypes: true }).filter((entry) => entry.isDirectory())) {
+  const folder = join('research', topic.name, 'sources');
+  let files: string[];
+  try {
+    files = readdirSync(folder, { recursive: true, encoding: 'utf8' });
+  } catch {
+    continue;
+  }
+  for (const file of files) {
+    const full = join(folder, file);
+    if (!statSync(full).isFile()) continue;
+    const line = readFileSync(full, 'utf8')
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .find((l) => l.length >= 24 && !l.startsWith('#') && !l.startsWith('|'));
+    if (line) sourceLeaks.push({ file: full, phrase: line.slice(0, 32) });
+  }
+}
+check(sourceLeaks.length > 0, 'No preserved source files found for leak checking');
 
 const published = (item: { status: string }) => item.status === 'published';
 const visibleEssay = (mode: Mode, essay: SourceEssay) => mode === 'review' || published(essay);
@@ -138,6 +161,7 @@ function release(revision: string, libraryJson?: string): string {
 
 // --- Crawling ---------------------------------------------------------------
 const PAGE_LINK = /<(?:a|link|img|script)\s[^>]*?(?:href|src)="([^"]+)"/g;
+const SRCSET = /\bsrcset="([^"]+)"/g;
 const SCRIPT_IMPORT = /import\("([^"]+)"\)/g;
 
 async function crawl(base: string, mode: Mode): Promise<Map<string, Fetched>> {
@@ -165,11 +189,16 @@ async function crawl(base: string, mode: Mode): Promise<Map<string, Fetched>> {
     check(/<meta name="robots" content="noindex,nofollow"\/?>/.test(html) === drafts, `${mode} ${path}: wrong indexing directive`);
     check(/noindex/.test(page.headers.get('x-robots-tag') ?? '') === drafts, `${mode} ${path}: wrong X-Robots-Tag`);
     check(html.includes('Local review · Includes drafts') === drafts, `${mode} ${path}: wrong review marker`);
-    check(!html.includes('Stephen, these are five'), `${mode} ${path}: the AI source note leaked`);
+    for (const { file, phrase } of sourceLeaks) {
+      check(!html.includes(phrase), `${mode} ${path}: source file ${file} leaked`);
+    }
     checkPolicy(page, `${mode} ${path}`);
     const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]!);
     check(new Set(ids).size === ids.length, `${mode} ${path}: duplicate HTML id`);
-    const links = [...html.matchAll(PAGE_LINK), ...html.matchAll(SCRIPT_IMPORT)].map((m) => m[1]!.replaceAll('&amp;', '&'));
+    const srcsetLinks = [...html.matchAll(SRCSET)].flatMap((m) =>
+      m[1]!.split(',').map((entry) => entry.trim().split(/\s+/)[0]!).filter(Boolean)
+    );
+    const links = [...html.matchAll(PAGE_LINK), ...html.matchAll(SCRIPT_IMPORT)].map((m) => m[1]!.replaceAll('&amp;', '&')).concat(srcsetLinks);
     for (const link of links) {
       if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(link)) continue;
       const target = new URL(link, base + path);

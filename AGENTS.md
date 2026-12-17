@@ -22,7 +22,7 @@ In order of priority, be faithful to the sources, fair to the critic, honest abo
 
 ## Who decides
 
-The owner decides theology, personal testimony, bylines, affiliations, ministry name, publication, release scope, accounts and expenditure. Within the assignment, agents choose research methods, sources, structure and wording of drafts and notes, and implementation and tests within the existing stack. Agents may maintain operating docs and templates within those decisions.
+The owner decides theology, personal testimony, bylines, affiliations, ministry name, release scope, accounts and expenditure. Within the assignment, agents choose research methods, sources, structure and wording of drafts and notes, publication of new essays and answers (owner decision, 2026-12-17), and implementation and tests within the existing stack. Agents may maintain operating docs and templates within those decisions.
 
 **Get explicit authorization in chat for each action.** An instruction that already names the action and scope suffices. One request can cover several actions if it says so. Approval for one never implies the next.
 
@@ -30,7 +30,7 @@ The owner decides theology, personal testimony, bylines, affiliations, ministry 
 | --- | --- |
 | Attribute a belief or personal detail | Use only what the owner supplied and approved for this project. Never infer a denomination, church membership, conversion story or statement of faith from another project, an admired teacher or preserved writing. |
 | Edit public copy | The owner identifies the material to revise. This includes published essays and answers, headings, About, Home, topic descriptions, metadata, notices and disclosures. A design change leaves the words intact. |
-| Publish or withdraw | The owner chooses each essay and answer and the direction of the status change. Editing a piece leaves its status alone. |
+| Publish or withdraw | Agents may publish new essays and answers without prior owner review (owner decision, 2026-12-17). Withdrawals still require owner authorization. Editing an existing piece leaves its status alone unless changed intentionally. |
 | Expand the site | Ask before adding a topic, dependency, font, image, third-party request or change to the Content-Security-Policy. |
 | Commit, push or release | Each needs its own authorization. A push exposes repository contents. A release publishes an edition. There is no automatic deployment. |
 
@@ -66,7 +66,7 @@ Follow [SOUL.md](SOUL.md). Use the reader’s question for an essay title or ans
 - Start studies from [the study template](templates/study.md) in `notes/<topic>/` and link them from the topic notebook. Topics registered in [topics.ts](src/lib/topics.ts) get a public page and navigation link.
 - Copy [the essay template](templates/essay.md) to `content/essays/<topic>/<slug>.md`. Use only `title`, `description`, `status` and `featured` in frontmatter. Level-two headings form the outline. The path becomes `/<topic>/<slug>/`.
 - Copy [the answer template](templates/answer.yaml) into [answers.yaml](content/answers.yaml). Use a unique slug for `id`, `<topic>/<slug>` for `essay` and the exact outline fragment without `#` for `section`. Use a positive integer for `order`. Home shows the first three visible questions by order, then ID. Keep the main essay featured until replaced.
-- **Start every piece as `draft`.** Only local development and review include drafts, both noindex. Preview reads published content locally. Only published pieces enter `build/library.json`, PostgreSQL and the release. A published answer requires a published parent. Withdraw an essay and all its published answers together.
+- **Publication status.** Only local development and review include drafts, both noindex. Preview reads published content locally. Only published pieces enter `build/library.json`, PostgreSQL and the release. Agents may set `status: published` once sources and checks are complete (owner decision, 2026-12-17). A published answer requires a published parent. Withdraw an essay and all its published answers together.
 - **Keep published paths and answer IDs permanent.** A heading edit can change an anchor. Compare the rendered fragments before and after. Preserve existing anchors where possible. Flag broken external bookmarks before approval and update every affected answer and internal link in the same change. Report any changed anchors.
 
 ## Repository map

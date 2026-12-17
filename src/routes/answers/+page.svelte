@@ -1,7 +1,7 @@
 <script lang="ts">
   import { afterNavigate, replaceState } from '$app/navigation';
   import { page } from '$app/state';
-  import { tick } from 'svelte';
+  import { onDestroy, tick } from 'svelte';
   import Head from '#lib/components/Head.svelte';
   import Icon from '#lib/components/Icon.svelte';
   import { answerHref } from '#lib/library.js';
@@ -21,6 +21,8 @@
   let query = $state(fromUrl(page.url).query);
   let category = $state(fromUrl(page.url).category);
   let input: HTMLInputElement | undefined = $state();
+  let syncTimer: ReturnType<typeof setTimeout> | undefined;
+  let openedForPrint: HTMLDetailsElement[] = [];
 
   const visible = $derived(data.answers.map((answer, i) => (!category || answer.category === category) && matches(index[i]!, query)));
   const count = $derived(visible.filter(Boolean).length);
@@ -33,24 +35,46 @@
     return `/answers/${search ? `?${search}` : ''}`;
   }
 
-  function sync() {
-    replaceState(filterHref(query, category), {});
+  function safeReplace(url: string) {
+    try {
+      replaceState(url, {});
+    } catch {
+      // Some browsers throttle rapid history updates.
+    }
+  }
+
+  function cancelSync() {
+    clearTimeout(syncTimer);
+    syncTimer = undefined;
+  }
+
+  function syncNow() {
+    cancelSync();
+    const hash = location.hash;
+    const keepHash = hash.length > 1 && hash !== '#search' && data.answers.some((answer, i) => `#${answer.id}` === hash && visible[i]);
+    safeReplace(filterHref(query, category) + (keepHash ? hash : ''));
+  }
+
+  function syncDebounced() {
+    cancelSync();
+    syncTimer = setTimeout(syncNow, 200);
   }
 
   function choose(event: MouseEvent, name: string) {
     event.preventDefault();
     category = name;
-    sync();
+    syncNow();
   }
 
   function reset(event: MouseEvent) {
     event.preventDefault();
     query = category = '';
-    sync();
+    syncNow();
     input?.focus();
   }
 
   async function followHash() {
+    cancelSync();
     let hash: string;
     try {
       hash = decodeURIComponent(location.hash.slice(1));
@@ -62,7 +86,7 @@
     if (i < 0) return;
     if (!visible[i]) {
       query = category = '';
-      replaceState(`/answers/#${hash}`, {});
+      safeReplace(`/answers/#${hash}`);
       await tick();
     }
     const item = document.getElementById(hash);
@@ -73,19 +97,38 @@
   }
 
   function toggled(event: Event) {
+    cancelSync();
     const item = event.currentTarget as HTMLDetailsElement;
     if (item.open || location.hash === `#${item.id}`) {
-      replaceState(location.pathname + location.search + (item.open ? `#${item.id}` : ''), {});
+      safeReplace(location.pathname + location.search + (item.open ? `#${item.id}` : ''));
     }
   }
 
+  function openVisibleForPrint() {
+    openedForPrint = [];
+    for (const item of document.querySelectorAll<HTMLDetailsElement>('details.answer:not([hidden])')) {
+      if (!item.open) {
+        item.open = true;
+        openedForPrint.push(item);
+      }
+    }
+  }
+
+  function restoreAfterPrint() {
+    for (const item of openedForPrint) item.open = false;
+    openedForPrint = [];
+  }
+
   afterNavigate(({ to }) => {
+    cancelSync();
     if (to?.url) ({ query, category } = fromUrl(to.url));
     void followHash();
   });
+
+  onDestroy(cancelSync);
 </script>
 
-<svelte:window onhashchange={followHash} />
+<svelte:window onhashchange={followHash} onbeforeprint={openVisibleForPrint} onafterprint={restoreAfterPrint} />
 
 <Head title="Quick Answers" description="Find a short answer by Bible reference or question, then read the full argument." />
 
@@ -96,11 +139,14 @@
     <p>Find a question, read the short answer, then follow the argument in context.</p>
   </div>
   {#if data.answers.length}
-    <form class="filters" method="get" action="/answers/" role="search" onsubmit={(event) => { event.preventDefault(); sync(); }}>
-      <label>
-        <Icon name="search" size={23} />
-        <input id="search" name="q" type="search" aria-label="Search answers" placeholder="Search a question, passage or keyword…" bind:value={query} bind:this={input} oninput={sync} />
-      </label>
+    <form class="filters" method="get" action="/answers/" role="search" onsubmit={(event) => { event.preventDefault(); syncNow(); }}>
+      <div class="search-bar">
+        <label>
+          <Icon name="search" size={23} />
+          <input id="search" name="q" type="search" aria-label="Search answers" placeholder="Search a question, passage or keyword…" bind:value={query} bind:this={input} oninput={syncDebounced} />
+        </label>
+        <button type="submit" class="search-submit">Search</button>
+      </div>
       {#if category}<input type="hidden" name="category" value={category} />{/if}
       <div class="categories">
         {#each ['', ...groups] as name (name)}

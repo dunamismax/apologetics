@@ -8,7 +8,7 @@ The [About page](src/routes/about/+page.svelte) takes its bearings from 1 Peter 
 
 The starting point is the historic Christian confession of one God, Father, Son and Holy Spirit, and of Jesus Christ as fully God and fully human. Say where the study begins. Give a reader who doubts that confession reasons to consider it.
 
-Keep the life of Jesus in view. He learned, prayed, suffered, died for sinners and rose bodily from the dead. In [Gethsemane](content/essays/trinity/deity-of-christ.md#the-spirit-and-the-name), Jesus asks for the cup to pass and freely obeys his Father. Someone who fears that an honest prayer would betray a lack of faith has a reason to linger here. Let the reader see what the incarnation has to do with that fear.
+Keep the life of Jesus in view. He learned, prayed, suffered, died for sinners and rose bodily from the dead. In [Gethsemane](content/essays/trinity/deity-of-christ.md#prayer-in-gethsemane), Jesus asks for the cup to pass and freely obeys his Father. Someone who fears that an honest prayer would betray a lack of faith has a reason to linger here. Let the reader see what the incarnation has to do with that fear.
 
 The owner is studying as well as writing. Leave room to learn and to correct mistakes plainly. This guide describes how to approach the work. Only the owner can supply a personal confession or testimony.
 

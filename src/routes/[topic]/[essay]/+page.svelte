@@ -22,7 +22,7 @@
 
 <svelte:window onscroll={mark} />
 
-<Head title={data.essay.title} description={data.essay.description} />
+<Head title={data.essay.title} description={data.essay.description} type="article" />
 
 <article class="wrap">
   <div class="intro">

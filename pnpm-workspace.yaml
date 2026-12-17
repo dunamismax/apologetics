@@ -6,6 +6,6 @@ allowBuilds:
   esbuild: true
 overrides:
   # drizzle-kit's legacy @esbuild-kit loader otherwise pulls an esbuild with
-  # known advisories; pin it to the tree's patched esbuild (as dunamismax.com
-  # does). Drop this once drizzle-kit no longer depends on @esbuild-kit.
+  # known advisories; pin it to the tree's patched esbuild. Drop this once
+  # drizzle-kit no longer depends on @esbuild-kit.
   "@esbuild-kit/core-utils>esbuild": 0.25.12

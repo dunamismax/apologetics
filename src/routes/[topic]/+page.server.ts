@@ -1,4 +1,5 @@
 import { error } from '@sveltejs/kit';
+import { categoryAnchor } from '#lib/search.js';
 import { library } from '#lib/server/source.js';
 import { isTopic, topics } from '#lib/topics.js';
 import type { PageServerLoad } from './$types';
@@ -19,6 +20,7 @@ export const load: PageServerLoad = async ({ params, locals }) => {
       .map(({ id, title, description, minutes, status }) => ({ id, title, description, minutes, status })),
     groups: categories.map((category) => ({
       category,
+      anchor: categoryAnchor(category),
       questions: questions.filter((answer) => answer.category === category)
     }))
   };

@@ -90,7 +90,7 @@ step=switch
 # before current moves, or it would serve the new release's server build as
 # files. Readers get the fragment's "restarting" 503 for the seconds until the
 # service answers.
-if ! grep -q "reverse_proxy 127.0.0.1:$port\$" "$installed_fragment"; then
+if [[ ! -f $installed_fragment ]] || ! grep -q "reverse_proxy 127.0.0.1:$port\$" "$installed_fragment"; then
     caddy-apply "$fragment" "$release/deploy/$fragment.caddy"
 fi
 if ! cmp -s "$release/deploy/$unit.service" "/etc/systemd/system/$unit.service"; then

@@ -1,10 +1,20 @@
 <script lang="ts">
+  import garden640 from '#lib/assets/gethsemane-640.webp';
+  import garden1024 from '#lib/assets/gethsemane-1024.webp';
   import garden from '#lib/assets/gethsemane.webp';
+  import night640 from '#lib/assets/gethsemane-night-640.webp';
+  import night1024 from '#lib/assets/gethsemane-night-1024.webp';
   import night from '#lib/assets/gethsemane-night.webp';
   import { essayHref, topicOf, topicTitle } from '#lib/library.js';
   import Icon from './Icon.svelte';
 
   let { essay }: { essay: { id: string; title: string; description: string; minutes: number } | null } = $props();
+
+  const sizes = '(max-width: 43.75em) 88vw, (max-width: 53.125em) 43vw, 635px';
+  const illustrations = [
+    { theme: 'dark', src: night, srcset: `${night640} 640w, ${night1024} 1024w, ${night} 1536w`, eager: true },
+    { theme: 'light', src: garden, srcset: `${garden640} 640w, ${garden1024} 1024w, ${garden} 1536w`, eager: false }
+  ] as const;
 </script>
 
 <section class="feature wrap">
@@ -27,15 +37,17 @@
       {/if}
     </div>
   </div>
-  <!-- Defer the second illustration until the reader approaches the toggle. -->
-  {#each [['dark', night], ['light', garden]] as [theme, image]}
+  <!-- Load the default dark illustration immediately; defer the alternate theme image until needed. -->
+  {#each illustrations as item (item.theme)}
     <img
       class="garden"
-      data-theme-image={theme}
-      src={image}
+      data-theme-image={item.theme}
+      src={item.src}
+      srcset={item.srcset}
+      {sizes}
       alt="An engraving-style illustration of Jesus praying among olive trees above Jerusalem."
-      loading="lazy"
-      fetchpriority="high"
+      loading={item.eager ? undefined : 'lazy'}
+      fetchpriority={item.eager ? 'high' : undefined}
       decoding="async"
       width="1536"
       height="1024"

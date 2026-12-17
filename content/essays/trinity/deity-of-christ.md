@@ -1,6 +1,6 @@
 ---
-title: If Jesus Is God, Why Does He Have a God?
-description: Seven objections to the deity of Christ, read in context, from the prayers of Jesus to the worship of the risen Lamb.
+title: If Jesus is God, why does he have a God?
+description: Hard passages on the deity of Christ, the Holy Spirit and prayer, read in context, from the prayers of Jesus to the worship of the risen Lamb.
 status: published
 featured: true
 ---
@@ -28,7 +28,7 @@ Scripture gives this proposal considerable room. God makes Moses like God to Pha
 
 This reading takes seriously the difference between Jesus and the one he represents. It also explains why even extraordinary miracles, taken one at a time, cannot decide the question. Elijah raised a widow’s son (1 Kings 17:17–24).
 
-A [Biblical Unitarian discussion of Thomas’s words](https://www.biblicalunitarian.com/verses/john-20-28) presses the point. Mary has just told the disciples she has seen the Lord and Jesus has called the Father his God. Why couldn’t Thomas use the two titles in just that way? And when John tells us why he wrote his book, two verses after Thomas speaks, he wants us to believe that Jesus is the Messiah, the Son of God (20:30–31). A reader could quite reasonably ask why John didn’t say more.
+A [Biblical Unitarian discussion of Thomas’s words](https://www.biblicalunitarian.com/verses/john-20-28) presses the point. Mary has just told the disciples she has seen the Lord and Jesus has called the Father his God. Why could Thomas not use the two titles in just that way? And when John tells us why he wrote his book, two verses after Thomas speaks, he wants us to believe that Jesus is the Messiah, the Son of God (20:30–31). A reader could quite reasonably ask why John did not say more.
 
 Look at the exchange. Jesus invites Thomas to inspect his wounds and believe. Thomas answers *him*. Jesus then speaks of Thomas having seen *him* and believed. The simplest reading takes both titles as an answer to the one who has shown Thomas his hands. Even so, a king’s representative might receive a title that properly belongs to the king. To decide what John means by calling Jesus the Son of God, we need to go back to the first time he introduces the Son.
 
@@ -186,13 +186,15 @@ That comparison cuts both ways. My own spirit is hardly a second person alongsid
 
 Watch how this works in a congregation. In [Acts 5:1–11](https://www.biblegateway.com/passage/?search=Acts+5&version=ESV) Peter tells Ananias that in lying to the Holy Spirit he has lied to God. That tells us the gravity of the lie. It leaves open how the Spirit relates to the Father. At Antioch in [Acts 13:1–4](https://www.biblegateway.com/passage/?search=Acts+13&version=ESV) the Spirit calls Barnabas and Saul to his own work. The church sends them off in verse 3. In verse 4 Luke credits the Holy Spirit with sending them. And when Paul writes to a church divided over gifts, he says that the one Spirit chooses how to distribute them for the good of everyone ([1 Corinthians 12:4–26](https://www.biblegateway.com/passage/?search=1+Corinthians+12&version=ESV)). The person who has a gift needs the neighbor to whom the Spirit gave a different one.
 
+## Prayer in Gethsemane
+
 How then can Jesus pray to his Father if the Father, Son and Spirit share one divine life and will? The Son alone became human. In Gethsemane ([Mark 14:32–42](https://www.biblegateway.com/passage/?search=Mark+14&version=ESV)) he asks his Father to spare him the cup of suffering and freely yields to his Father’s will. The [Third Council of Constantinople](https://www.newadvent.org/fathers/3813.htm) spoke of two wills in the one Christ, divine and human. His human desire to live and his human obedience both belong to the Son himself.
 
-## When we do not know what to pray
-
-It is easy to read the prayer in Gethsemane too quickly. Jesus has already yielded to his Father in [Mark 14:36](https://www.biblegateway.com/passage/?search=Mark+14&version=ESV). What does he do in verse 39? **He goes back and prays the same words again.**
+It is easy to read that prayer too quickly. Jesus has already yielded to his Father in [Mark 14:36](https://www.biblegateway.com/passage/?search=Mark+14&version=ESV). What does he do in verse 39? **He goes back and prays the same words again.**
 
 Perhaps you have asked for something painful to be taken away and wondered whether asking a second time means you failed to trust God the first time. Jesus asked again. Mark lets us hear how badly he wanted to be spared. Then he shows us Jesus getting to his feet to meet the man who will betray him.
+
+## When we do not know what to pray
 
 Sometimes the difficulty goes deeper. What if you have no idea what to ask for? In [Romans 8:14–27](https://www.biblegateway.com/passage/?search=Romans+8&version=ESV) Paul has just described people who can call God their Father by the Spirit. A few lines later those very people are groaning as they wait for God to redeem their bodies. Paul includes himself among those who struggle to pray.
 
@@ -202,7 +204,7 @@ Paul leaves us room to ask how the Spirit’s groaning relates to our own. But c
 
 ## Why aren’t there three gods?
 
-In a few sentences Paul has spoken of the Father who gave his Son, the Son who pleads for us and the Spirit who helps us pray. If three people who share our human nature are three human beings, why aren’t three divine persons three gods?
+In a few sentences Paul has spoken of the Father who gave his Son, the Son who pleads for us and the Spirit who helps us pray. If three people who share our human nature are three human beings, why are three divine persons not three gods?
 
 Think about the difference between sharing a purpose and sharing a life. Three friends can agree to visit someone in the hospital. Each can go alone. If the Father, Son and Spirit were three independent beings who always agreed about what to do, the objection would stand.
 

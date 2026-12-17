@@ -4,12 +4,12 @@ A Christian study and writing desk with a reading site for [apologetics.page](ht
 
 ## Start here
 
-- Read [If Jesus Is God, Why Does He Have a God?](content/essays/trinity/deity-of-christ.md) or open its [short answers](content/answers.yaml).
+- Read [If Jesus is God, why does he have a God?](content/essays/trinity/deity-of-christ.md) or open its [short answers](content/answers.yaml).
 - Follow the [Trinity study guide](notes/trinity/README.md) to the source material, unresolved questions and suggested reading order.
 - Check the [evidence behind the essay](research/trinity/evidence.md) before revising it.
 - Give an agent [the working instructions](AGENTS.md) and one specific question.
 
-The first release includes the Trinity essay and 13 short answers, approved December 15, 2026. New material starts in draft.
+The Trinity essay and 20 short answers are published (the original 13 on December 15, 2026 and seven more on December 17, 2026).
 
 ## Read the site locally
 
@@ -31,7 +31,7 @@ Open [localhost:4321](http://localhost:4321/). The [essay](http://localhost:4321
 | `pnpm run check` | Svelte, TypeScript and content-schema checks. |
 | `pnpm test` | The checks, schema drift, the build, unit tests and `scripts/verify.ts` (below). External sources require a separate reading check. |
 
-`pnpm test` needs PostgreSQL 18's `initdb` and `pg_ctl` (Homebrew's `postgresql@18` on a Mac, the `postgresql-18` package on Ubuntu, or `PGBIN`). It starts a disposable cluster of its own and never touches another database.
+`pnpm test` needs PostgreSQL 18’s `initdb` and `pg_ctl` (Homebrew’s `postgresql@18` on a Mac, the `postgresql-18` package on Ubuntu, or `PGBIN`). It starts a disposable cluster of its own and never touches another database.
 
 ## From question to publication
 
@@ -40,7 +40,7 @@ Open [localhost:4321](http://localhost:4321/). The [essay](http://localhost:4321
 3. **Write.** Copy [the essay template](templates/essay.md) to `content/essays/<topic>/<slug>.md`. Use one frontmatter title and level-two headings for the outline. The path becomes the public URL. Type curly quotation marks yourself: Markdown is rendered as written. A new topic needs an entry in `topics` in [src/lib/topics.ts](src/lib/topics.ts). Each topic gets a page and a navigation link.
 4. **Condense.** Add an item from [the answer template](templates/answer.yaml) to [content/answers.yaml](content/answers.yaml). Use a unique, permanent ID. Copy the exact section fragment from the essay outline without the hash; it must be a level-two heading of that essay. The three lowest order values appear on the home page. Keep the main essay featured until another takes its place.
 5. **Review.** Read the whole passage, verify quotations and their editions, inspect the opposing argument in its own words and test the draft on mobile. Check that each short answer retains its longer section’s important qualification. Record unresolved concerns in the topic notes.
-6. **Approve.** Only after the owner chooses the exact pieces, change their individual `status` values to `published`. An answer needs a published parent. Run `pnpm test`, then `pnpm run preview`. Inspect the home page, topic, index and links. To withdraw an essay, return its answers and the essay to draft together.
+6. **Publish.** Set `status` to `published` once sources and checks are complete (the owner authorized agents to publish new essays and answers without prior review on December 17, 2026). An answer needs a published parent. Run `pnpm test`, then `pnpm run preview`. Inspect the home page, topic, index and links. To withdraw an essay, return its answers and the essay to draft together.
 7. **Release separately.** There is no automatic deployment. A release publishes exactly what `build/library.json` holds into PostgreSQL. The canonical URL is `https://apologetics.page` in [src/routes/+layout.svelte](src/routes/+layout.svelte). Commits, pushes and production releases need explicit authorization.
 
 ## How the site works
@@ -63,7 +63,7 @@ The site always includes its layout, about page, public topic descriptions and a
 
 GitHub is `origin` and Codeberg is `codeberg` in the original checkout. Remotes are local configuration. On a fresh GitHub clone, add the second remote once with `git remote add codeberg ssh://git@codeberg.org/dunamismax/apologetics.git`. Verify both with `git remote -v`. No automatic mirror is configured.
 
-The stack follows the owner’s shared web platform: SvelteKit 3, Svelte 5, TypeScript, Tailwind CSS 4, PostgreSQL 18 with Drizzle over `pg`, Node 26, pnpm and Caddy. Dependencies are pinned to the host’s baseline versions (`ubuntu-vm-backup/config/web-platform.json`). The fonts are Newsreader and Source Sans 3, served from the site. The Gethsemane illustrations were generated for this project. [The assets folder](src/lib/assets/) holds the day and night originals (`gethsemane.png` and `gethsemane-night.png`) and the matching WebP files served on the home page. The cross is a local SVG. The pnpm override in `pnpm-workspace.yaml` pins drizzle-kit’s legacy esbuild to a patched version; drop it once drizzle-kit no longer depends on `@esbuild-kit`.
+The stack follows the owner’s shared web platform: SvelteKit 3, Svelte 5, TypeScript, Tailwind CSS 4, PostgreSQL 18 with Drizzle over `pg`, Node 26, pnpm and Caddy. Dependencies are pinned to the host’s baseline versions (`ubuntu-vm-backup/config/web-platform.json`). The fonts are Newsreader and Source Sans 3, served from the site. The Gethsemane illustrations were generated for this project. [The assets folder](src/lib/assets/) holds the day and night originals (`gethsemane.png` and `gethsemane-night.png`) and the responsive WebP files served on the home page. The cross is a local SVG, paired with `static/favicon.ico`. The pnpm override in `pnpm-workspace.yaml` pins drizzle-kit’s legacy esbuild to a patched version; drop it once drizzle-kit no longer depends on `@esbuild-kit`.
 
 The schema is [src/lib/server/db/schema.ts](src/lib/server/db/schema.ts). Change it with `pnpm exec drizzle-kit generate --name=NAME`, review the SQL in `drizzle/` (remove any `CREATE SCHEMA "app"`, add grants by hand), and keep every migration additive: the release still serving must keep working. `pnpm run db:check` fails when the schema and `drizzle/` disagree.
 

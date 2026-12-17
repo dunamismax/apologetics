@@ -20,11 +20,9 @@
   ];
   const current = (path: string) => (path === '/' ? page.url.pathname === '/' : page.url.pathname.startsWith(path));
 
-  let ready = $state(false);
   let open = $state(false);
   let menu: HTMLButtonElement | undefined = $state();
   afterNavigate(() => {
-    ready = true;
     open = false;
   });
 
@@ -55,13 +53,14 @@
 
 <svelte:head>
   {#if data.review}<meta name="robots" content="noindex,nofollow" />{/if}
-  <link rel="canonical" href={new URL(page.url.pathname, 'https://apologetics.page').href} />
+  {#if !page.error}<link rel="canonical" href={new URL(page.url.pathname, 'https://apologetics.page').href} />{/if}
+  <link rel="icon" href="/favicon.ico" sizes="32x32" />
   <link rel="icon" href="/cross.svg" type="image/svg+xml" />
 </svelte:head>
 
 <a href="#main" class="skip">Skip to content</a>
 <header class="mast">
-  <div class="wrap head" class:ready>
+  <div class="wrap head">
     <a class="brand" href="/">Apologetics</a>
     <nav aria-label="Main" id="nav" class:open>
       {#each nav as [label, path] (path)}

@@ -11,7 +11,6 @@ import { defineConfig, type Plugin } from 'vite';
 // the policy below (`style-src 'self'`) refuses. Drop the attribute; the
 // #svelte-announcer rule in src/styles/site.css hides it instead. Fails loudly if
 // a SvelteKit upgrade changes the markup, so the policy is never silently broken.
-// (The same fix as rivermind-poker's web/vite.config.ts.)
 function announcerWithoutInlineStyle(): Plugin {
   return {
     name: 'apologetics:announcer-without-inline-style',

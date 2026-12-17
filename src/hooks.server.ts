@@ -22,9 +22,9 @@ export const handle: Handle = async ({ event, resolve }) => {
   // drops the page's Content-Security-Policy. Caddy then adds its policy without
   // the start-up script's hash, the browser applies it to the cached page, and
   // the page never starts. Answer the revalidation here, with the page's headers.
-  const etag = headers.get('etag');
+  const etag = headers.get('etag')?.replace(/^W\//, '');
   const tags = event.request.headers.get('if-none-match')?.split(',').map((tag) => tag.trim().replace(/^W\//, ''));
-  if (response.status === 200 && etag && tags?.includes(etag)) {
+  if (response.status === 200 && etag && tags && (tags.includes('*') || tags.includes(etag))) {
     await response.body?.cancel();
     headers.delete('content-length');
     headers.delete('content-type');

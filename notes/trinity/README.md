@@ -2,13 +2,13 @@
 
 **Guiding question** — Why would someone committed to Israel’s one God speak of Jesus and the Holy Spirit as the first Christians did?
 
-[Essay](../../content/essays/trinity/deity-of-christ.md) · [Quick answers](../../content/answers.yaml) · [Evidence and source checks](../../research/trinity/evidence.md) · [Original three responses](../../research/trinity/sources/Addressing%20Objections%20to%20Jesus%20Christ.md)
+[Essay](../../content/essays/trinity/deity-of-christ.md) · [Quick Answers](../../content/answers.yaml) · [Evidence and source checks](../../research/trinity/evidence.md) · [Original three responses](../../research/trinity/sources/Addressing%20Objections%20to%20Jesus%20Christ.md)
 
 ## A first reading plan
 
 | Session | Read together | Write down before consulting commentary |
 | --- | --- | --- |
-| 1 | John 20:11–31 and 1:1–18 | Who speaks, whom do they address, and how does Jesus respond? |
+| 1 | John 20:11–31 and 1:1–18 | Who speaks, whom do they address and how does Jesus respond? |
 | 2 | Deuteronomy 6:4–9, John 5:19–29, 14:1–31 and 17 | Which claims establish a distinction? Which require a further argument for divine equality? |
 | 3 | Mark 13:24–37, Luke 2:41–52 and Acts 1:6–8 | Where does a statement about knowing differ from a refusal to tell? |
 | 4 | Isaiah 40, Psalm 107, Job 9 and Mark 1, 4 and 6 | Try to explain each scene by delegated authority. What remains? |
@@ -20,11 +20,11 @@
 
 December 16, 2026. Start with [Thomas’s reply](../../content/essays/trinity/deity-of-christ.md#could-jesus-be-gods-representative). Does John 20:31 settle what John means by *Son of God*? Then compare the assembly before David with [the singers before the Lamb](../../content/essays/trinity/deity-of-christ.md#my-god-after-easter). What does the next verse in Chronicles add?
 
-Continue with [Could the Holy Spirit just be God’s power?](spirit-and-prayer.md). Read Mark 14:32–42 and Romans 8:9–39 alongside [the section on prayer](../../content/essays/trinity/deity-of-christ.md#when-we-do-not-know-what-to-pray) and [the question of three gods](../../content/essays/trinity/deity-of-christ.md#why-arent-there-three-gods). The [evidence record](../../research/trinity/evidence.md#thomas-the-lamb-and-the-spirit-december-16-2026) distinguishes the biblical observations from the conclusions.
+Continue with [Could the Holy Spirit just be God’s power?](spirit-and-prayer.md). Read Mark 14:32–42 and Romans 8:9–39 alongside [Prayer in Gethsemane](../../content/essays/trinity/deity-of-christ.md#prayer-in-gethsemane), [the section on prayer](../../content/essays/trinity/deity-of-christ.md#when-we-do-not-know-what-to-pray) and [the question of three gods](../../content/essays/trinity/deity-of-christ.md#why-arent-there-three-gods). The [evidence record](../../research/trinity/evidence.md#thomas-the-lamb-and-the-spirit-december-16-2026) distinguishes the biblical observations from the conclusions.
 
-The essay and original 13 answers retain published status. The five revised answers concern the unknown hour, the only true God, baptism, the Spirit’s personhood and Gethsemane. The owner still decides which of these seven new [draft answers](../../content/answers.yaml), if any, to publish.
+On December 17, 2026 Gethsemane received its own section (`#prayer-in-gethsemane`) so the `gethsemane` and `praying-again` answers link directly to it, the unused `Acts 10:19` keyword was removed from `holy-spirit`, and the seven answers below were published (bringing the total to 20 published answers). The owner also authorized agents on December 17, 2026 to publish new material without prior review going forward.
 
-| ID | Question to review |
+| ID | Published question |
 | --- | --- |
 | `thomas` | Was Thomas addressing Jesus or the Father? |
 | `royal-homage` | How much can a bow before a king explain? |

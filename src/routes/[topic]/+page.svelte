@@ -14,11 +14,14 @@
       <div class="label kicker">Study topic</div>
       <h1>{data.topic.title}</h1>
       <p>{data.topic.description}</p>
-      {#if data.topic.id === 'trinity'}
-        <p>On the cross Jesus entrusts his spirit to his Father. When Stephen is dying, he entrusts his spirit to Jesus. Where is the Holy Spirit in that scene? Luke tells us that the Spirit fills the man who is praying.</p>
+      {#if data.topic.note}
+        <p>{data.topic.note}</p>
+      {/if}
+      {#if data.topic.passages?.length}
         <div class="actions">
-          <a class="more" href="https://www.biblegateway.com/passage/?search=Luke+23&version=ESV">Luke 23:44–49 <Icon name="arrow" size={17} /></a>
-          <a class="more" href="https://www.biblegateway.com/passage/?search=Acts+7%3A54-60&version=ESV">Acts 7:54–60 <Icon name="arrow" size={17} /></a>
+          {#each data.topic.passages as passage (passage.href)}
+            <a class="more" href={passage.href}>{passage.label} <Icon name="arrow" size={17} /></a>
+          {/each}
         </div>
       {/if}
     </div>
@@ -42,12 +45,12 @@
         <a class="more" href="/answers/">Search answers <Icon name="search" size={18} /></a>
       </div>
       <div class="categories">
-        {#each data.groups as group, i (group.category)}
-          <a href="#group-{i + 1}">{group.category}</a>
+        {#each data.groups as group (group.anchor)}
+          <a href="#{group.anchor}">{group.category}</a>
         {/each}
       </div>
-      {#each data.groups as group, i (group.category)}
-        <section class="topic-group" id="group-{i + 1}">
+      {#each data.groups as group (group.anchor)}
+        <section class="topic-group" id={group.anchor}>
           <h3>{group.category}</h3>
           <ul>
             {#each group.questions as answer (answer.id)}
