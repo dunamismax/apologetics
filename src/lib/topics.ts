@@ -3,7 +3,7 @@
 export const topics = {
   trinity: {
     title: 'The Trinity',
-    description: 'Christians confess one God in three persons. How do the words and works of Jesus lead us to speak of the Father, Son, and Holy Spirit this way?'
+    description: 'Christians confess one God in three persons. The Father, Son and Holy Spirit each share the whole life of the one God. Why speak of God this way?'
   }
 } as const satisfies Record<string, { title: string; description: string }>;
 

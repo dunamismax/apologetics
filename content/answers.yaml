@@ -6,8 +6,8 @@
   category: Knowledge
   passage: Mark 13:32
   question: Why didn’t Jesus know the day or the hour?
-  answer: Jesus includes himself among those who do not know. If the Son took a genuinely human mind, he could learn and have limits in his human knowledge while knowing all things as God. Mark gives the warning to stay awake. How these two ways of knowing meet in one person remains a difficult question.
-  keywords: [omniscience, ignorance, second coming, return, end times, Luke 2:52, Augustine, Gregory]
+  answer: Jesus includes himself with the angels among those who do not know. That makes a simple refusal to tell the disciples hard to sustain. If the Son took a human mind capable of learning, he could lack that knowledge humanly while knowing all things as God. That distinction comes from the wider case for the incarnation. Mark leaves open how one Son experiences both kinds of knowledge.
+  keywords: [unknown hour, omniscience, ignorance, second coming, return, end times, Luke 2:52, Augustine, Gregory, human mind, disclosure, date, end of the world]
 
 - id: only-true-god
   status: published
@@ -17,8 +17,8 @@
   category: Identity
   passage: John 17:3
   question: Why does Jesus call the Father the only true God?
-  answer: Jesus distinguishes himself from the Father who sent him. Two verses later he speaks of the glory he shared with the Father before the world existed. Read alongside John 1, this suggests a distinction within the life of the one God. There is no second deity alongside the Father.
-  keywords: [monotheism, preexistence, glory, John 1:1, John 17:5, eternal generation]
+  answer: Jesus prays to the Father who sent him. Christians agree that there is only one true God. The question is whether the Son shares his divine life. The glory Jesus speaks of in John 17:5 could refer to God’s plan for him. Read alongside John 1:1–3, the prayer sounds like a request to return to the Father with whom he lived before creation.
+  keywords: [monotheism, preexistence, glory, John 1:1, John 17:5, eternal generation, one God, three persons, three gods, John 17:24]
 
 - id: greater-father
   status: published
@@ -105,8 +105,8 @@
   category: Holy Spirit
   passage: Matthew 28:19
   question: Does baptism in one name prove the Trinity?
-  answer: The singular word “name” cannot establish a doctrine on its own. At the Jordan the Father, Son and Spirit are distinguishable. At the end of Matthew, Jesus joins those same three in the act by which disciples of every nation declare their allegiance.
-  keywords: [baptismal formula, Matthew 3:16, Matthew 3:17, Jordan, persons, modalism]
+  answer: No. The word “name” alone cannot tell us how the three are related. At Jesus’ baptism the Father speaks about his Son as the Spirit descends on him. What calls for explanation is why Jesus includes all three when he tells disciples how to baptize people who are committing themselves to the one God.
+  keywords: [baptismal formula, Matthew 3:16, Matthew 3:17, Jordan, persons, modalism, one God, three persons, baptism of Jesus, Great Commission]
 
 - id: holy-spirit
   status: published
@@ -116,8 +116,8 @@
   category: Holy Spirit
   passage: Acts 5:3–4
   question: Why believe the Holy Spirit is a divine person?
-  answer: Peter describes lying to the Spirit as lying to God. Elsewhere the Spirit speaks, sends and calls people to his work. Jesus describes the Spirit as the teacher the Father sends at the Son’s request. Together these scenes show divine action and personal relationships.
-  keywords: [personhood, Helper, Comforter, Acts 10:19, Acts 13:2, John 14:26, 1 Corinthians 2:10, Trinity]
+  answer: Peter says that Ananias lied to God when he lied to the Spirit. That leaves open whether the Spirit is distinct from the Father. Jesus describes the Father sending another Helper to teach in his place. Paul says the Spirit knows God’s thoughts as intimately as our own spirit knows ours. The case for a divine person depends on reading those passages together.
+  keywords: [personhood, Helper, Comforter, Acts 10:19, Acts 13:2, John 14:26, 1 Corinthians 2:10, Trinity, Acts 5:4, person, force, power, Ananias, John 14:16, John 16:13, 1 Corinthians 2:11]
 
 - id: gethsemane
   status: published
@@ -127,8 +127,8 @@
   category: Prayer
   passage: Mark 14:36
   question: If Jesus is God, who was he praying to?
-  answer: The Son prays to his Father. They are distinct persons. In Gethsemane the Son also shows what it means to have a human will. He genuinely desires to be spared suffering and freely obeys his Father in the face of it.
-  keywords: [prayed, pray, two wills, incarnation, humanity, submission, cup, garden]
+  answer: Jesus prays to his Father, someone he loves and obeys. As the Son he shares the Father’s divine will. As a man he genuinely wants to live. Mark tells us that even after yielding to his Father, Jesus goes back and makes the same request again. His obedience leaves room for an honest plea to be spared.
+  keywords: [prayed, pray, two wills, incarnation, humanity, submission, cup, garden, praying to himself, afraid, fear, Mark 14:39, human will]
 
 - id: stephen
   status: published
@@ -140,3 +140,80 @@
   question: Did anyone pray to Jesus before Paul’s conversion?
   answer: In Acts, Stephen sees Jesus at God’s right hand and asks Jesus to receive his spirit. Saul is still on the persecutors’ side. Luke places this prayer before Saul’s conversion and echoes the words Jesus prayed to the Father at his own death.
   keywords: [Stephen, Saul, Luke 23:46, worship, first Christians]
+
+- id: thomas
+  status: draft
+  essay: trinity/deity-of-christ
+  section: could-jesus-be-gods-representative
+  order: 14
+  category: Identity
+  passage: John 20:28
+  question: Was Thomas calling Jesus God or speaking to the Father?
+  answer: Thomas answers the wounded Jesus, who then speaks of Thomas seeing him and believing. That exchange favors taking both titles as addressed to Jesus. A representative can bear someone else’s title, so the address alone leaves a question. John has already introduced Jesus as the Word through whom everything was made.
+  keywords: [doubting Thomas, my Lord and my God, John 20:17, John 20:29, John 20:31, John 14:9, Philip, two titles, John 1:3]
+
+- id: royal-homage
+  status: draft
+  essay: trinity/deity-of-christ
+  section: my-god-after-easter
+  order: 15
+  category: Identity
+  passage: Revelation 5:13
+  question: Could worship of Jesus be the honor due to a king?
+  answer: A bow could mean that. Israel bowed before both God and David, then offered sacrifices to the Lord. In Revelation every creature sings one song of praise to God and the Lamb forever. The Lamb still receives the scroll from God. Yet John places him alongside God as the recipient of all creation’s praise.
+  keywords: [worship, royal homage, bow down, David, 1 Chronicles 29:20, Revelation 22:9, angels, Lamb]
+
+- id: spirit-and-power
+  status: draft
+  essay: trinity/deity-of-christ
+  section: the-spirit-and-the-name
+  order: 16
+  category: Holy Spirit
+  passage: John 16:13–15
+  question: Could the Holy Spirit just be God’s power?
+  answer: The Bible can give a voice to something impersonal. Wisdom calls out in Proverbs 1. What carries more weight is Jesus’ promise to his friends. Just as Jesus taught them what he received from his Father, the Helper will teach them what he receives from Jesus. That continuing relationship gives us reason to speak of a person.
+  keywords: [active force, personification, wisdom, impersonal, finger of God, Matthew 12:28, Luke 11:20, John 14:26, John 16:14, John 16:15, Proverbs 1:20]
+
+- id: spirit-and-hour
+  status: draft
+  essay: trinity/deity-of-christ
+  section: the-hour-the-son-does-not-know
+  order: 17
+  category: Knowledge
+  passage: Mark 13:32
+  question: If only the Father knows the hour, what about the Holy Spirit?
+  answer: Jesus singles out the Father. The appeal to Jesus’ human limitations cannot explain the Spirit’s knowledge. Paul says the Spirit knows God’s thoughts from within. Read together, these passages suggest that Jesus is warning his hearers against expecting a date from anyone he names. Mark gives no separate explanation of the Spirit. Why Jesus names the Father alone remains a real difficulty.
+  keywords: [omniscience, does the Spirit know, end times, return, 1 Corinthians 2:10, 1 Corinthians 2:11]
+
+- id: praying-again
+  status: draft
+  essay: trinity/deity-of-christ
+  section: when-we-do-not-know-what-to-pray
+  order: 18
+  category: Prayer
+  passage: Mark 14:39
+  question: Is asking God again a sign that I lack faith?
+  answer: Asking again can be an act of trust. In Gethsemane Jesus has already yielded to his Father when he goes back and prays the same words. He still has to face the cross. His example gives us room to ask again without promising that the suffering will pass.
+  keywords: [repeat prayer, praying twice, keep asking, fear, suffering, cup, unanswered prayer, Mark 14:36, trust God]
+
+- id: help-in-prayer
+  status: draft
+  essay: trinity/deity-of-christ
+  section: when-we-do-not-know-what-to-pray
+  order: 19
+  category: Prayer
+  passage: Romans 8:26–27
+  question: What if I don’t know what to pray for?
+  answer: Paul counts himself among those who struggle to pray. The Spirit intercedes for them in keeping with God’s will, and the risen Jesus also pleads for them at God’s right hand. Paul leaves questions about how the Spirit’s groaning relates to ours. He is clear that God knows the Spirit’s mind even when we cannot find words.
+  keywords: [weakness, groaning, intercession, no words, cannot pray, can’t pray, how to pray, suffering, Romans 8:27, Romans 8:34]
+
+- id: three-gods
+  status: draft
+  essay: trinity/deity-of-christ
+  section: why-arent-there-three-gods
+  order: 20
+  category: Identity
+  passage: Romans 8:11
+  question: Why don’t three persons make three gods?
+  answer: Christians mean that the Father, Son and Spirit share one undivided divine life. Consider the promise of resurrection. The Father gives life through his Spirit. Jesus gives life as the Father does and can do nothing independently of him (John 5:19–21). Even creatures can cooperate. Seeing one giver of life here depends on the wider case for the deity of the Son and Spirit.
+  keywords: [one God, three in one, one in three, Trinity, three persons, tritheism, monotheism, contradiction, Mark 12:29, Deuteronomy 6:4, John 5:19, John 5:21, resurrection]

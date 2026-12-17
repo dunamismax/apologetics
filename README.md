@@ -20,7 +20,7 @@ pnpm install --frozen-lockfile
 pnpm run dev
 ```
 
-Open [localhost:4321](http://localhost:4321/). The [essay](http://localhost:4321/trinity/deity-of-christ/) has a linked outline. On [Quick Answers](http://localhost:4321/answers/) try `Mark 13:32`, `omniscience` or the Prayer filter. Press `/` to focus search. Open a question to get its link in the address bar. Search covers the answer index and its keywords, and works without JavaScript too. Edits to `content/` show on the next page load. Local reading needs no database. Use your editor for research and personal notes.
+Open [localhost:4321](http://localhost:4321/). The [essay](http://localhost:4321/trinity/deity-of-christ/) has a linked outline. On [Quick Answers](http://localhost:4321/answers/) try `Mark 13:32`, `hour Mk 13:32`, `omniscience` or the Prayer filter. [The Trinity](http://localhost:4321/trinity/) groups all visible questions by category. New answers carry a draft label in local review. Press `/` to focus search. Open a question to get its link in the address bar. Search covers the answer index and its keywords, and works without JavaScript too. Edits to `content/` show on the next page load. Local reading needs no database. Use your editor for research and personal notes.
 
 | Command | What it checks or produces |
 | --- | --- |

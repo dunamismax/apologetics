@@ -51,7 +51,12 @@
   }
 
   async function followHash() {
-    const hash = decodeURIComponent(location.hash.slice(1));
+    let hash: string;
+    try {
+      hash = decodeURIComponent(location.hash.slice(1));
+    } catch {
+      return; // A malformed shared fragment should leave search usable.
+    }
     if (hash === 'search') input?.focus();
     const i = data.answers.findIndex((answer) => answer.id === hash);
     if (i < 0) return;
@@ -94,7 +99,7 @@
     <form class="filters" method="get" action="/answers/" role="search" onsubmit={(event) => { event.preventDefault(); sync(); }}>
       <label>
         <Icon name="search" size={23} />
-        <input id="search" name="q" type="search" aria-label="Search answers" placeholder="Search a question, passage, or keyword…" bind:value={query} bind:this={input} oninput={sync} />
+        <input id="search" name="q" type="search" aria-label="Search answers" placeholder="Search a question, passage or keyword…" bind:value={query} bind:this={input} oninput={sync} />
       </label>
       {#if category}<input type="hidden" name="category" value={category} />{/if}
       <div class="categories">
@@ -110,7 +115,7 @@
     {#each data.answers as answer, i (answer.id)}
       <details id={answer.id} class="answer" hidden={!visible[i]} ontoggle={toggled}>
         <summary>
-          <span><span class="label">{answer.passage} · {answer.category}</span><span class="question">{answer.question}</span></span>
+          <span><span class="label">{answer.status === 'draft' ? 'Draft · ' : ''}{answer.passage} · {answer.category}</span><span class="question">{answer.question}</span></span>
           <Icon name="plus" size={24} />
         </summary>
         <p>{answer.answer}</p>

@@ -204,6 +204,9 @@ async function crawl(base: string, mode: Mode): Promise<Map<string, Fetched>> {
   const rendered = [...index.matchAll(/<details\b[^>]*\bid="([^"]+)"[^>]*class="answer"/g)].map((m) => m[1]);
   for (const answer of answers) {
     const visible = visibleAnswer(mode, answer);
+    const topic = answer.essay.split('/')[0];
+    const guide = pages.get(`/${topic}/`)?.body;
+    check(guide?.includes(`href="/answers/#${answer.id}"`) === visible, `${mode}: wrong topic link for ${answer.id}`);
     check(rendered.includes(answer.id) === visible, `${mode}: wrong answer visibility ${answer.id}`);
     if (visible) check(index.includes(`href="/${answer.essay}/#${answer.section}"`), `${mode}: missing context for ${answer.id}`);
     else for (const body of everything) check(!body.includes(htmlText(answer.question)) && !body.includes(htmlText(answer.answer)), `${mode}: draft answer leaked ${answer.id}`);

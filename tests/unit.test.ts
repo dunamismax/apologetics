@@ -39,6 +39,19 @@ test('words must all appear, ignoring common question words', () => {
   assert.ok(matches(text, ''), 'an empty query matches everything');
 });
 
+test('references stay intact alongside keywords and abbreviated book names', () => {
+  const text = searchText(answer({ keywords: ['1 Corinthians 15:28', 'John 16:13–15', 'Luke 2:52'] }));
+  assert.ok(matches(text, 'hour Mk.13:32'));
+  assert.ok(matches(text, '1Cor 15:28 Jesus'));
+  assert.ok(matches(text, 'Jn 16:13-15'));
+  assert.ok(matches(text, 'Mk 13:32 Lk 2:52'));
+  assert.ok(!matches(text, 'hour Mk 13:3'));
+  assert.ok(!matches(text, 'Mark 2:52'));
+  assert.ok(!matches(text, '2 Cor 15:28'));
+  assert.ok(!matches(text, 'Mk 13:32 resurrection'));
+  assert.equal(normalize('Phil spoke'), 'phil spoke');
+});
+
 test('categories and the count label', () => {
   assert.deepEqual(categories([answer({ category: 'Prayer' }), answer({ category: 'Identity' }), answer({ category: 'Prayer' })]), ['Identity', 'Prayer']);
   assert.equal(countLabel(1), '1 answer');
@@ -130,6 +143,8 @@ test('the repository content compiles, and every answer points at a real section
   for (const a of library.answers) {
     const parent = library.essays.find((e) => e.id === a.essay);
     assert.ok(parent?.sections.some((s) => s.anchor === a.section), a.id);
+    assert.ok(matches(searchText(a), a.passage), a.passage);
+    assert.ok(matches(searchText(a), a.question), a.question);
   }
   // The Markdown source and the compiled library agree on what is published.
   const yaml = await readFile('content/answers.yaml', 'utf8');

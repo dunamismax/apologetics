@@ -14,7 +14,7 @@
     active = headings.filter((h) => h.getBoundingClientRect().top < 130).at(-1)?.id ?? '';
   }
   afterNavigate(() => {
-    if (toc && matchMedia('(max-width: 850px)').matches) toc.open = false;
+    if (toc && matchMedia('(max-width: 53.125em)').matches) toc.open = false;
     headings = [...document.querySelectorAll<HTMLElement>('.prose h2')];
     mark();
   });
@@ -38,7 +38,7 @@
         <summary class="label">In this essay <Icon name="down" size={17} /></summary>
         <ol>
           {#each data.essay.sections as section (section.anchor)}
-            <li><a href="#{section.anchor}" class:active={active === section.anchor}>{section.heading}</a></li>
+            <li><a href="#{section.anchor}" aria-current={active === section.anchor ? 'location' : undefined}>{section.heading}</a></li>
           {/each}
         </ol>
       </details>

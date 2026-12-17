@@ -16,12 +16,30 @@
 | 6 | Isaiah 45, Philippians 2:1–11, Psalm 8 and 1 Corinthians 15 | How does the argument change when read as instruction to a congregation? |
 | 7 | Matthew 3, Acts 5, 7 and 13, Revelation 3 and 5 | What can we infer about the Spirit and about worship? Where do the texts leave questions? |
 
+## Reading the expanded essay
+
+December 16, 2026. Start with [Thomas’s reply](../../content/essays/trinity/deity-of-christ.md#could-jesus-be-gods-representative). Does John 20:31 settle what John means by *Son of God*? Then compare the assembly before David with [the singers before the Lamb](../../content/essays/trinity/deity-of-christ.md#my-god-after-easter). What does the next verse in Chronicles add?
+
+Continue with [Could the Holy Spirit just be God’s power?](spirit-and-prayer.md). Read Mark 14:32–42 and Romans 8:9–39 alongside [the section on prayer](../../content/essays/trinity/deity-of-christ.md#when-we-do-not-know-what-to-pray) and [the question of three gods](../../content/essays/trinity/deity-of-christ.md#why-arent-there-three-gods). The [evidence record](../../research/trinity/evidence.md#thomas-the-lamb-and-the-spirit-december-16-2026) distinguishes the biblical observations from the conclusions.
+
+The essay and original 13 answers retain published status. The five revised answers concern the unknown hour, the only true God, baptism, the Spirit’s personhood and Gethsemane. The owner still decides which of these seven new [draft answers](../../content/answers.yaml), if any, to publish.
+
+| ID | Question to review |
+| --- | --- |
+| `thomas` | Was Thomas addressing Jesus or the Father? |
+| `royal-homage` | How much can a bow before a king explain? |
+| `spirit-and-power` | Does personification account for the Helper’s work? |
+| `spirit-and-hour` | Does the answer preserve the difficulty of the Father alone knowing? |
+| `praying-again` | Does repeating a request mean trust has failed? |
+| `help-in-prayer` | What hope does Romans 8 give someone without words? |
+| `three-gods` | Why does a single act of giving life need a wider argument? |
+
 ## Next investigations
 
 - [ ] Compare the disclosure reading of Mark 13:32 with the human-knowledge reading. Find the strongest contemporary defense of each. Examine the Father-only clause and the Spirit separately.
-- [ ] Study agency on its own terms using Exodus 23:20–21 and 1 Chronicles 29:20. Test the argument from Revelation 5 against royal homage.
+- [ ] Continue the agency study with Exodus 23:20–21. Test whether bearing God’s name explains more than the royal homage in 1 Chronicles 29:20–22.
 - [ ] Work through John 5:26 and eternal generation before expanding the paragraph on John 14:28.
-- [ ] Give the personhood and deity of the Spirit a full study. The first essay only sketches the case.
+- [ ] Test the [Spirit study](spirit-and-prayer.md) against Proverbs 8 and John 15:26–27. Compare readings of the groaning in Romans 8:26.
 - [ ] When any quotation is added or revised, check it against the current ESV text and keep the site under Crossway’s 500-verse limit (see the ESV conversion in the evidence file). Whether to seek written permission from Crossway, given its AI clause, is the owner’s decision.
 - [ ] Ask a reader who disagrees to summarize the essay and identify any caricature. Save feedback with permission.
 

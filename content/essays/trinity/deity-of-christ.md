@@ -9,7 +9,7 @@ On the morning of the resurrection, Jesus gives Mary Magdalene a message for his
 
 Imagine that the Gospel ended there. If someone asked Mary that afternoon whether Jesus had a God, what could she possibly say except yes?
 
-A week later, Thomas stands in front of Jesus. He had wanted to see the marks of the nails and put his hand into Jesus’ side. Jesus offers him the opportunity. John records what Thomas says next.
+The next time Jesus comes to the disciples, Thomas stands in front of Jesus. He had wanted to see the marks of the nails and put his hand into Jesus’ side. Jesus offers him the opportunity. John records what Thomas says next.
 
 > Thomas answered him, “My Lord and my God!”  
 > — [John 20:28](https://www.biblegateway.com/passage/?search=John+20%3A24-31&version=ESV)
@@ -24,11 +24,13 @@ Which of those two confessions should a Christian hesitate to make?
 
 There is a simpler explanation worth trying first. Suppose the Father alone is God and Jesus is the human Messiah to whom he has entrusted his rule. To meet the king’s authorized messenger is, in a real sense, to meet the king. Rejecting the messenger amounts to rejecting the one who sent him. Jesus says as much about his own disciples ([Matthew 10:40](https://www.biblegateway.com/passage/?search=Matthew+10%3A40-42&version=ESV), Luke 10:16).
 
-Scripture gives this proposal considerable room. God makes Moses like God to Pharaoh (Exodus 7:1). An angel bears God’s name (Exodus 23:20–21). David and the Lord receive homage together (1 Chronicles 29:20). In John itself, Jesus says that whoever sees him sees the Father (14:9). Perhaps Thomas finally understands what Jesus had tried to teach Philip. He sees the Father in the man standing before him.
+Scripture gives this proposal considerable room. God makes Moses like God to Pharaoh (Exodus 7:1). An angel bears God’s name (Exodus 23:20–21). David and the Lord receive homage together (1 Chronicles 29:20). In [John 14:5–11](https://www.biblegateway.com/passage/?search=John+14&version=ESV), Jesus says that whoever sees him sees the Father. Perhaps Thomas finally understands what Jesus had tried to teach Philip. He sees the Father in the man standing before him.
 
 This reading takes seriously the difference between Jesus and the one he represents. It also explains why even extraordinary miracles, taken one at a time, cannot decide the question. Elijah raised a widow’s son (1 Kings 17:17–24).
 
-But look carefully at what John asks us to believe. Thomas addresses his answer *to him*, the wounded man who has just spoken. The text gives no indication of a turn from one addressee to another. And long before Thomas enters the story, John has given his readers a way to understand how this confession can be true.
+A [Biblical Unitarian discussion of Thomas’s words](https://www.biblicalunitarian.com/verses/john-20-28) presses the point. Mary has just told the disciples she has seen the Lord and Jesus has called the Father his God. Why couldn’t Thomas use the two titles in just that way? And when John tells us why he wrote his book, two verses after Thomas speaks, he wants us to believe that Jesus is the Messiah, the Son of God (20:30–31). A reader could quite reasonably ask why John didn’t say more.
+
+Look at the exchange. Jesus invites Thomas to inspect his wounds and believe. Thomas answers *him*. Jesus then speaks of Thomas having seen *him* and believed. The simplest reading takes both titles as an answer to the one who has shown Thomas his hands. Even so, a king’s representative might receive a title that properly belongs to the king. To decide what John means by calling Jesus the Son of God, we need to go back to the first time he introduces the Son.
 
 In the [opening of the Gospel](https://www.biblegateway.com/passage/?search=John+1%3A1-18&version=ESV), the Word was with God and the Word was God. Verse 3 makes a claim about the whole class of things that came into being. Everything in that class came into being through the Word. John then makes the point again negatively, leaving no exception among things made. If the Word belongs to that class, did the Word bring himself into existence? Reading him as the first creature requires an exception just where John seems determined to close one off.
 
@@ -84,11 +86,11 @@ What Mark does repeat is the command to the people given charge of the house. St
 
 ## What remains without John or Paul?
 
-So far John has done a great deal of work. Try closing his Gospel and setting aside Paul’s letters, Revelation, and Hebrews as well. What in Mark itself might give us reason to read the Son’s ignorance in light of anything more than ordinary humanity?
+So far John has done a great deal of work. Try closing his Gospel and setting aside Paul’s letters, Revelation and Hebrews as well. What in Mark itself might give us reason to read the Son’s ignorance in light of anything more than ordinary humanity?
 
 Begin with the most important commandment. Jesus recites Israel’s confession that the Lord is one (Mark 12:28–34, Deuteronomy 6:4). Whatever we make of the rest of Mark, Jesus calls for wholehearted love of this one God. Now turn back to the first page.
 
-In [Isaiah 40:3–11](https://www.biblegateway.com/passage/?search=Isaiah+40%3A3-11&version=ESV) a voice calls for a road to be prepared for the Lord. The good news for the cities of Judah is the arrival of their God. Mark opens with a messenger and that wilderness voice, drawing also on the promise of a messenger in Malachi 3:1. John appears, prepares the way, announces someone stronger, and then Jesus comes from Nazareth (Mark 1:2–9). Whose arrival have we been prepared to expect?
+In [Isaiah 40:3–11](https://www.biblegateway.com/passage/?search=Isaiah+40%3A3-11&version=ESV) a voice calls for a road to be prepared for the Lord. The good news for the cities of Judah is the arrival of their God. Mark opens with a messenger and that wilderness voice, drawing also on the promise of a messenger in Malachi 3:1. John appears, prepares the way, announces someone stronger and then Jesus comes from Nazareth (Mark 1:2–9). Whose arrival have we been prepared to expect?
 
 A representative can bring God near. Keep that possibility in mind in the crowded house in Capernaum. When Jesus forgives a paralytic, the scribes ask who can forgive sins except God alone. Jesus heals the man to demonstrate the Son of Man’s authority to forgive sins on earth (Mark 2:1–12). Matthew even says the crowds glorified God for giving such authority to human beings (9:8). If this were the whole case, delegated authority would be an excellent answer.
 
@@ -150,13 +152,17 @@ A reader might still ask whether Paul ever gives us reason to think this obedien
 
 ## My God after Easter
 
-We can now face the question that began with Mary at the tomb. In [Revelation 3:12](https://www.biblegateway.com/passage/?search=Revelation+3%3A7-13&version=ESV), the exalted Jesus says *my God* four times in a single verse. He speaks of the temple of his God, the name of his God, the city of his God, and its descent from his God. This is no passing expression of distress at Calvary. He is making a promise to a faithful church.
+We can now face the question that began with Mary at the tomb. In [Revelation 3:12](https://www.biblegateway.com/passage/?search=Revelation+3%3A7-13&version=ESV), the exalted Jesus says *my God* four times in a single verse. He speaks of the temple of his God, the name of his God, the city of his God and its descent from his God. This is no passing expression of distress at Calvary. He is making a promise to a faithful church.
 
 What happened to the human life of Jesus when he ascended? Luke invites us to look at the hands and feet of the risen Christ (24:36–43). Hebrews invites us to consider what he is doing now. He lives to intercede for those who come to God through him (7:23–25). The end of his suffering has done nothing to end his solidarity with the people for whom he suffered.
 
 Hebrews makes the point with unusual boldness. In [Hebrews 1:8–12](https://www.biblegateway.com/passage/?search=Hebrews+1%3A5-14&version=ESV) the Son is addressed as God and then anointed by his God. There is a disputed translation of verse 8, weighed in the [NET translators’ note](https://www.biblegateway.com/passage/?search=Hebrews+1&version=NET), that takes God to be the king’s throne in the quotation from Psalm 45. Even granting that reading, the problem remains. The next lines take up Psalm 102:25–27, a prayer to the Lord who laid earth’s foundations and outlasts the heavens. In the flow of the contrast with angels, these words continue the address to the Son.
 
-Revelation makes us look at the same question through a scene of worship. An angel stops John from falling down before him and directs him to worship God (22:8–9). In [chapter 5](https://www.biblegateway.com/passage/?search=Revelation+5%3A6-14&version=ESV), every creature in heaven, on earth, under the earth and in the sea joins in praise addressed both to the one seated on the throne and to the Lamb. Where in this picture would we put the highest of all creatures? Presumably among the singers. Where has John put the Lamb?
+What about the homage Israel paid to David? In 1 Chronicles 29 the people bow before both the Lord and the king. In the very next verse they offer their sacrifices to the Lord ([verses 20–22](https://www.biblegateway.com/passage/?search=1+Chronicles+29&version=ESV)). One gesture can honor two people in quite different ways. We ought to ask whether John gives us a similar way of distinguishing the honor paid to Jesus.
+
+In [Revelation 5](https://www.biblegateway.com/passage/?search=Revelation+5&version=ESV) the Lamb approaches the one on the throne and takes a scroll from his hand. The elders sing about what makes the Lamb worthy to open it. He died to purchase a people for God. So far a reader could see a king receiving his reward. Then the circle of singers widens until it takes in every creature. Listen for a change of address in their song. Which part goes to God and which to his king?
+
+The whole song goes to both, forever (verse 13). Later an angel refuses John’s worship and directs him to God ([22:8–9](https://www.biblegateway.com/passage/?search=Revelation+22&version=ESV)). A vision is a picture, and we should be slow to turn its singers into a census of creation. Still, when John pictures all creation praising its Maker, he puts the Lamb on the receiving end of the praise. That is a good deal more than a bow before David.
 
 The Lamb bears the marks of slaughter. The one called the first and the last can say that he died and lives again (Revelation 1:17–18, compare Isaiah 44:6). Finally there is the throne of God and of the Lamb (22:1–3). If we remove either his wounds or his place in that worship, we lose the very figure John saw.
 
@@ -164,23 +170,55 @@ The Lamb bears the marks of slaughter. The one called the first and the last can
 
 One question remains. Even if all of this persuades us of the deity of Christ, how do we get from there to the Trinity?
 
-Set the baptism of Jesus beside his command to baptize. At the Jordan the Son comes up out of the water, the Spirit descends and the Father speaks his delight in his Son (Matthew 3:16–17). At the end of the Gospel the nations are to be baptized into the name of those same three. The singular *name* cannot carry a whole doctrine by itself. The force of the passage lies in what people are being asked to do. The act by which disciples publicly enter the life of allegiance to the one God names the Son and the Spirit alongside the Father.
+Set [Jesus’ baptism](https://www.biblegateway.com/passage/?search=Matthew+3&version=ESV) beside [his command to baptize](https://www.biblegateway.com/passage/?search=Matthew+28&version=ESV). At the Jordan the Son comes up out of the water, the Spirit descends and the Father speaks his delight in his Son. At the end of the Gospel the nations are to be baptized in the name of those same three. The singular *name* cannot carry a whole doctrine by itself. The force of the passage lies in what people are being asked to do. The act by which disciples publicly declare their allegiance to the one God names the Son and the Spirit alongside the Father.
 
-Perhaps the Spirit is simply a way of speaking of God at work. That would explain much of the language about divine power, including Jesus driving out demons by the Spirit of God (Matthew 12:28). Several details deserve a closer look.
+Could the Spirit simply be God’s power at work? [Jehovah’s Witnesses make that case](https://www.jw.org/en/bible-teachings/questions/what-is-the-holy-spirit/) by comparing two accounts of Jesus driving out demons. Where [Matthew 12:28](https://www.biblegateway.com/passage/?search=Matthew+12&version=ESV) speaks of God’s Spirit, [Luke 11:20](https://www.biblegateway.com/passage/?search=Luke+11&version=ESV) uses the picture of God’s finger. Whose power has broken into Satan’s kingdom? Both accounts give the same answer. God himself has come to the rescue.
 
-In Acts 5:3–4, lying to the Holy Spirit is lying to God. This identifies the gravity of the offense, though by itself it leaves the question of personal distinction open. In Acts 10:19–20 the Spirit speaks to Peter and takes responsibility for sending the visitors. In Acts 13:2 the Spirit calls for Barnabas and Saul to be set apart for his own work. And in John 14:16–17, 26, the Son asks, the Father sends and the Helper teaches and reminds. The Spirit who knows the depths of God (1 Corinthians 2:10–11) acts in relation to the Father and the Son. Every baptism in the threefold name brings that relationship into the ordinary life of the church.
+Even speech need not decide the question. Wisdom stands at the city gates and calls out to passersby in [Proverbs 1:20–33](https://www.biblegateway.com/passage/?search=Proverbs+1&version=ESV). We call this *personification*. A writer can give a voice to something that has no voice of its own. Why read the Spirit’s words any differently?
 
-There are two distinctions here that become especially important when Jesus prays. Father, Son and Spirit are personally distinct and share one divine life and will. The Son alone became human and so also wills as a man. In Gethsemane his desire for the cup to pass is a real human recoil from death. His willing obedience is just as real (Mark 14:32–36). The [Third Council of Constantinople](https://www.newadvent.org/fathers/3813.htm) insisted on both the divine and human willing of the one Christ. It matters to anyone who has ever prayed in fear. Jesus knows that prayer from within.
+Return to the evening when Philip asked to see the Father. Jesus is leaving. Who will help his friends remember what he has taught them? In [John 14:15–26](https://www.biblegateway.com/passage/?search=John+14&version=ESV) Jesus asks the Father to give them another Helper. The Father will send the Spirit in Jesus’ name. Then Jesus says that he himself will send the Spirit, who will pass on what he hears and bring honor to Jesus ([16:7–15](https://www.biblegateway.com/passage/?search=John+16&version=ESV)).
+
+Notice the resemblance. Jesus has just told Philip that his own words come from the Father (14:10). Now he describes the Spirit speaking what he receives. A reader could take all of this as a vivid way of saying that God will keep teaching them. The strongest reason for the personal reading is the place Jesus gives the Helper. The disciples are losing the teacher who spoke to them on his Father’s behalf. Jesus promises them another who will do for him what he has done for the Father.
+
+That gives a reason to speak of a *person*. Why speak of a *divine* person? A prophet could teach the disciples too. In [1 Corinthians 2:6–13](https://www.biblegateway.com/passage/?search=1+Corinthians+2&version=ESV) Paul asks how anyone knows what another person thinks. You can tell me your thoughts. Your own spirit knows them from within. Paul puts the apostles on the side of those who need to be told and the Spirit on the side of the one whose thoughts they are.
+
+That comparison cuts both ways. My own spirit is hardly a second person alongside me. Paul’s point here is the Spirit’s knowledge of God. The reason for distinguishing the Spirit from the Father comes from the promise Jesus made. Read the two passages together and we begin to see why Christians speak of someone distinct from the Father who knows God’s life from within.
+
+Watch how this works in a congregation. In [Acts 5:1–11](https://www.biblegateway.com/passage/?search=Acts+5&version=ESV) Peter tells Ananias that in lying to the Holy Spirit he has lied to God. That tells us the gravity of the lie. It leaves open how the Spirit relates to the Father. At Antioch in [Acts 13:1–4](https://www.biblegateway.com/passage/?search=Acts+13&version=ESV) the Spirit calls Barnabas and Saul to his own work. The church sends them off in verse 3. In verse 4 Luke credits the Holy Spirit with sending them. And when Paul writes to a church divided over gifts, he says that the one Spirit chooses how to distribute them for the good of everyone ([1 Corinthians 12:4–26](https://www.biblegateway.com/passage/?search=1+Corinthians+12&version=ESV)). The person who has a gift needs the neighbor to whom the Spirit gave a different one.
+
+How then can Jesus pray to his Father if the Father, Son and Spirit share one divine life and will? The Son alone became human. In Gethsemane ([Mark 14:32–42](https://www.biblegateway.com/passage/?search=Mark+14&version=ESV)) he asks his Father to spare him the cup of suffering and freely yields to his Father’s will. The [Third Council of Constantinople](https://www.newadvent.org/fathers/3813.htm) spoke of two wills in the one Christ, divine and human. His human desire to live and his human obedience both belong to the Son himself.
+
+## When we do not know what to pray
+
+It is easy to read the prayer in Gethsemane too quickly. Jesus has already yielded to his Father in [Mark 14:36](https://www.biblegateway.com/passage/?search=Mark+14&version=ESV). What does he do in verse 39? **He goes back and prays the same words again.**
+
+Perhaps you have asked for something painful to be taken away and wondered whether asking a second time means you failed to trust God the first time. Jesus asked again. Mark lets us hear how badly he wanted to be spared. Then he shows us Jesus getting to his feet to meet the man who will betray him.
+
+Sometimes the difficulty goes deeper. What if you have no idea what to ask for? In [Romans 8:14–27](https://www.biblegateway.com/passage/?search=Romans+8&version=ESV) Paul has just described people who can call God their Father by the Spirit. A few lines later those very people are groaning as they wait for God to redeem their bodies. Paul includes himself among those who struggle to pray.
+
+Twice in this chapter someone intercedes for them. That means someone pleads on their behalf. In verses 26–27 the Spirit helps them in their weakness. God knows the Spirit’s mind and the Spirit pleads in keeping with God’s will. In verse 34 the risen Christ intercedes for them at God’s right hand. The Father who hears them is the one who gave his Son for them (verse 32).
+
+Paul leaves us room to ask how the Spirit’s groaning relates to our own. But consider what he has put beyond doubt for someone who cannot find the words. The Father already knows what the Spirit asks. And the Son who speaks for us is the very one who went back to ask again for the cup to pass.
+
+## Why aren’t there three gods?
+
+In a few sentences Paul has spoken of the Father who gave his Son, the Son who pleads for us and the Spirit who helps us pray. If three people who share our human nature are three human beings, why aren’t three divine persons three gods?
+
+Think about the difference between sharing a purpose and sharing a life. Three friends can agree to visit someone in the hospital. Each can go alone. If the Father, Son and Spirit were three independent beings who always agreed about what to do, the objection would stand.
+
+Consider the very thing Paul’s readers are waiting for. Who will give life to their mortal bodies? Paul says that the God who raised Jesus will do it through his Spirit ([Romans 8:9–11](https://www.biblegateway.com/passage/?search=Romans+8&version=ESV)). Jesus says that he gives life just as the Father does. He also says that he can do nothing independently of his Father ([John 5:19–23](https://www.biblegateway.com/passage/?search=John+5&version=ESV)). On this reading, when God raises the dead, the Father gives life through the Son and by the Spirit. There is one giver of life.
+
+Several people can cooperate in a single task. Why go further here? Because Jesus confesses Israel’s one Lord ([Mark 12:28–34](https://www.biblegateway.com/passage/?search=Mark+12&version=ESV)), yet everything made came through the Son and the Spirit knows God’s thoughts from within. Christians put those claims together by saying that each of the three is fully God. The very life by which the Father gives life is the Son’s and the Spirit’s too. We distinguish them by their relations to one another. The Father sends the Son and the Son asks the Father to send the Spirit. The power to raise the dead is undivided.
 
 ## The prayer of a dying man
 
-There is a simpler way to see what is at stake. Luke records two dying prayers.
+One last question about prayer brings us back to the words of Thomas. Can we speak to Jesus as he did? Luke records two dying prayers.
 
 On the cross Jesus commends his spirit to his Father (Luke 23:46). Stephen, filled with the Holy Spirit, sees Jesus standing at the right hand of God. As the stones fall, Stephen prays, “Lord Jesus, receive my spirit” ([Acts 7:55–60](https://www.biblegateway.com/passage/?search=Acts+7%3A55-60&version=ESV)).
 
 Stephen can see the distinction between Jesus and the God at whose right hand he stands. He entrusts himself to Jesus anyway. In the narrative Saul is still on the side of those killing him. Prayer to Jesus already has a place in the story before Saul becomes its preacher.
 
-The strongest alternative we considered makes good sense of Jesus’ obedience. It becomes harder to sustain when the same man stands on the Creator’s side of everything made, receives the praise of every creature, and can be trusted with a dying man’s spirit. The Christian confession has its own difficulty, felt most acutely in the saying about the hour. It asks us to believe that the Son entered our condition so fully that he knew what it was to learn, to wait, to fear death and to pray.
+The strongest alternative we considered makes good sense of Jesus’ obedience. It becomes harder to sustain when the same man stands on the Creator’s side of everything made, receives the praise of every creature and can be trusted with a dying man’s spirit. The Christian confession has its own difficulty, felt most acutely in the saying about the hour. It asks us to believe that the Son entered our condition so fully that he knew what it was to learn, to wait, to fear death and to pray.
 
 Return at last to the message Jesus gave Mary. There is a word in it we have scarcely noticed. He calls the disciples *brothers*. They had deserted him. One had denied him. Yet on the first morning of the new creation he sends word that the God to whom he goes is theirs too.
 

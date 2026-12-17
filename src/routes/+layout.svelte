@@ -4,6 +4,7 @@
   import '@fontsource-variable/source-sans-3';
   import '../app.css';
   import { afterNavigate, goto } from '$app/navigation';
+  import { tick } from 'svelte';
   import { page } from '$app/state';
   import Icon from '#lib/components/Icon.svelte';
   import ThemeToggle from '#lib/components/ThemeToggle.svelte';
@@ -19,9 +20,22 @@
   ];
   const current = (path: string) => (path === '/' ? page.url.pathname === '/' : page.url.pathname.startsWith(path));
 
+  let ready = $state(false);
   let open = $state(false);
   let menu: HTMLButtonElement | undefined = $state();
-  afterNavigate(() => (open = false));
+  afterNavigate(() => {
+    ready = true;
+    open = false;
+  });
+
+  async function toggleMenu(event: MouseEvent) {
+    open = !open;
+    // The links precede the toggle in tab order. Start keyboard users on the first one.
+    if (open && event.detail === 0) {
+      await tick();
+      document.querySelector<HTMLAnchorElement>('#nav a')?.focus();
+    }
+  }
 
   function onkeydown(event: KeyboardEvent) {
     if (event.key === 'Escape' && open) {
@@ -47,7 +61,7 @@
 
 <a href="#main" class="skip">Skip to content</a>
 <header class="mast">
-  <div class="wrap head">
+  <div class="wrap head" class:ready>
     <a class="brand" href="/">Apologetics</a>
     <nav aria-label="Main" id="nav" class:open>
       {#each nav as [label, path] (path)}
@@ -60,7 +74,7 @@
           <Icon name="search" size={19} /><span>Search</span><kbd>/</kbd>
         </a>
       {/if}
-      <button id="menu" bind:this={menu} aria-label="Toggle navigation" aria-controls="nav" aria-expanded={open} onclick={() => (open = !open)}>
+      <button id="menu" bind:this={menu} aria-label="Toggle navigation" aria-controls="nav" aria-expanded={open} onclick={toggleMenu}>
         <Icon name="menu" size={25} /><Icon name="close" size={25} />
       </button>
       <ThemeToggle />
