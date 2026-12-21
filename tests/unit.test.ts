@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { answerHref, publishedOnly, sortLibrary, type Answer, type Essay } from '../src/lib/library.js';
+import { formatReference, parseReference, passageIndex } from '../src/lib/passages.js';
 import { categories, categoryAnchor, countLabel, matches, normalize, searchText } from '../src/lib/search.js';
 import { compileLibrary, minutes, renderMarkdown } from '../src/lib/server/content.js';
 
@@ -99,6 +100,40 @@ test('sorting puts the featured essay first and answers in order', () => {
   });
   assert.deepEqual(sorted.essays.map((e) => e.id), ['trinity/b', 'trinity/a']);
   assert.deepEqual(sorted.answers.map((a) => a.id), ['c', 'a', 'b']);
+});
+
+test('references parse and format, and anything else is refused', () => {
+  const label = (text: string) => { const reference = parseReference(text); return reference && formatReference(reference); };
+  assert.equal(label('Mark 13:24-37'), 'Mark 13:24–37');
+  assert.equal(label('Mark 13:24–37'), 'Mark 13:24–37');
+  assert.equal(label('1 Corinthians 8:6'), '1 Corinthians 8:6');
+  assert.equal(label('John 14'), 'John 14');
+  assert.equal(label('Jude 1:5-7'), 'Jude 5–7', 'a one-chapter book drops its chapter');
+  for (const text of ['Philo 3:1', 'John', 'john 3:16', 'the Gospel of John 3:16', '']) assert.equal(parseReference(text), null);
+});
+
+test('the Scripture index follows the Bible, joins equal passages and points at sections', () => {
+  const link = (search: string) => `<a href="https://www.biblegateway.com/passage/?search=${search}&#x26;version=ESV">x</a>`;
+  const html = `<p>${link('John+20%3A28')}</p><h2 id="first">First</h2><p>${link('Mark+13%3A32')} ${link('Mark+13%3A32')} ${link('Mark+4%3A41')}`
+    + `<a href="https://www.biblegateway.com/passage/?search=Exodus+3&#x26;version=NET">note</a></p>`;
+  const library = { essays: [essay({ title: 'Essay', html, sections: [{ anchor: 'first', heading: 'First' }] })], answers: [answer({}), answer({ id: 'creation', passage: 'Genesis 1:1' })] };
+  const index = passageIndex(library);
+  assert.deepEqual(index.map((book) => [book.name, book.testament, book.passages.map((passage) => passage.label)]), [
+    ['Genesis', 'Old Testament', ['Genesis 1:1']],
+    ['Mark', 'New Testament', ['Mark 4:41', 'Mark 13:32']],
+    ['John', 'New Testament', ['John 20:28']]
+  ], 'a link to another translation is left out');
+  assert.deepEqual(index[1]!.passages[1]!.entries.map((entry) => entry.href), ['/answers/#unknown-hour', '/trinity/deity-of-christ/#first']);
+  assert.deepEqual(index[2]!.passages[0]!.entries.map((entry) => entry.href), ['/trinity/deity-of-christ/']);
+});
+
+test('every passage in the repository content reaches the index', async () => {
+  const library = await compileLibrary();
+  const index = passageIndex(library);
+  const answers = index.flatMap((book) => book.passages).flatMap((passage) => passage.entries).filter((entry) => entry.kind === 'answer');
+  assert.equal(answers.length, library.answers.length);
+  const links = library.essays.flatMap((item) => [...item.html.matchAll(/passage\/\?search=([^"&]+)&(?:amp;|#x26;)?version=ESV/g)]);
+  for (const [, search] of links) assert.ok(parseReference(decodeURIComponent(search!.replaceAll('+', ' '))), `unreadable reference ${search}`);
 });
 
 test('publishedOnly keeps no drafts and no answer of a draft essay', () => {

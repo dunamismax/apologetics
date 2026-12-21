@@ -16,6 +16,7 @@ export const GET: RequestHandler = async ({ locals }) => {
     ...Object.keys(topics).map((id) => `/${id}/`),
     ...essays.map((essay) => `/${essay.id}/`),
     '/answers/',
+    '/passages/',
     '/about/'
   ];
   const urls = paths.map((path) => `  <url><loc>${escapeXml(new URL(path, ORIGIN).href)}</loc></url>`).join('\n');

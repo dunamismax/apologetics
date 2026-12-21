@@ -1,7 +1,7 @@
 <script lang="ts">
+  import EssayCards from '#lib/components/EssayCards.svelte';
   import Head from '#lib/components/Head.svelte';
   import Icon from '#lib/components/Icon.svelte';
-  import { essayHref } from '#lib/library.js';
 
   let { data } = $props();
 </script>
@@ -25,18 +25,13 @@
         </div>
       {/if}
     </div>
-    <div class="topic-essays">
-      {#each data.essays as essay (essay.id)}
-        <a class="card entry" href={essayHref(essay.id)}>
-          <span class="label"><Icon name="book" />{essay.status === 'draft' ? 'Draft essay' : 'Essay'} · {essay.minutes} min read</span>
-          <h2>{essay.title}</h2>
-          <span>{essay.description}</span>
-          <span class="more">Read the essay <Icon name="arrow" size={18} /></span>
-        </a>
-      {:else}
-        <p>Studies on this topic are in preparation.</p>
-      {/each}
-    </div>
+  </div>
+  <div class="topic-essays">
+    {#if data.essays.length}
+      <EssayCards essays={data.essays} level={2} />
+    {:else}
+      <p>Studies on this topic are in preparation.</p>
+    {/if}
   </div>
   {#if data.groups.length}
     <section class="highlights">
@@ -46,7 +41,7 @@
       </div>
       <div class="categories">
         {#each data.groups as group (group.anchor)}
-          <a href="#{group.anchor}">{group.category}</a>
+          <a href="#{group.anchor}">{group.category} <span class="tally">{group.questions.length}</span></a>
         {/each}
       </div>
       {#each data.groups as group (group.anchor)}

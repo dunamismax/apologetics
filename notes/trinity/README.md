@@ -34,11 +34,23 @@ On December 17, 2026 Gethsemane received its own section (`#prayer-in-gethsemane
 | `help-in-prayer` | What hope does Romans 8 give someone without words? |
 | `three-gods` | Why does a single act of giving life need a wider argument? |
 
+## Four further essays
+
+December 21, 2026. Three of the open investigations below became essays, and a fourth essay takes up a common question about history. All are published, with 16 short answers. The site now has five essays and 36 answers. The [evidence record](../../research/trinity/evidence.md#four-new-essays-december-21-2026) lists what was read and what was not.
+
+| Essay | Where a critic has the better of it | What still needs an answer |
+| --- | --- | --- |
+| [Did Jesus know the hour?](../../content/essays/trinity/did-jesus-know-the-hour.md) | Mark’s verb keeps one meaning for everyone in the sentence. | Mark does not state the distinction between divine and human knowledge. |
+| [Who was the angel with God’s name?](../../content/essays/trinity/the-angel-with-gods-name.md) | A messenger can bear God’s name without being God. | Exodus 33 treats an angel as second best after chapter 23. |
+| [Was there a time before the Son?](../../content/essays/trinity/was-there-a-time-before-the-son.md) | Proverbs 8 and *only begotten* cannot carry the doctrine. | John 5:26 may speak of the Son’s mission. |
+| [Did Nicaea invent the deity of Christ?](../../content/essays/trinity/did-nicaea-invent-the-deity-of-christ.md) | The emperor pressed for a word, and the creed of 325 says little about the Spirit. | How Justin’s way of speaking became the later confession. |
+
 ## Next investigations
 
-- [ ] Compare the disclosure reading of Mark 13:32 with the human-knowledge reading. Find the strongest contemporary defense of each. Examine the Father-only clause and the Spirit separately.
-- [ ] Continue the agency study with Exodus 23:20–21. Test whether bearing God’s name explains more than the royal homage in 1 Chronicles 29:20–22.
-- [ ] Work through John 5:26 and eternal generation before expanding the paragraph on John 14:28.
+- [ ] Find a recent sustained defense of the disclosure reading of Mark 13:32. The new essay weighs Augustine, Gregory the Great and the Catechism.
+- [ ] Compare Exodus 23:20–21 with 32:34 and 33:2–3. Is it one angel or two?
+- [ ] Read a commentary on John 5:26 that takes the gift as the Son’s mission alone.
+- [ ] Read more of the second century before Nicaea is discussed again. Justin’s subordination of the Son needs a fuller account.
 - [ ] Test the [Spirit study](spirit-and-prayer.md) against Proverbs 8 and John 15:26–27. Compare readings of the groaning in Romans 8:26.
 - [ ] When any quotation is added or revised, check it against the current ESV text and keep the site under Crossway’s 500-verse limit (see the ESV conversion in the evidence file). Whether to seek written permission from Crossway, given its AI clause, is the owner’s decision.
 - [ ] Ask a reader who disagrees to summarize the essay and identify any caricature. Save feedback with permission.

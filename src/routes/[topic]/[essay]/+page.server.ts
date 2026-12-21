@@ -5,7 +5,17 @@ import type { PageServerLoad } from './$types';
 
 export const load: PageServerLoad = async ({ params, locals }) => {
   if (!isTopic(params.topic)) error(404, 'Not found');
-  const essay = (await library(locals)).essays.find((e) => e.id === `${params.topic}/${params.essay}`);
+  const { essays, answers } = await library(locals);
+  const essay = essays.find((e) => e.id === `${params.topic}/${params.essay}`);
   if (!essay) error(404, 'Not found');
-  return { topic: { id: params.topic, title: topics[params.topic].title }, essay };
+  return {
+    topic: { id: params.topic, title: topics[params.topic].title },
+    essay,
+    questions: answers
+      .filter((answer) => answer.essay === essay.id)
+      .map(({ id, status, passage, question }) => ({ id, status, passage, question })),
+    others: essays
+      .filter((e) => e.id !== essay.id && e.id.startsWith(`${params.topic}/`))
+      .map(({ id, status, title, description, minutes }) => ({ id, status, title, description, minutes }))
+  };
 };

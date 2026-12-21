@@ -150,7 +150,7 @@
       {#if category}<input type="hidden" name="category" value={category} />{/if}
       <div class="categories">
         {#each ['', ...groups] as name (name)}
-          <a href={filterHref(query, name)} aria-current={category === name ? 'true' : undefined} onclick={(event) => choose(event, name)}>{name || 'All'}</a>
+          <a href={filterHref(query, name)} aria-current={category === name ? 'true' : undefined} onclick={(event) => choose(event, name)}>{name || 'All'} <span class="tally">{name ? data.answers.filter((answer) => answer.category === name).length : data.answers.length}</span></a>
         {/each}
       </div>
       <div class="row count">
@@ -165,7 +165,10 @@
           <Icon name="plus" size={24} />
         </summary>
         <p>{answer.answer}</p>
-        <a class="more" href={answerHref(answer)}>Read in context <Icon name="arrow" size={18} /></a>
+        <div class="context">
+          <a class="more" href={answerHref(answer)}>Read in context <Icon name="arrow" size={18} /></a>
+          <span>From “{data.titles[answer.essay]}”</span>
+        </div>
       </details>
     {/each}
   {:else}

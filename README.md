@@ -4,12 +4,12 @@ A Christian study and writing desk with a reading site for [apologetics.page](ht
 
 ## Start here
 
-- Read [If Jesus is God, why does he have a God?](content/essays/trinity/deity-of-christ.md) or open its [short answers](content/answers.yaml).
+- Read [If Jesus is God, why does he have a God?](content/essays/trinity/deity-of-christ.md), one of the [other Trinity essays](content/essays/trinity/) or the [short answers](content/answers.yaml).
 - Follow the [Trinity study guide](notes/trinity/README.md) to the source material, unresolved questions and suggested reading order.
 - Check the [evidence behind the essay](research/trinity/evidence.md) before revising it.
 - Give an agent [the working instructions](AGENTS.md) and one specific question.
 
-The Trinity essay and 20 short answers are published (the original 13 on December 15, 2026 and seven more on December 17, 2026).
+Five Trinity essays and 36 short answers are marked published in `content/`. The main essay and its 20 answers date from December 15 and 17, 2026. Four more essays and 16 answers were added on December 21, 2026. A release decides what readers see on the site.
 
 ## Read the site locally
 
@@ -20,7 +20,7 @@ pnpm install --frozen-lockfile
 pnpm run dev
 ```
 
-Open [localhost:4321](http://localhost:4321/). The [essay](http://localhost:4321/trinity/deity-of-christ/) has a linked outline. On [Quick Answers](http://localhost:4321/answers/) try `Mark 13:32`, `hour Mk 13:32`, `omniscience` or the Prayer filter. [The Trinity](http://localhost:4321/trinity/) groups all visible questions by category. New answers carry a draft label in local review. Press `/` to focus search. Open a question to get its link in the address bar. Search covers the answer index and its keywords, and works without JavaScript too. Edits to `content/` show on the next page load. Local reading needs no database. Use your editor for research and personal notes.
+Open [localhost:4321](http://localhost:4321/). The [essay](http://localhost:4321/trinity/deity-of-christ/) has a linked outline. On [Quick Answers](http://localhost:4321/answers/) try `Mark 13:32`, `hour Mk 13:32`, `omniscience` or the Prayer filter. [The Trinity](http://localhost:4321/trinity/) lists the essays and groups all visible questions by category. The [Scripture index](http://localhost:4321/passages/) goes from a passage to every essay section and answer that takes it up. New answers carry a draft label in local review. Press `/` to focus search. Open a question to get its link in the address bar. Search covers the answer index and its keywords, and works without JavaScript too. Edits to `content/` show on the next page load. Local reading needs no database. Use your editor for research and personal notes.
 
 | Command | What it checks or produces |
 | --- | --- |
@@ -47,9 +47,11 @@ Open [localhost:4321](http://localhost:4321/). The [essay](http://localhost:4321
 
 The site opens in dark mode. The top-right sun switches to light mode and the moon switches back. The browser keeps the choice in local storage. The preference never goes to the server. [theme.js](static/theme.js) restores it before the page paints. When storage is blocked, the switch still works until a full reload. Without JavaScript the site uses dark mode. Print uses the light palette.
 
-The site is SvelteKit 3 with Svelte 5, strict TypeScript and Tailwind CSS 4, built with adapter-node and run by Node 26 behind Caddy. Each page is rendered on the server and then enhanced in the browser: instant answer search, the outline’s current section, the mobile menu and the `/` shortcut.
+The site is SvelteKit 3 with Svelte 5, strict TypeScript and Tailwind CSS 4, built with adapter-node and run by Node 26 behind Caddy. Each page is rendered on the server and then enhanced in the browser: instant answer search, the outline’s current section, page transitions, the mobile menu and the `/` shortcut.
 
 Essays and answers are written in `content/` and compiled by [src/lib/server/content.ts](src/lib/server/content.ts), which also refuses broken links between them. In production the pages read from PostgreSQL 18 through Drizzle ORM. Each release publishes one **edition** of the library, keyed by its commit, and the server reads only the edition of its own `REVISION`. An edition never changes after it is written, so a release being checked never alters what the live release shows. The web process connects as a read-only role. Only published essays and answers are ever written to the database. Locally, `dev`, `review` and `preview` read `content/` directly and need no database.
+
+The Scripture index is derived from the visible library by [src/lib/passages.ts](src/lib/passages.ts). It collects each answer’s own passage and every ESV link to Bible Gateway in an essay, so a new essay or answer appears there without a separate list to maintain.
 
 `scripts/verify.ts` proves the two paths agree. It starts a disposable PostgreSQL cluster with the server’s real role model, runs the release’s migration and publishing programs, and crawls the production server: every link, asset and section anchor, the policy of every inline script, indexing, draft and source-note leaks, and the visibility of every essay and answer. It then requires every page from PostgreSQL to be byte-identical to the same page compiled from `content/`, crawls the drafts review, and stops and restarts PostgreSQL to check the outage response and recovery.
 

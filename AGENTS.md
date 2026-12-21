@@ -73,7 +73,7 @@ Follow [SOUL.md](SOUL.md). Use the reader’s question for an essay title or ans
 
 | Where | Responsibility |
 | --- | --- |
-| `src/lib/library.ts`, `src/lib/search.ts` | Types, sorting, visibility and shared search matching |
+| `src/lib/library.ts`, `src/lib/search.ts`, `src/lib/passages.ts` | Types, sorting, visibility, shared search matching and the Scripture index at `/passages/`, derived from answer passages and ESV links |
 | `src/lib/server/content.ts`, `src/lib/server/source.ts` | Compile Markdown and YAML, validate links and select the library by mode |
 | `src/lib/server/db/`, `drizzle/` | Schema, read-only web connection, editions and reviewed SQL |
 | `src/routes/`, `src/lib/components/`, `src/styles/site.css`, `src/app.css` | Pages, shared components and reading design |

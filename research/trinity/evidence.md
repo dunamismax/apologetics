@@ -101,6 +101,61 @@ Crossway, [Permissions](https://www.crossway.org/permissions/), English web term
 
 Following an audit of the repository and live site, Gethsemane was given its own section (`#prayer-in-gethsemane`) so the `gethsemane` and `praying-again` answers jump directly to the Gethsemane discussion while `#the-spirit-and-the-name` and `#when-we-do-not-know-what-to-pray` keep their existing anchors. The essay’s title, frontmatter description and three contractions in the December 16 prose were brought into line with house style (`## Why aren’t there three gods?` retains its published heading to preserve `#why-arent-there-three-gods`), the unused `Acts 10:19` keyword was removed from `holy-spirit` and the seven December 16 answers were published. No Scripture quotations or source claims changed. The original source file still matches the SHA-256 above.
 
+## Four new essays, December 21, 2026
+
+All sources in this section were accessed on December 21, 2026. The essays were published under the owner’s decision of December 17, 2026. Every ESV quotation in them was compared by script with Bible Gateway’s ESV (Text Edition: 2025). Quotations from the Fathers were compared with the linked translation, which is an older English version in each case. The Greek, Latin, Hebrew and Aramaic originals were not collated. Usual dates for Paul’s letters, Ignatius, Justin, Theophilus and Tertullian are taken as conventional and were not researched here. The original source file still matches the SHA-256 above.
+
+### Did Jesus know the hour?
+
+[Essay](../../content/essays/trinity/did-jesus-know-the-hour.md). Answers `refusing-to-tell`, `jesus-learning` and `predicting-the-date`.
+
+- *Unitarianism.net*, [critique of the Orthodox Study Bible on Mark 13](https://unitarianism.net/articles/rebuttals/orthodox-study-bible-mark-13.html), online article. The strongest form found of the point that one verb covers everyone in the sentence. The essay grants this.
+- Augustine, [*On the Trinity* I.12](https://www.newadvent.org/fathers/130101.htm). Supports the reading that the Son withholds the date, with Genesis 22:12 and 1 Corinthians 2:2 as parallels. The objection to applying that sense to the whole verse comes from Gumerlock.
+- Francis X. Gumerlock, [“Mark 13:32 and Christ’s Supposed Ignorance: Four Patristic Solutions”](https://francisgumerlock.com/wp-content/uploads/2009/01/Mark%2013.32%20and%20Christ's%20Supposed%20Ignorance.pdf), *Trinity Journal* 28 (2007), 205–213. Treats Basil, Augustine, Gregory of Tours and Athanasius. His treatment of Gregory of Tours was not followed to its source.
+- Basil, [Letter 236](https://www.newadvent.org/fathers/3202236.htm), §§1–2. Gives the reading by way of the Father as the source of the Son’s knowledge. The text of Matthew he quotes lacks the Son. He also allows the verse to be referred to Christ’s human life.
+- Athanasius, [*Discourse* III, §§42–53](https://www.newadvent.org/fathers/28163.htm), and Gregory of Nazianzus, [*Oration* 30.15–16](https://www.newadvent.org/fathers/310230.htm). Both refer the ignorance to the human life. Gregory adds a form of Basil’s explanation in 30.16. Athanasius draws on the silence about the Spirit in §44.
+- Gregory the Great, [letter to Eulogius](https://www.newadvent.org/fathers/360210039.htm) (*Register* X.39). Shows that the third answer did not carry the whole church. Source for *in* and *from* the nature of his humanity and for the question of Anatolius.
+- *Catechism of the Catholic Church*, [§§472–474](https://www.vatican.va/archive/ENG0015/__P1J.HTM). An official statement, not an individual’s reading.
+- NET Bible, [note on Matthew 24:36](https://www.biblegateway.com/passage/?search=Matthew+24&version=NET). The translators judge the shorter text of Matthew more likely and report very little evidence for the omission in Mark. This is a check of one edition’s note, not a collation.
+
+### Who was the angel with God’s name?
+
+[Essay](../../content/essays/trinity/the-angel-with-gods-name.md). Answers `angel-with-the-name`, `angel-of-the-lord`, `more-than-an-angel` and `agent-and-creator`.
+
+- Josiah Verkaik, [“Refuting Agency Objections”](https://trueunitarian.com/agency-objections/), online essay. The agency case in an advocate’s own words. His cited authorities were not independently checked.
+- Babylonian Talmud, [*Sanhedrin* 38b](https://www.sefaria.org/Sanhedrin.38b), English on Sefaria. Documents a later rabbinic reading in which the exalted angel must not be worshiped. It does not establish how Exodus was first heard.
+- NET Bible, notes on [Exodus 23:20–21](https://www.biblegateway.com/passage/?search=Exodus+23%3A20-33&version=NET), [Exodus 3:2](https://www.biblegateway.com/passage/?search=Exodus+3&version=NET) and [Genesis 16](https://www.biblegateway.com/passage/?search=Genesis+16&version=NET). Source for the range of opinion. Cassuto is credited through this note and was not read directly.
+- Justin, [*Dialogue with Trypho* 56–60](https://www.newadvent.org/fathers/01285.htm). Identifies the angel with the Son and records Trypho’s proposal of two at the bush.
+- Augustine, *On the Trinity* [II.13](https://www.newadvent.org/fathers/130102.htm) and [III.11](https://www.newadvent.org/fathers/130103.htm), §§22–27. He allows the identification in one book and argues in the next for the service of angels. The crier and the judge are in III.11, §23.
+- The comparison between Exodus 23 and Hebrews 1 is an inference. Hebrews does not cite the passage. The essay says so.
+
+### Was there a time before the Son?
+
+[Essay](../../content/essays/trinity/was-there-a-time-before-the-son.md). Answers `before-the-son`, `firstborn`, `wisdom-created`, `life-in-himself` and `only-begotten`.
+
+- Arius, letter to Eusebius of Nicomedia, in Theodoret, [*Ecclesiastical History* I.4](https://www.newadvent.org/fathers/27021.htm). His own statement, preserved by an opponent.
+- [Creed and anathemas of 325](https://www.newadvent.org/fathers/3801.htm). The anathema supplies *time* in this English version. The essay notes the shorter wording found elsewhere in translation.
+- Athanasius, [*Discourse* I](https://www.newadvent.org/fathers/28161.htm) on light and radiance and [*Discourse* II, §§44–47](https://www.newadvent.org/fathers/28162.htm) on Proverbs 8:22. Gregory of Nazianzus, [*Oration* 29.3](https://www.newadvent.org/fathers/310229.htm) on *when* and [30.2](https://www.newadvent.org/fathers/310230.htm) on personification.
+- *BiblicalUnitarian.com*, on [Colossians 1:15–20](https://www.biblicalunitarian.com/verses/colossians-1-15-20) and [Proverbs 8:23](https://www.biblicalunitarian.com/verses/proverbs-8-23). The limited sense of *all things* and the reading of Wisdom as a personification. The essay accepts the second and argues from Paul’s own list against the first.
+- NET Bible, notes on [Colossians 1:15](https://www.biblegateway.com/passage/?search=Colossians+1&version=NET), [Proverbs 8:22](https://www.biblegateway.com/passage/?search=Proverbs+8&version=NET) and [John 1:14, 18](https://www.biblegateway.com/passage/?search=John+1&version=NET). Support for *firstborn* as rank, for the disputed Hebrew verb and for *monogenēs* as one of a kind. No separate lexicon was consulted.
+- John 5:26 is read beside 5:25 and 27. A gift for his mission remains possible. The essay does not rest the case on this verse.
+
+### Did Nicaea invent the deity of Christ?
+
+[Essay](../../content/essays/trinity/did-nicaea-invent-the-deity-of-christ.md). Answers `nicaea`, `early-worship`, `word-trinity` and `developed-doctrine`, in the new category History.
+
+- Eusebius of Caesarea, [letter to his church](https://www.newadvent.org/fathers/2804.htm). Eyewitness account of the statement he presented and of the emperor’s word. It is also a self-defense. Constantine’s earlier letter is in [*Life of Constantine* II](https://www.newadvent.org/fathers/25022.htm), §71.
+- Pliny the Younger, [*Letters* 10.96–97](https://faculty.georgetown.edu/jod/texts/pliny.html), English at Georgetown. A hostile witness to worship. He says nothing about doctrine.
+- Ignatius, [*To the Ephesians*](https://www.newadvent.org/fathers/0104.htm), §§1, 7 and 18. The question of the longer and shorter recensions was not pursued.
+- Justin, [*First Apology* 6 and 13](https://www.newadvent.org/fathers/0126.htm) and [*Dialogue* 56](https://www.newadvent.org/fathers/01285.htm). Evidence for worship of the Son and against a finished doctrine. The essay reports the angels in chapter 6 and the subordination in the *Dialogue*.
+- Theophilus, [*To Autolycus* II.15](https://www.newadvent.org/fathers/02042.htm), and Tertullian, [*Against Praxeas* 2–3](https://www.newadvent.org/fathers/0317.htm). Early uses of the word and its content.
+- Jehovah’s Witnesses, [“Is the Trinity Doctrine in the Bible?”](https://www.jw.org/en/bible-teachings/questions/trinity/), *Bible Questions Answered*. The article quotes the *Encyclopædia Britannica*. The encyclopedia itself was not opened, so the essay credits the intermediary.
+- [Creed associated with 381](https://www.newadvent.org/fathers/3808.htm) and *Catholic Encyclopedia* (1907), [“Arianism”](https://www.newadvent.org/cathen/01707c.htm). The second is a denominational reference work, used only for the course of the dispute after the council.
+
+### Quotation scope
+
+The four essays quote short passages only. The site stays far below Crossway’s 500 verses and well under half of any book. Each essay carries the full notice. The exclusion for commentary and the clause on artificial intelligence recorded above are unchanged.
+
 ## Questions for the next revision
 
-Compare contemporary defenses of both readings of Mark 13:32. Test the reading of the Spirit against other sustained examples of personification. Check the remaining secondary allusions before relying on them for further claims. See the [study notebook](../../notes/trinity/README.md).
+Test the reading of the Spirit against other sustained examples of personification. Check the remaining secondary allusions before relying on them for further claims. See the [study notebook](../../notes/trinity/README.md).
