@@ -5,11 +5,12 @@ A Christian study and writing desk with a reading site for [apologetics.page](ht
 ## Start here
 
 - Read [If Jesus is God, why does he have a God?](content/essays/trinity/deity-of-christ.md), one of the [other Trinity essays](content/essays/trinity/) or the [short answers](content/answers.yaml).
+- Explore [Catholicism](notes/catholicism/README.md) with [Does Haec Sancta disprove Roman Catholicism?](content/essays/catholicism/haec-sancta.md) and the [council records and source checks](research/catholicism/evidence.md).
 - Follow the [Trinity study guide](notes/trinity/README.md) to the source material, unresolved questions and suggested reading order.
 - Check the [evidence behind the essay](research/trinity/evidence.md) before revising it.
 - Give an agent [the working instructions](AGENTS.md) and one specific question.
 
-Five Trinity essays and 36 short answers are marked published in `content/`. The main essay and its 20 answers date from December 15 and 17, 2026. Four more essays and 16 answers were added on December 21, 2026. A release decides what readers see on the site.
+Six essays and 40 short answers are marked published in `content/`. The Trinity has five essays and 36 answers. Catholicism has one essay and four answers. A release decides what readers see on the site.
 
 ## Read the site locally
 

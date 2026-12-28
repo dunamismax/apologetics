@@ -21,6 +21,16 @@ export const topics = {
       { label: 'Luke 23:44–49', href: 'https://www.biblegateway.com/passage/?search=Luke+23%3A44-49&version=ESV' },
       { label: 'Acts 7:54–60', href: 'https://www.biblegateway.com/passage/?search=Acts+7%3A54-60&version=ESV' }
     ]
+  },
+  catholicism: {
+    title: 'Catholicism',
+    description: 'What authority did Jesus give Peter? Roman Catholics and other Christians read the same promises to him and disagree about what they mean for the church today.',
+    note: 'At Jerusalem, Peter speaks up for Gentile believers. James weighs what he has heard against the prophets. The apostles and elders send their answer together. Who would have had the last word if they had disagreed?',
+    passages: [
+      { label: 'Matthew 16:13–23', href: 'https://www.biblegateway.com/passage/?search=Matthew+16%3A13-23&version=ESV' },
+      { label: 'John 21:15–19', href: 'https://www.biblegateway.com/passage/?search=John+21%3A15-19&version=ESV' },
+      { label: 'Acts 15:1–31', href: 'https://www.biblegateway.com/passage/?search=Acts+15%3A1-31&version=ESV' }
+    ]
   }
 } as const satisfies Record<string, TopicInfo>;
 
