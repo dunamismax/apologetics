@@ -11,7 +11,11 @@ If you worked in the papal offices at Constance in April 1415, you had a practic
 
 The decree takes its name from its opening words in Latin, *Haec sancta*. Four and a half centuries later the First Vatican Council taught that no one on earth could hear an appeal from a pope’s judgment as his superior. How can the same church teach both things?
 
-On a strong reading of *Haec sancta*, a council representing the whole church can overrule a lawful pope even when everyone knows who he is. That conflicts with Vatican I. There is good evidence that churchmen understood the decree that way and acted on it. There is much less evidence that the Catholic Church bound all Christians to believe that reading as a settled truth of faith. The distinction leaves Rome with a serious historical difficulty. It stops short of disproving Roman Catholicism.
+**The decree alone does not disprove Roman Catholicism.** But suppose a council actually had the right to command an acknowledged pope against his will. Then the Catholic teaching about who governs the church would be wrong, even if no council ever made a formal statement of faith about it.
+
+That is the force of the challenge in Redeemed Zoomer’s documentary [*This Holy Council | The Papacy Deposed*](https://www.youtube.com/watch?v=56PJ9bBNrkE). Its authors [ask us to follow four decisions](https://haecsancta.com/case/). Constance removed two men who claimed to be pope and made the rules by which a third was elected. Years later another council, at Basel, told a pope everyone recognized to withdraw his order dissolving it. He did.
+
+The hardest question is what the popes themselves made of those decisions. Did they give the councils permission to act? Or did they acknowledge that the councils already had the right? A letter about the custody of a prisoner shows how easily we can confuse the two.
 
 ## What Jesus gave Peter
 
@@ -47,21 +51,43 @@ One way to read the decree is to start with the emergency. If two men claim the 
 
 The difficulty is what Constance actually did to John. On May 29 it found him guilty of breaking his promises, buying or selling spiritual privileges and squandering church property. It judged him beyond correction, [deposed him and released Christians from their oaths to him](https://www.papalencyclicals.net/councils/ecum16.htm#:~:text=The%20said%20holy%20synod%20does%20now%20remove). There is a considerable distance between finding a defect in a man’s election and trying him for his conduct in office.
 
-The council’s own language makes the case harder still. It calls John pope in the very sentence that removes him. That tells us how far the council was prepared to go. Whether John really held the office is a separate question.
+In the [fuller record of John’s sentence](https://haecsancta.com/documents/john-xxiii-deposition/) the council calls him pope and takes a further precaution. If there was any flaw in the proceedings, the council declares it repaired by its own *plenitude of power*. Think of the difference between a court saying it followed the rules and a court saying its judgment stands even if it missed a required step. Where did the council get the second power?
+
+[The documentary’s case against Rome](https://haecsancta.com/case/fired-the-pope/) is that only the supreme authority in the church could do that. Even if John’s title was doubtful, the council still claimed that authority. The wording is strong evidence for what the council thought it could do. Because the precaution applied *if* there was a defect, the sentence leaves open whether the judgment would have failed without it.
 
 The Vatican today lists [Gregory XII](https://www.vatican.va/content/vatican/en/holy-father/gregorio-xii.html) as the 205th pope and [Martin V](https://www.vatican.va/content/vatican/en/holy-father/martino-v.html) as the 206th. On that reckoning Constance deposed a rival claimant in May. The actual pope resigned in July.
 
+## Does approval prove who was in charge?
+
+Two and a half years after John’s deposition, King Sigismund wanted to be relieved of the burden of keeping him under guard. In December 1417 the newly elected Martin V [answered him in *Dudum praesens*](https://haecsancta.com/documents/dudum-praesens/). Martin called the deposition lawful. He also took care to describe John as the man called pope by his own followers.
+
+Who approved whose decision? **With the council’s approval, Martin ordered Sigismund to hand John over to him or his agents.** If approving an act always made one party the other’s superior, the council would come out above Martin in the very letter in which he recognized its judgment.
+
+There is a good Catholic reason for asking whether a pope could withhold his approval. Under [today’s canon 341 §1](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann330-367_en.html), the decrees of an ecumenical council require the pope’s confirmation and publication at his order before they bind the church. But to say *the pope accepted it* can mean either that he gave a decision force or that he acknowledged a judgment already in force. We cannot decide what Martin did in 1417 simply by reading today’s law.
+
+He treated the earlier sentence as lawful and acted on the custody order it had imposed. That counts against the idea that John’s removal first took effect when Martin approved it. But Martin could recognize a lawful judgment against a rival claimant without agreeing that Constance could remove him, too. And the council could believe it had power over Martin without doubting for a moment that he was pope.
+
 ## Could Martin be pope if Constance was wrong?
 
-On July 4, 1415 Gregory’s representatives formally convened the council in his name. Then the council accepted his resignation. A Catholic can point to that sequence and say that the assembly acquired the authority it needed that day. *Haec sancta* came nearly three months too early.
+Go back to July 4, 1415. Gregory’s representatives formally convened the council in his name. Then the council accepted his resignation. In the [authorization read aloud that day](https://haecsancta.com/documents/session-xiv/), Cardinal John Dominici also confirmed in advance what the council would do under Gregory’s commission to reunite the church. That gives a Catholic a reason to distinguish the election still to come from the judgment already passed on John.
 
 Read [session 14](https://www.papalencyclicals.net/councils/ecum16.htm#:~:text=SESSION%2014%20%E2%80%93%204%20July%201415) from the council’s side. The men accepting Gregory’s act already describe themselves as a lawful general council. They identify Gregory by the title his followers give him. They welcome the extra assurance his action affords. The two parties could unite without agreeing on what the assembly had been the day before.
 
-In July 1417 the council [deposed Benedict](https://www.papalencyclicals.net/councils/ecum16.htm#:~:text=SESSION%2037%20%E2%80%93%2026%20July%201417). In October it arranged an election. The historian [Francis Oakley](https://www.commonwealmagazine.org/letters-popes-councils-scarcity-supermarket#:~:text=had%20Haec%20sancta%20been%20invalid) presses an uncomfortable question. If the council had no authority to do what it did to end the schism, what becomes of the authority of the man elected through its work?
+Two years later the council [deposed Benedict XIII](https://www.papalencyclicals.net/councils/ecum16.htm#:~:text=SESSION%2037%20%E2%80%93%2026%20July%201417). On the Vatican’s reckoning the office was now vacant. Who could exercise supreme power in the interval?
 
-The answer turns in part on a detail of the vote. With the cardinals’ express consent, [session 40](https://www.papalencyclicals.net/councils/ecum16.htm#:~:text=there%20shall%20be%20added%20to%20the%20cardinals) added six churchmen from each national delegation for this election alone. A candidate needed two thirds of the cardinals and two thirds of the additional electors from *each* delegation. The council was trying to give people who had obeyed different popes a reason to receive the same man. On November 11 the electors chose Martin V.
+Here a small detail in [the proceedings of July 26, 1417](https://haecsancta.com/documents/benedict-xiii-deposition/) matters. After the written sentence was read, a bishop announced that the council supplied whatever might be missing from the proceedings. The president assented. [Cardinal Guillaume Fillastre’s account](https://haecsancta.com/case/ruled-without-a-pope/) expressly attributes that act to the council’s fullness of power.
 
-On the Roman account, Gregory had authorized the council and left the office vacant. The cardinals agreed to the arrangement and retained a decisive vote. There is room here for an election to be valid even if the council claimed too much for itself in April 1415. To rule that out, one would need to show which indispensable step required power over a lawful, reigning pope.
+Years later the [Council of Siena](https://haecsancta.com/documents/siena-de-luna/) adopted the sentence against Benedict by reference, treating the whole of it as if written out. [Martin confirmed Siena’s decrees](https://haecsancta.com/documents/ad-sacram-petri-sedem/) and called the sentence canonical. Did the reference include the declaration made just after the reading? It protected the very proceedings on which the sentence depended. Yet it was possible to copy every word of the written sentence and still leave out the bishop’s declaration. The case for Martin’s approval of that particular claim of power turns on how much the reference carried with it.
+
+The historian [Francis Oakley](https://www.commonwealmagazine.org/letters-popes-councils-scarcity-supermarket#:~:text=had%20Haec%20sancta%20been%20invalid) presses a question that comes closer still to Martin himself. If the council lacked the authority it needed to end the schism, what became of the title of the man it helped elect?
+
+On October 30, with the cardinals’ express consent, [session 40](https://www.papalencyclicals.net/councils/ecum16.htm#:~:text=there%20shall%20be%20added%20to%20the%20cardinals) added six churchmen from each of five national delegations for this election alone. A candidate needed two thirds of the cardinals and two thirds of the six from *each* delegation. Suppose every cardinal voted for the same man. **Three men from a single delegation could still prevent his election.** Who gave them that right?
+
+Martin’s [announcement of his own election](https://haecsancta.com/documents/summus-omnium-creator/) supplies an answer. The council gave the thirty men power to elect alongside the twenty-three cardinals. He also records the cardinals’ consent and the limit to this one occasion. On November 11, 1417 the electors chose him.
+
+A Catholic can give a substantial reason for allowing an exceptional election. As [Charles Journet explains Cardinal Cajetan’s argument](https://www.wmreview.org/p/papal-elections-journet-cajetan), uncertainty about who the true cardinals are can leave the church as a whole responsible for finding a pope. Gregory’s commission gave the assembly a further reason to act. Requiring agreement across the rival groups served the precise end of that commission. A new pope whom only one group accepted would have left the schism intact.
+
+[The documentary’s objection](https://haecsancta.com/case/made-a-pope/) deserves an answer even then. Authority to find electors need not include authority to change the law governing their votes. Gregory’s commission says nothing specific about national voting rights. Still, the power to arrange one election when the usual electors are in doubt is a much narrower power than the right to govern the whole church. The vote establishes how much the council did. It leaves room for disagreement about how much authority that required.
 
 And yet the very session that arranged the election put a remarkable item on the reform agenda for the new pope and the council. [Item 13](https://www.papalencyclicals.net/councils/ecum16.htm#:~:text=for%20what%20reasons%20and%20how%20a%20pope) asked on what grounds and by what means a pope could be corrected or deposed. An item on an agenda settles nothing. It does tell us what these men thought worth discussing with the next pope.
 
@@ -73,7 +99,7 @@ Long before Constance, [Thomas Aquinas](https://www.newadvent.org/summa/3033.htm
 
 ## What Martin approved
 
-Martin had two occasions in 1418 to say what Christians owed the council. It matters which one we are reading.
+So far we have been reading what Martin said about particular acts. Twice in 1418 he addressed the wider question of what Christians owed the council.
 
 On February 22 he issued *Inter cunctas*. It included questions for people suspected of following John Wycliffe or Jan Hus. [Questions 5–7](https://www.romanmissal.org/denzinger/p247.html) ask whether a general council, including Constance, represents the universal church, whether Christians must uphold what Constance approved for faith and the salvation of souls and whether its condemnations of Wycliffe, Hus and Jerome of Prague were just.
 
@@ -93,11 +119,27 @@ At Basel the question was different. The council [had opened under papal authori
 
 On February 15, 1432 [Basel’s second session](https://www.papalencyclicals.net/councils/ecum17.htm#:~:text=SESSION%202%2015%20February%201432) took the two declarations we have been reading from *Haec sancta* into its own decrees. It then held that even the pope could neither dissolve the council nor move or postpone it without its consent. Here is *conciliarism* in practice. On a question of government a general council claimed the right to bind a recognized pope against his will.
 
-Eugene backed down. In December 1433, in *Dudum sacrum*, he recognized that the council had continued lawfully from its beginning. [Basel’s record](https://www.papalencyclicals.net/councils/ecum17.htm#:~:text=SESSION%2016%205%20February%201434) traces what followed. In February 1434 the council entered his document into its acts. In April it admitted his representatives as presidents, expressly withholding the power to compel obedience. On June 26, in session 18, it renewed the two declarations from Constance.
+What followed is the strongest of [the documentary’s four cases](https://haecsancta.com/case/overruled-the-pope/). There were two versions of a papal document called *Dudum sacrum*. Read them side by side.
 
-Those dates are the hardest part of the story for the emergency reading. The council renewed the declarations **after** its reconciliation with Eugene and **before** the final break. Dismissing the later proceedings at Basel still leaves June 1434 to explain.
+In the [August 1433 version](https://haecsancta.com/documents/dudum-sacrum-august/) Eugene was willing to let the council count its proceedings as continuous from the beginning. He attached a condition. Basel had to undo what it had done against him and the authority of the Roman see. The council refused. Where Eugene had written “we will and are content” it wanted “we decree and declare” instead.
 
-It matters just as much that Eugene could recognize the council’s continued existence without conceding that he had lacked the right to dissolve it. A man who withdraws an order may still believe he had every right to give it. In 1446 Eugene accepted Basel up to its transfer while expressly reserving the rights of the Roman see. [Nelson Minnich documents both concessions](https://doi.org/10.1515/9783110316117-012) and the reservation (pp. 198–200, especially notes 39–41).
+Why argue over the verbs? In a [letter to Francesco Foscari, the doge of Venice](https://haecsancta.com/documents/foscari-letter/), Eugene explained his fear. The proposed words would confirm what his opponents had done against him. He saw a danger beyond the present quarrel. In his words, “we also subject ourselves to our adversaries for the future.”
+
+On December 15 Eugene [used the words he had resisted](https://haecsancta.com/documents/dudum-sacrum/). He declared that the council had continued lawfully from the beginning as if there had been no dissolution. He withdrew his acts against its authority. The condition he had insisted on in August was gone.
+
+Eugene recognized the council’s lawful existence during the very months in which it had defied him. And his own letter shows that he understood why his opponents wanted that recognition.
+
+Now read [what Eugene told Emperor Sigismund](https://haecsancta.com/documents/eugene-to-sigismund/) on January 12, 1434. He described himself as yielding a right of his own for the peace of the church. He asked the emperor to defend the authority of the Roman see. In June [he acknowledged to the council](https://haecsancta.com/documents/existimaret-forsitan/) that he had accepted its wording.
+
+Which letter should we believe? There is good reason to believe both. A man can think he has the right to end a meeting and fear that conceding its lawful continuation will make it impossible for him to exercise that right again. His fear tells us how much he thought he was giving away. What did he actually give away? The decree settles the status of this meeting. It gives no ruling on whether Christ gave councils the right to overrule a pope.
+
+## What happened after the settlement?
+
+[Basel’s record](https://www.papalencyclicals.net/councils/ecum17.htm#:~:text=SESSION%2016%205%20February%201434) traces what followed. In February 1434 the council entered Eugene’s document into its acts. In April it admitted his representatives as presidents, expressly withholding the power to compel obedience. On June 26, in session 18, it renewed the two declarations from Constance.
+
+That renewal came **after** the reconciliation and **before** the final break. So we know what Basel thought the settlement allowed it to do. What about Eugene’s representatives? According to [the Catholic historian James MacCaffrey](https://www.newadvent.org/cathen/02334b.htm), they accepted the Constance decrees in their own names and stayed away from the session that renewed them. Their presence at Basel gives little ground for saying the pope himself confirmed the renewal.
+
+The problem for Rome is quite precise. The council had publicly denied Eugene’s right to dissolve it. Eugene withdrew his order and abandoned his demand that the council first take back what it had done against him. If both sides could agree on those terms while each still claimed the last word, a Christian reading the settlement had good reason to wonder whose judgment would prevail in the next dispute.
 
 ## Two readings within a generation
 
@@ -105,7 +147,9 @@ When Eugene moved the council to Ferrara, some stayed at Basel. In May 1439 thos
 
 We can read their claims in the very document that condemns them. On September 4 Eugene, with the approval of the [Council of Florence](https://www.papalencyclicals.net/councils/ecum17.htm#:~:text=SESSION%207%204%20September%201439), recalled that only one of the three obediences had passed the decrees at Constance after John’s flight. He rejected the propositions in the sense the men at Basel gave them. He even appealed to Constance itself against their reading.
 
-So the objection that Basel misread Constance was already being made in 1439. And the very people who drew the strongest conclusion from Constance had to state it more explicitly than Constance had done.
+[Dave Armstrong appeals to this condemnation](https://www.patheos.com/blogs/davearmstrong/2026/12/reply-to-this-holy-council-the-papacy-deposed.html) in his Catholic reply to the documentary. It carries real weight. We know how Eugene answered when Basel made belief in its superiority a test of faith and tried to remove him. Yet the question about 1433 concerns what his earlier decree had already allowed Basel to do. His answer six years later cannot change the terms of that settlement.
+
+In 1446 Eugene accepted Basel up to its transfer while expressly reserving the rights of the Roman see. [Nelson Minnich documents the concessions and the reservation](https://doi.org/10.1515/9783110316117-012) (pp. 198–200, especially notes 39–41).
 
 In 1516, in a dispute over which church laws applied in France, [the Fifth Lateran Council](https://www.papalencyclicals.net/councils/ecum18.htm#:~:text=as%20holding%20authority%20over%20all%20councils) asserted the pope’s authority to summon, transfer and dissolve councils. That is a direct answer to the practical question Eugene faced at Basel. As Minnich observes, Lateran stopped short of expressly revoking *Haec sancta*.
 
@@ -115,23 +159,27 @@ When Vatican I set out what it believed Jesus had given Peter with the keys, it 
 
 Chapter 4 answers the second question. It teaches papal infallibility when the pope speaks *ex cathedra*. That means he acts as shepherd and teacher of all Christians and uses his supreme authority to define a doctrine of faith or morals that the whole church must hold. Moving a council to another city, wisely or foolishly, defines no doctrine. The question at Basel was who had the right to decide where the meeting would be.
 
-The conflict concerns papal supremacy. Basel read Constance to mean that Christ gave a general council power to sit in judgment over a lawful pope as his superior, even without his consent. Vatican I rules that out. The two positions cannot both be true.
+[Vatican II, *Lumen gentium* 22](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html), makes the test sharper. The bishops together possess supreme authority over the whole church with the pope as their head. They can exercise it only with his consent. That is why the election during a vacancy matters as well as the confrontation with Eugene.
 
-For this to be a contradiction between two *infallible teachings*, one more thing must be shown. Did the church definitively teach that proposition at Constance? [Vatican II in *Lumen gentium* 22 and 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) says the bishops together exercise supreme authority in union with their head, the pope. He must confirm or at least accept a council as ecumenical. [Canon 749 §§2–3](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html) requires a definitive teaching on faith or morals for the whole church and insists that an infallible definition be clearly evident.
+[The documentary’s concluding argument](https://haecsancta.com/course/were-the-popes-wrong-or-is-vatican-i-wrong/) asks what follows on either answer to a single question. Did the councils possess the supreme power they claimed?
 
-These are fair criteria for asking whether Catholic teaching contradicts itself on its own terms. They cannot tell us what the men who voted in 1415 had in mind. The decree’s breadth and the use made of it at Basel give good grounds for reading it as a claim to lasting authority. What we would need is evidence that the church, with papal assent, required all Christians to hold that a council could judge even an undisputed pope. Neither Martin’s words about matters of faith nor Eugene’s recognition of Basel goes that far.
+**If they did**, one genuine case would be enough. If Christ authorized Basel to bind Eugene as his superior against his will, Vatican I was wrong about the keys. No one would have to produce a second infallible definition to prove it. But the fact that Basel got its way cannot establish that Christ gave it the right to do so.
+
+**If they did not**, why did recognized popes treat their acts as lawful? The strongest Catholic answer is different in each case. Constance could settle rival claims to the papacy. Gregory could authorize an election to reunite a divided church. Eugene could withdraw an order for the sake of peace. Each explanation has a basis in the documents. None requires a council to possess the whole power of government. The harder it is to explain the actual decisions on those narrower grounds, the stronger the objection becomes.
+
+There is a further claim we can test separately. Did the church bind all Christians to believe two incompatible doctrines? [*Lumen gentium* 25](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) and [canon 749 §§2–3](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html) describe what Catholics mean by a definitive teaching of the bishops. Martin’s words about matters of faith leave the scope of his approval open. Eugene recognized Basel’s lawful continuation and later rejected its claim to judge him. The evidence falls short of two contrary definitions.
 
 ## What could a Christian have known?
 
 Imagine reading Martin’s questions in 1418. You have seen a council claim obedience even from a pope. The man elected under its rules now asks whether Christians must uphold its decisions concerning faith. You could reasonably think that if a future pope tried to put a stop to reform, another council could require him to obey. Within your lifetime you could have heard that very argument at Basel.
 
-A Catholic has good reason to distinguish the authority of an office from the way it is used. In a [1998 explanation of papal primacy](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19981031_primato-successore-pietro_en.html) the Congregation for the Doctrine of the Faith makes that distinction in sections 10–12. A pope might leave a decision to others for centuries without surrendering his right to make it. And Christians can argue for a long time about a truth the church has received. They did so about the Son long after [Nicaea](/trinity/did-nicaea-invent-the-deity-of-christ/).
+Suppose Martin and Eugene were simply mistaken about the reach of a council’s authority. [Vatican I’s introduction](https://www.papalencyclicals.net/councils/ecum20.htm#:~:text=ancient%20and%20unchanging%20faith) presents its teaching as the ancient and unchanging faith of the whole church. These were public acts by which Christians learned whom to obey, who could elect a pope and where the church could meet. An appeal to the possibility of papal error still leaves that claim of continuity to explain.
 
-But compare two reasons why a bishop might have stayed at Basel. He might have believed that Eugene had allowed the council to continue. Or he might have believed that Eugene had no right to stop it. The difference concerns the very authority of the office. And Basel made its case by appealing to the council that had helped the West recognize one pope.
+A Catholic can distinguish the authority of an office from the way it is used. The Congregation for the Doctrine of the Faith makes that distinction in [its 1998 explanation of papal primacy, §§10–12](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_19981031_primato-successore-pietro_en.html). A pope might leave a decision to others for centuries and retain the right to make it. Disagreement about a teaching can also persist long after the church has confessed it, as Christians know from the years after [Nicaea](/trinity/did-nicaea-invent-the-deity-of-christ/).
 
-[Vatican I’s introduction](https://www.papalencyclicals.net/councils/ecum20.htm#:~:text=ancient%20and%20unchanging%20faith) presents its account of papal authority as the church’s ancient and constant faith. A defense of that continuity has to explain why the contrary reading came so readily to the men charged with keeping the church together. It would help to show from evidence earlier than the quarrel what limits Christians already recognized on a council’s power.
+The difficulty at Basel is that Eugene actually tried to exercise the right. The council denied he had it. He then declared the council’s proceedings to have continued lawfully. To show continuity here, it would help to find evidence from before the quarrel explaining how the church could recognize such proceedings while reserving the final decision to the pope. To overturn the Catholic claim, it would help to show that the settlement owed its force to a power Basel possessed even if Eugene had persisted in his refusal.
 
-There is a difference between being protected from error when teaching definitively and making it easy for a Christian to recognize when that has happened. Constance gives good reason to doubt the second claim. That alone cannot disprove the first.
+The settlement allowed both sides to leave that question unanswered.
 
 ## The letter from Jerusalem
 
@@ -141,11 +189,15 @@ Barnabas and Paul tell what God has done among the Gentiles. James compares Pete
 
 Who overruled whom at Jerusalem? No one. Peter’s voice mattered greatly. The judgment went out in the name of the apostles and elders together. That agreement leaves us unable to tell from this episode alone who could have compelled whom if Peter and the assembly had parted ways.
 
-The officials at Constance had their answer for that April. They were to stay. Whether Christ gave a council the right to issue the same order to a pope acknowledged by all is the question that survived the schism. *Haec sancta* makes it hard to claim that the church always spoke with one voice about that right. It does not establish that the church gave two opposite answers that it bound every Christian to believe.
+The officials at Constance had their answer for that April. They were to stay. At Basel, too, the bishops stayed. The remarkable thing is that a pope who had ordered them to leave eventually declared their meeting lawful all along.
+
+That is why the words *the pope accepted it* settle so little. They tell us how the dispute ended. They leave us asking who had the right to decide it. *Haec sancta* and the acts that followed give Rome a serious difficulty in explaining the continuity of its teaching. They do not establish that a council could lawfully exercise supreme authority over the church without the pope. On that distinction the case against Roman Catholicism turns.
 
 ## Notes for further study
 
 - **Read the decree in both languages.** In the [Latin and English text of session 5](https://www.ldysinger.com/%40magist/1414_Constance_ec16/02_Constance_1-14.htm), follow the two declarations into the instructions for John’s officials. Compare the shorter wording in session 4. The editorial headings on these pages sometimes take a side in the dispute.
+- **Follow the four cases.** The [documentary’s written companion](https://haecsancta.com/) presents objections and replies. Its [document collection](https://haecsancta.com/documents/) supplies the Latin and English texts used here for the papal correspondence and fuller accounts of the proceedings. Read the documents alongside the authors’ interpretations.
+- **Compare two Catholic replies.** The [outline of Eric Sammons’s response](https://crisismagazine.com/podcast/did-a-council-depose-the-papacy-answering-redeemed-zoomer-on-constance) emphasizes Gregory’s intervention and the emergency. [Erick Ybarra](https://www.teapawt.org/ErickYbarra3/status/2138298046509093300) asks why the council still put Benedict on trial if Gregory’s intervention had settled which man was pope.
 - **Read the disagreement.** In [*Commonweal*](https://www.commonwealmagazine.org/letters-popes-councils-scarcity-supermarket), read Robert Fastiggi’s second point and Francis Oakley’s answer to it. Which acts needed papal approval? Which acts did Martin’s election depend on?
 - **Check the sequence.** In the [Basel and Florence texts](https://www.papalencyclicals.net/councils/ecum17.htm), read Basel sessions 2 and 16–18 before Florence session 7. The last of these gives us the later Basel propositions in the words of an opponent quoting them.
 
